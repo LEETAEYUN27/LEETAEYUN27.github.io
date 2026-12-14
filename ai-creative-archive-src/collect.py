@@ -279,6 +279,7 @@ def made():
     # 한글 요약 (20건씩 묶어 번역, 실패하면 다음 수집 때 다시)
     todo = []
     for m in old.values():
+        if m.get("ko") and not re.search(r"[가-힣]", m["ko"]) and m.get("ko_try", 0) < 3: m["ko_try"] = m.get("ko_try", 0) + 1; m["ko"] = None
         if m.get("ko") is not None: continue
         src = m.get("s") or ("" if m["k"] == "프로그램" else m["t"])
         if not src or re.search(r"[가-힣]", src): m["ko"] = ""; continue
@@ -294,8 +295,6 @@ def made():
     for m, src in left:
         try: m["ko"] = ko([src])[0]; time.sleep(1)
         except Exception as ex: print("ko fail", ex, file=sys.stderr); break
-    for m in old.values():
-        if m.get("ko") and not re.search(r"[가-힣]", m["ko"]) and m.get("ko_try", 0) < 3: m["ko_try"] = m.get("ko_try", 0) + 1; m["ko"] = None
     # 대표 이미지 없는 앱은 원문 페이지의 og:image (하루 최대 40곳)
     n = 0
     for m in old.values():
