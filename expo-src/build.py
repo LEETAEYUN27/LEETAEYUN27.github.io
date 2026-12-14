@@ -145,7 +145,7 @@ def build_events():
             return False
         return ev["e"] >= str(TODAY) and ev["s"] >= lim and 0 <= span <= 45
     events = [ev for ev in events if ok(ev)]
-    events.sort(key=lambda x: (x["s"], x["scope"], x["name"]))
+    events.sort(key=lambda x: (x["s"][:7], x["approx"], x["s"], x["scope"], x["name"]))
     # 처음 본 날짜 기록 → '새로 올라온 전시'
     seen_p = SRC / "raw" / "seen.json"
     seen = json.loads(seen_p.read_text(encoding="utf-8")) if seen_p.exists() else {}

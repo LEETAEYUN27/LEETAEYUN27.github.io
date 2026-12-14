@@ -196,6 +196,7 @@ function setView(v){
 }
 const map={'#all':'all','#domestic':'domestic','#overseas':'overseas','#new':'new','#guide':'guide'};
 window.addEventListener('hashchange',()=>setView(map[location.hash]));
+document.querySelectorAll('nav.menu a').forEach(a=>a.addEventListener('click',e=>{if(location.hash===a.getAttribute('href')){e.preventDefault();setView(a.dataset.view)}}));
 ['#fCat','#fWhen','#fPlace'].forEach(s=>$(s).addEventListener('change',apply));
 let tm;$('#fQ').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(apply,120)});
 $('#fReset').addEventListener('click',()=>{$('#fCat').value='';$('#fWhen').value='';$('#fPlace').value='';$('#fQ').value='';apply()});
