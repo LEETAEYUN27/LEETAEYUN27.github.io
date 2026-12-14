@@ -35,36 +35,32 @@ nav.menu a{flex:none;text-decoration:none;color:var(--sub);padding:19px 0 18px;b
 nav.menu a:hover{color:var(--ink)}
 nav.menu a.on{color:var(--ink);font-weight:700;border-bottom-color:var(--blue)}
 nav.menu a .n{font-size:12px;color:var(--blue);font-weight:700;margin-left:3px}
-.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;right:-120px;top:-160px;width:560px;height:560px;border-radius:50%;border:90px solid rgba(255,255,255,.06);pointer-events:none}
-.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;padding-top:58px;padding-bottom:46px;align-items:end}
-.hero h1{font-size:46px;line-height:1.16;letter-spacing:-.045em;margin:0 0 16px;font-weight:800}
-.hero p.lead{margin:0 0 28px;color:rgba(255,255,255,.82);font-size:17px}
-.search{display:flex;align-items:center;background:#fff;border-radius:12px;padding:0 8px 0 18px;height:58px;box-shadow:0 10px 30px rgba(5,20,90,.28)}
+.head{padding:40px 0 0}
+.head h1{font-size:30px;line-height:1.3;letter-spacing:-.03em;margin:0 0 8px;font-weight:800}
+.head p.lead{margin:0 0 22px;color:var(--sub);font-size:15px}
+.head p.lead b{color:var(--ink);font-weight:600}
+.search{display:flex;align-items:center;border:2px solid var(--ink);border-radius:10px;height:56px;padding:0 0 0 16px;background:#fff}
 .search svg{width:20px;height:20px;flex:none;stroke:var(--sub)}
 .search input{flex:1;border:0;outline:0;font:inherit;font-size:17px;color:var(--ink);padding:0 12px;background:transparent;height:100%}
-.search kbd{font:inherit;font-size:12px;color:var(--dim);border:1px solid var(--line);border-radius:5px;padding:1px 7px;margin-right:8px}
-.hero .stat{display:flex;gap:28px;margin-top:22px;font-size:14px;color:rgba(255,255,255,.78)}
-.hero .stat b{display:block;font-size:26px;color:#fff;font-weight:800;letter-spacing:-.02em;line-height:1.2;font-variant-numeric:tabular-nums}
-.bars-h{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:rgba(255,255,255,.8);margin-bottom:12px}
-.bars-h button{background:none;border:0;color:#fff;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:13px;padding:0}
-.bars{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;align-items:end;height:190px}
-.bar{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;background:none;border:0;padding:0;cursor:pointer;color:#fff;gap:6px}
-.bar i{display:block;width:100%;border-radius:4px 4px 0 0;background:rgba(255,255,255,.28);transition:background .15s}
-.bar .c{font-size:11px;color:rgba(255,255,255,.75);font-variant-numeric:tabular-nums}
-.bar .m{font-size:12px;color:rgba(255,255,255,.9);white-space:nowrap}
-.bar:hover i{background:rgba(255,255,255,.55)}
-.bar.on i{background:#fff}
-.bar.on .m{font-weight:700}
-.bar:focus-visible{outline:2px solid #fff;outline-offset:3px}
-.cats{padding:34px 0 8px}
-.cats h2{font-size:15px;margin:0 0 12px;color:var(--sub);font-weight:600}
-.cats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px 22px}
-.cats button{width:100%;display:flex;justify-content:space-between;gap:8px;background:none;border:0;border-bottom:1px solid var(--line);padding:10px 0;cursor:pointer;text-align:left;font-size:14px;color:var(--ink)}
-.cats button span{color:var(--dim);font-variant-numeric:tabular-nums;font-size:13px}
-.cats button:hover{color:var(--blue)}
-.cats button.on{color:var(--blue);font-weight:700;border-bottom-color:var(--blue)}
-.filters{position:sticky;top:62px;z-index:20;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid var(--ink);margin-top:22px}
+.search kbd{font:inherit;font-size:12px;color:var(--dim);border:1px solid var(--line);border-radius:5px;padding:1px 7px;margin-right:12px}
+.search .go{height:100%;border:0;border-left:1px solid var(--line);background:none;padding:0 22px;font-weight:700;cursor:pointer;color:var(--ink)}
+.months{display:flex;gap:0;overflow-x:auto;scrollbar-width:none;margin-top:26px;border-bottom:1px solid var(--line)}
+.months::-webkit-scrollbar{display:none}
+.months button{flex:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:10px 14px 11px;cursor:pointer;font-size:15px;color:var(--sub);white-space:nowrap}
+.months button:first-child{padding-left:0}
+.months button .c{font-size:12px;color:var(--dim);margin-left:4px;font-variant-numeric:tabular-nums}
+.months button:hover{color:var(--ink)}
+.months button.on{color:var(--ink);font-weight:700;border-bottom-color:var(--ink)}
+.layout{display:grid;grid-template-columns:190px minmax(0,1fr);gap:44px;align-items:start}
+.cats{position:sticky;top:82px;padding:24px 0 40px}
+.cats h2{font-size:14px;margin:0 0 8px;color:var(--ink);font-weight:700}
+.cats ul{list-style:none;margin:0;padding:0}
+.cats button{width:100%;display:flex;justify-content:space-between;gap:8px;background:none;border:0;padding:6px 0;cursor:pointer;text-align:left;font-size:14px;color:var(--sub)}
+.cats button span{color:var(--dim);font-variant-numeric:tabular-nums;font-size:12px}
+.cats button:hover{color:var(--ink)}
+.cats button.on{color:var(--blue);font-weight:700}
+.cats button.on span{color:var(--blue)}
+.filters{position:sticky;top:62px;z-index:20;background:#fff;border-bottom:1px solid var(--ink);margin-top:8px}
 .filters .row{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding:14px 0}
 .filters label{font-size:13px;color:var(--sub);display:flex;align-items:center;gap:8px}
 .filters select{font:inherit;font-size:15px;color:var(--ink);border:0;border-bottom:1px solid var(--line);background:transparent;padding:6px 2px;border-radius:0;outline:none;cursor:pointer;max-width:190px}
@@ -168,8 +164,8 @@ dialog.lg::backdrop{background:rgba(20,22,27,.45)}
 [hidden]{display:none!important}
 :focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 @media (max-width:980px){
-  .hero .wrap{grid-template-columns:1fr;gap:34px}
-  .cats ul{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .layout{grid-template-columns:minmax(0,1fr)}
+  .cats{display:none}
 }
 @media (max-width:680px){
   html{scroll-padding-top:110px}
@@ -180,13 +176,11 @@ dialog.lg::backdrop{background:rgba(20,22,27,.45)}
   nav.menu{gap:18px;font-size:14px}
   nav.menu a{padding:16px 0 15px}
   .acct .who{display:none}
-  .hero .wrap{padding-top:34px;padding-bottom:30px}
-  .hero h1{font-size:30px}
-  .hero p.lead{font-size:15px;margin-bottom:20px}
-  .search{height:52px}.search kbd{display:none}
-  .hero .stat{gap:20px}.hero .stat b{font-size:21px}
-  .bars{height:130px;gap:4px}.bar .c{display:none}.bar .m{font-size:10px}
-  .cats ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .head{padding-top:26px}
+  .head h1{font-size:24px}
+  .head p.lead{font-size:14px;margin-bottom:16px}
+  .search{height:50px}.search kbd{display:none}.search .go{padding:0 16px}
+  .months{margin-top:18px}.months button{font-size:14px;padding:9px 11px 10px}
   .filters{position:static}
   .filters .row{gap:8px 14px;padding:10px 0}
   .filters label{font-size:0;gap:0}
@@ -218,27 +212,20 @@ dialog.lg::backdrop{background:rgba(20,22,27,.45)}
 </div></header>
 
 <div id="listView">
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <h1>흩어진 전시회 일정,<br>여기서 한 번에</h1>
-      <p class="lead">국내 전시장과 해외 박람회 일정을 분야별로 모았습니다. 매일 아침 새 일정을 반영합니다.</p>
-      <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/></svg>
-        <input id="fQ" type="search" placeholder="전시회 이름, 품목, 주최, 장소, 나라" autocomplete="off" aria-label="전시회 찾기"><kbd>/</kbd></label>
-      <div class="stat"><div><b>{{N_DOM}}</b>국내 전시</div><div><b>{{N_OVS}}</b>해외 전시</div><div><b>{{UPDATED}}</b>마지막 갱신</div></div>
-    </div>
-    <div>
-      <div class="bars-h"><span>앞으로 12개월, 달마다 열리는 전시</span><button type="button" id="barsAll" hidden>모든 달 보기</button></div>
-      <div class="bars" id="bars" role="group" aria-label="달별 전시 수"></div>
-    </div>
-  </div>
-</section>
+<section class="head"><div class="wrap">
+  <h1>전시회 일정</h1>
+  <p class="lead">국내 전시장과 해외 박람회 일정을 분야별로 모았습니다. 국내 <b>{{N_DOM}}</b>건, 해외 <b>{{N_OVS}}</b>건 · {{UPDATED}} 갱신</p>
+  <form class="search" role="search" onsubmit="return false"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/></svg>
+    <input id="fQ" type="search" placeholder="전시회 이름, 품목, 주최, 장소, 나라" autocomplete="off" aria-label="전시회 찾기"><kbd>/</kbd><button type="submit" class="go" id="qGo">검색</button></form>
+  <div class="months" id="monthTabs" role="group" aria-label="달별 보기"><button type="button" id="barsAll" class="on">전체 기간</button><span id="bars" style="display:contents"></span></div>
+</div></section>
 
-<main class="wrap">
-  <section class="cats" aria-label="분야 바로가기">
-    <h2>분야로 바로 보기</h2>
+<div class="wrap layout">
+  <aside class="cats" aria-label="분야">
+    <h2>분야</h2>
     <ul id="catList"></ul>
-  </section>
+  </aside>
+<main>
 
   <div class="filters"><form class="row" onsubmit="return false" aria-label="조건">
     <label>분야 <select id="fCat"><option value="">전체 분야</option>{{CAT_OPTS}}</select></label>
@@ -274,6 +261,7 @@ dialog.lg::backdrop{background:rgba(20,22,27,.45)}
     <p class="cal-note">시작일에 표시합니다. 진한 글자는 국내, 회색 글자는 해외 전시입니다. 위의 분야·지역·검색 조건이 그대로 적용됩니다.</p>
   </section>
 </main>
+</div>
 </div>
 
 
@@ -324,11 +312,11 @@ for(const r of rows){const d=r.dataset,dd=r.querySelector('.dd');
 const counts={};DATA.forEach(x=>{const k=x.s.slice(0,7);counts[k]=(counts[k]||0)+1});
 const ms=[];for(let i=0;i<12;i++){const d=new Date(T.getFullYear(),T.getMonth()+i,1);ms.push(`${d.getFullYear()}-${pad(d.getMonth()+1)}`)}
 const mx=Math.max(1,...ms.map(k=>counts[k]||0));
-$('#bars').innerHTML=ms.map(k=>`<button type="button" class="bar" data-ym="${k}" aria-label="${+k.slice(5)}월 ${counts[k]||0}건"><span class="c">${counts[k]||0}</span><i style="height:${Math.max(3,(counts[k]||0)/mx*78)}%"></i><span class="m">${+k.slice(5)}월</span></button>`).join('');
+$('#bars').innerHTML=ms.map((k,i)=>`<button type="button" class="bar" data-ym="${k}">${(i===0||k.endsWith('-01'))&&k.slice(0,4)!=String(T.getFullYear())?k.slice(0,4)+'년 ':''}${+k.slice(5)}월<span class="c">${counts[k]||0}</span></button>`).join('');
 $('#monthOpts').innerHTML=Object.keys(counts).sort().filter(k=>k>=ms[0]).map(k=>`<option value="ym:${k}">${k.slice(0,4)}년 ${+k.slice(5)}월 (${counts[k]})</option>`).join('');
 
 const cc={};DATA.forEach(x=>cc[x.c]=(cc[x.c]||0)+1);
-$('#catList').innerHTML=CATS.map((c,i)=>cc[i]?`<li><button type="button" data-cat="${i}">${c}<span>${cc[i]}</span></button></li>`:'').join('');
+$('#catList').innerHTML=`<li><button type="button" data-cat="">전체 분야<span>${DATA.length}</span></button></li>`+CATS.map((c,i)=>cc[i]?`<li><button type="button" data-cat="${i}">${c}<span>${cc[i]}</span></button></li>`:'').join('');
 
 function range(){const w=$('#fWhen').value;
   if(w==='w'){const d=(T.getDay()+6)%7;return[plus(-d),plus(6-d)]}
@@ -360,7 +348,7 @@ function apply(keep){
   $('#activeF').innerHTML=af.map(([id,t])=>`<button type="button" data-clear="${id}">${t.replace(/[<>&]/g,'')}</button>`).join('');
   $$('.cats button').forEach(b=>b.classList.toggle('on',b.dataset.cat===cat));
   const ym=$('#fWhen').value.startsWith('ym:')?$('#fWhen').value.slice(3):'';
-  $$('.bar').forEach(b=>b.classList.toggle('on',b.dataset.ym===ym));$('#barsAll').hidden=!ym;
+  $$('.bar').forEach(b=>b.classList.toggle('on',b.dataset.ym===ym));$('#barsAll').classList.toggle('on',!ym);
   if(mode==='cal')drawCal();
   try{localStorage.setItem('expo-f',JSON.stringify({cat,place}))}catch(e){}
   syncURL();
@@ -410,7 +398,8 @@ document.addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|SELECT|TEXTAREA/
 $('#bars').addEventListener('click',e=>{const b=e.target.closest('.bar');if(!b)return;const v='ym:'+b.dataset.ym;$('#fWhen').value=$('#fWhen').value===v?'':v;
   calY=+b.dataset.ym.slice(0,4);calM=+b.dataset.ym.slice(5)-1;apply();$('.filters').scrollIntoView({behavior:'smooth'})});
 $('#barsAll').onclick=()=>{$('#fWhen').value='';apply()};
-$('#catList').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('#fCat').value=$('#fCat').value===b.dataset.cat?'':b.dataset.cat;apply();$('.filters').scrollIntoView({behavior:'smooth'})});
+$('#qGo').onclick=()=>{apply();$('.filters').scrollIntoView({behavior:'smooth'})};
+$('#catList').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('#fCat').value=b.dataset.cat;apply();$('.filters').scrollIntoView({behavior:'smooth'})});
 $('#activeF').addEventListener('click',e=>{const b=e.target.closest('[data-clear]');if(b){$('#'+b.dataset.clear).value='';apply()}});
 $('#more').onclick=()=>{limit+=300;apply(true)};
 
