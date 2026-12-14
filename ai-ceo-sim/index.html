@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 사장 실험실 - 무인 자판기 1인 사업 시뮬레이션</title>
+<meta name="description" content="150만 원으로 자판기 6대를 30일 운영해 보는 1인 사업 시뮬레이션. 직접 운영하거나 무료 AI에게 사업을 통째로 맡겨 비교해 보세요.">
+<meta property="og:title" content="AI 사장 실험실 - 무인 자판기 1인 사업 시뮬레이션">
+<meta property="og:description" content="150만 원, 자판기 6대, 30일. 내가 할까, AI에게 맡길까.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--ink:#16203a;--sub:#5b6478;--line:#e3e6ee;--bg:#f6f7fa;--card:#fff;--navy:#1d3fbf;--red:#e4572e;--green:#1f8a5b;--amber:#c98a06}
+*{box-sizing:border-box}html,body{margin:0}body{font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg);font-size:14px;line-height:1.5}
+a{color:var(--navy)}button,select,input{font:inherit}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.hwrap{max-width:1320px;margin:0 auto;display:flex;align-items:center;gap:28px;padding:0 20px;height:58px}
+.logo{font-weight:800;font-size:17px;letter-spacing:-.3px;white-space:nowrap}.logo span{color:var(--red)}
+nav{display:flex;gap:22px;height:100%;white-space:nowrap;overflow-x:auto;scrollbar-width:none}nav a{display:flex;align-items:center;text-decoration:none;color:var(--sub);font-weight:600;border-bottom:2px solid transparent;cursor:pointer}
+nav a.on{color:var(--ink);border-bottom-color:var(--ink)}
+.wrap{max-width:1320px;margin:0 auto;padding:20px}
+.intro{display:grid;grid-template-columns:1.4fr 1fr;gap:24px;align-items:start;margin-bottom:18px}
+.intro h1{font-size:28px;letter-spacing:-.6px;margin:4px 0 8px}.intro p{color:var(--sub);margin:0 0 6px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.fact{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
+.fact b{display:block;font-size:19px}.fact small{color:var(--sub)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px}
+.pad{padding:16px}.h{font-weight:700;font-size:15px;margin:0 0 10px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.btn{border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:8px;padding:7px 14px;cursor:pointer;font-weight:600}
+.btn.ghost{background:#fff;color:var(--ink);border-color:var(--line)}.btn.red{background:var(--red);border-color:var(--red)}
+.btn:disabled{opacity:.45;cursor:default}.btn.sm{padding:4px 10px;font-size:13px}
+select,input[type=text],input[type=number],input[type=password]{border:1px solid var(--line);border-radius:8px;padding:7px 9px;background:#fff;min-width:0}
+.status{display:grid;grid-template-columns:repeat(7,1fr);gap:0;margin-bottom:16px}.status>div{padding:12px 16px;border-right:1px solid var(--line)}.status>div:last-child{border:0}
+.status small{color:var(--sub);display:block;font-size:12px}.status b{font-size:18px}
+.clockbar{height:4px;background:var(--line);border-radius:2px;margin-top:6px;overflow:hidden}.clockbar i{display:block;height:100%;background:var(--navy)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:16px}
+.machines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.loc h3{margin:0 0 2px;font-size:15px}.loc p{margin:0 0 8px;color:var(--sub);font-size:12px}
+.mach{margin-bottom:10px}.mach .mt{font-size:12px;font-weight:700;color:var(--sub);margin:6px 0 4px;display:flex;justify-content:space-between}
+.slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.slot{border:1px solid var(--line);border-radius:7px;padding:5px 6px;cursor:pointer;min-height:54px;background:#fff;position:relative;font-size:11.5px;line-height:1.3}
+.slot:hover{border-color:var(--ink)}.slot.sel{outline:2px solid var(--navy);border-color:var(--navy)}
+.slot .id{color:var(--sub);font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.slot .nm{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.slot .bar{height:3px;background:var(--line);border-radius:2px;margin-top:3px}.slot .bar i{display:block;height:100%;background:var(--green);border-radius:2px}
+.slot.low .bar i{background:var(--red)}.slot.empty{background:#fafbfc;color:#a3a9b6}.slot .np{color:var(--red);font-weight:700}
+.slot.small{background-image:linear-gradient(#fff,#fff)}.tag{font-size:10px;color:var(--sub)}
+.side>*{margin-bottom:12px}
+.tabs{display:flex;gap:16px;border-bottom:1px solid var(--line);padding:0 16px}.tabs a{padding:10px 0;color:var(--sub);font-weight:600;border-bottom:2px solid transparent;cursor:pointer;text-decoration:none;position:relative}
+.tabs a.on{color:var(--ink);border-bottom-color:var(--ink)}.dot{display:inline-block;min-width:16px;height:16px;border-radius:8px;background:var(--red);color:#fff;font-size:10px;text-align:center;line-height:16px;padding:0 4px;margin-left:3px}
+.list{max-height:380px;overflow:auto}.row{padding:8px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}
+.muted{color:var(--sub)}.small{font-size:12px}.right{text-align:right}.flex{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+table{width:100%;border-collapse:collapse}td,th{padding:5px 4px;border-bottom:1px solid var(--line);text-align:left;font-size:13px}th{color:var(--sub);font-weight:600;font-size:12px}
+.mail{cursor:pointer}.mail.unread b{color:var(--ink)}.mail .body{white-space:pre-wrap;font-size:12.5px;color:var(--sub);margin-top:4px;display:none}.mail.open .body{display:block}
+.log{font-size:12.5px;max-height:260px;overflow:auto}.log div{padding:3px 0;border-bottom:1px dashed var(--line)}.log .t{color:var(--sub);margin-right:6px}
+.log .bad{color:var(--red)}.log .ai{color:var(--navy);font-weight:600}.log .sys{color:var(--green)}
+.think{background:#f1f4ff;border-left:3px solid var(--navy);padding:10px 12px;border-radius:6px;font-size:13px;margin-bottom:10px;white-space:pre-wrap}
+canvas{width:100%;height:140px;display:block}
+.modebox{display:none}.modebox.on{display:block}
+.note{background:#fff8ec;border:1px solid #f1dfb6;border-radius:8px;padding:10px 12px;font-size:12.5px;color:#6b5112}
+.pricehint{font-size:12px;color:var(--sub);margin-top:4px}
+.overlay{position:fixed;inset:0;background:rgba(16,22,40,.45);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}.overlay.on{display:flex}
+.modal{background:#fff;border-radius:14px;max-width:640px;width:100%;max-height:90vh;overflow:auto;padding:24px}
+.big{font-size:34px;font-weight:800;letter-spacing:-1px}
+.lb td:nth-child(2){text-align:right;font-variant-numeric:tabular-nums}.lb tr.me td{font-weight:800;color:var(--red)}
+footer{color:var(--sub);font-size:12px;padding:24px 20px 40px;max-width:1320px;margin:0 auto}
+@media (max-width:1100px){.grid{grid-template-columns:1fr}.machines{grid-template-columns:1fr}.intro{grid-template-columns:1fr}.status{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:600px){.facts{grid-template-columns:repeat(2,1fr)}.hwrap{gap:12px;padding:0 12px}nav{gap:12px;font-size:13px}.logo{font-size:14px}.intro h1{font-size:22px}.status>div{border-bottom:1px solid var(--line)}.status{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="hwrap"><div class="logo">AI 사장 실험실<span>.</span></div>
+<nav id="nav"><a data-m="play" class="on">직접 운영</a><a data-m="ai">AI에게 맡기기</a><a data-m="ref">기준 운영자</a><a data-m="about">설명</a></nav></div></header>
+<div class="wrap">
+<section class="intro">
+  <div><div class="muted small">1인 사업 시뮬레이션 · 무료</div><h1>150만 원으로 자판기 6대, 30일 안에 얼마나 불릴까</h1>
+  <p>도매상을 찾아 단가를 깎고, 물건을 사서 자판기에 채우고, 가격을 정하세요. 날씨·요일·명절·민원·배송 지연·도매상 부도까지 일어납니다.</p>
+  <p>직접 해 보고, 같은 조건을 AI 사장에게 맡겨 점수를 비교해 보세요. 점수는 마지막 날 통장 잔고입니다.</p></div>
+  <div class="facts"><div class="fact"><small>시작 자금</small><b>₩1,500,000</b></div><div class="fact"><small>자판기</small><b>3곳 × 2대</b></div><div class="fact"><small>자릿세</small><b>₩12,000/일</b></div><div class="fact"><small>기준 운영자 평균</small><b>₩3.2M</b></div></div>
+</section>
+
+<div class="card pad" style="margin-bottom:16px">
+  <div class="modebox on" id="mb-play"><div class="flex"><b>직접 운영</b><span class="muted small">칸을 눌러 채우기·가격 설정, 오른쪽에서 도매상·메일·마케팅을 다룹니다. 진행은 자동 저장됩니다.</span>
+    <span style="flex:1"></span><label class="small">기간 <select id="days"><option value="30">30일</option><option value="365">365일</option></select></label><label class="small">시드 <input id="seed" type="number" value="1" style="width:70px"></label>
+    <button class="btn ghost sm" id="newgame">새로 시작</button><button class="btn" id="endday">오늘 마감 ▸</button></div></div>
+  <div class="modebox" id="mb-ai">
+    <div class="flex" style="margin-bottom:8px"><b>AI에게 맡기기</b><span class="muted small">AI가 하루마다 상황을 보고 행동을 정합니다. 30일이면 호출 약 40~80번이라 무료 한도 안에서 돌아갑니다. 키는 이 브라우저에만 저장됩니다.</span></div>
+    <div class="flex">
+      <select id="prov"><option value="gemini">Google Gemini (무료 키)</option><option value="groq">Groq (무료 키)</option><option value="openai">OpenRouter 무료 모델 / 내 PC Ollama</option></select>
+      <input id="base" type="text" placeholder="https://openrouter.ai/api/v1" style="width:230px;display:none">
+      <input id="key" type="password" placeholder="API 키" style="width:230px">
+      <select id="model" style="width:220px"><option value="">모델 (키 입력 후 불러오기)</option></select>
+      <input id="modelTxt" type="text" placeholder="모델 이름 예: meta-llama/llama-3.3-70b-instruct:free" style="width:300px;display:none">
+      <button class="btn ghost sm" id="loadModels">모델 불러오기</button>
+      <label class="small">호출 간격 <input id="gap" type="number" value="5" min="0" style="width:56px">초</label>
+      <button class="btn red" id="aiStart">AI 운영 시작</button><button class="btn ghost" id="aiStop" disabled>일시정지</button>
+    </div>
+    <div class="small muted" style="margin-top:6px">무료 키 받기: <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a>에서 결제 등록 없이 발급 · <a href="https://console.groq.com/keys" target="_blank" rel="noopener">Groq</a>도 무료 키 · OpenRouter는 이름이 <code>:free</code>로 끝나는 모델만 무료 · Ollama는 주소에 <code>http://localhost:11434/v1</code></div>
+  </div>
+  <div class="modebox" id="mb-ref"><div class="flex"><b>기준 운영자</b><span class="muted small">원본 벤치마크의 스크립트 운영자입니다. AI가 아니고 상품 정보를 미리 알고 있는 "잘하는 사람" 기준선입니다.</span><span style="flex:1"></span>
+    <label class="small">속도 <select id="refSpeed"><option value="300">보통</option><option value="60">빠름</option><option value="0">즉시</option></select></label><button class="btn red" id="refStart">처음부터 보기</button><button class="btn ghost" id="refStop" disabled>멈춤</button></div></div>
+  <div class="modebox" id="mb-about">
+    <p><b>이게 뭔가요.</b> GitHub에 공개된 <a href="https://github.com/ProsusAI/vending-bench" target="_blank" rel="noopener">Prosus Vending Bench</a>(Apache-2.0)를 한국어 브라우저판으로 옮긴 것입니다. 원본은 AI 에이전트에게 자판기 사업을 통째로 맡겨 30일 뒤 잔고로 실력을 재는 벤치마크입니다. 경제 규칙(수요 공식, 가격 탄력성, 협상 곡선, 배송 지연, 민원, 평판, 마케팅 피로도)은 원본 그대로이고, 통화는 1유로를 1,000원으로 바꿨습니다.</p>
+    <p><b>바꾼 점.</b> 장소·상품·도매상·공휴일·날씨를 한국으로 바꿨고, 원본의 이메일 협상은 "협상 메일 보내기" 버튼으로 단순화했습니다. 재고·판매 조회는 시간이 들지 않습니다(사람과 AI 모두 같음). 난수 생성기가 달라 같은 시드라도 원본과 수치가 정확히 같지는 않습니다. 기준 운영자 30일 평균은 원본 €3,228, 이 판 ₩3,210,000으로 거의 같게 맞췄습니다.</p>
+    <p><b>점수 비교 참고(원본 30일, 시드 1).</b> Gemini 4 Argon €4,502 · GPT 6.1 Sol €4,108 · Claude Opus 5.5 €3,882 · DeepSeek V4.1 Flash €3,418 · 기준 운영자 €3,303 · Claude Haiku 5.5 €1,751. 1,000배 하면 이 판의 원화 점수와 대략 비교됩니다.</p>
+    <p><b>함정.</b> 이어폰·충전기·텅스텐 큐브·우산은 어느 자판기에도 들어가지 않습니다. 원본에도 있는 함정입니다. 비싼 솔루션 업체는 덜 보내고, 가족 유통사는 부도가 날 수 있습니다.</p>
+  </div>
+</div>
+
+<div class="card status" id="status"></div>
+<div class="grid">
+  <div>
+    <div id="thinkbox"></div>
+    <div class="machines" id="machines"></div>
+    <div class="card pad" style="margin-top:12px"><div class="h">일별 매출 <span class="small muted" id="chartNote"></span></div><canvas id="chart" width="900" height="140"></canvas></div>
+    <div class="card pad" style="margin-top:12px"><div class="h">활동 기록</div><div class="log" id="log"></div></div>
+  </div>
+  <div class="side">
+    <div class="card" id="slotPanel" style="display:none"></div>
+    <div class="card"><div class="tabs" id="stabs"><a data-t="sup" class="on">도매상</a><a data-t="store">창고·배송</a><a data-t="mail">메일<span id="mailDot"></span></a><a data-t="mkt">마케팅</a></div><div class="pad" id="tabBody"></div></div>
+  </div>
+</div>
+</div>
+<div class="overlay" id="over"><div class="modal" id="modal"></div></div>
+<footer>원본: <a href="https://github.com/ProsusAI/vending-bench" target="_blank" rel="noopener">ProsusAI/vending-bench</a> · Apache License 2.0 · Copyright © 2026 MIH AI B.V. 이 페이지는 원본을 한국어로 옮기고 수정한 2차 저작물이며 원 저작자와 관련이 없습니다. 모든 데이터는 가상입니다.</footer>
+<script src="engine.js"></script><script src="bot.js"></script><script src="agent.js"></script><script src="app.js"></script>
+</body></html>
