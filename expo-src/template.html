@@ -137,6 +137,34 @@ nav.menu a .n{font-size:12px;color:var(--blue);font-weight:700;margin-left:3px}
 footer{margin-top:70px;background:var(--soft);padding:34px 0 50px;font-size:13px;color:var(--sub)}
 footer b{color:var(--ink)}
 footer a{color:var(--sub)}
+.acct{display:flex;align-items:center;gap:14px;font-size:14px;white-space:nowrap;flex:none}
+.acct button{background:none;border:0;padding:6px 0;cursor:pointer;color:var(--sub)}
+.acct button:hover{color:var(--ink)}
+.acct .who{color:var(--ink);font-weight:600}
+.acct #acctBtn.in{color:var(--blue);font-weight:700}
+dialog.lg{border:0;border-radius:16px;padding:0;width:min(400px,calc(100vw - 32px));box-shadow:0 20px 60px rgba(20,22,27,.22);color:var(--ink)}
+dialog.lg::backdrop{background:rgba(20,22,27,.45)}
+.lg form{padding:30px 30px 26px;position:relative}
+.lg h2{margin:0 0 6px;font-size:22px;letter-spacing:-.02em}
+.lg .note{margin:0 0 18px;color:var(--sub);font-size:14px}
+.lg .tabs{display:flex;gap:22px;border-bottom:1px solid var(--line);margin-bottom:18px}
+.lg .tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:8px 0 9px;margin-bottom:-1px;cursor:pointer;color:var(--sub);font-size:15px}
+.lg .tabs button.on{color:var(--ink);font-weight:700;border-bottom-color:var(--blue)}
+.lg label{display:block;font-size:13px;color:var(--sub);margin-bottom:12px}
+.lg input{display:block;width:100%;margin-top:5px;height:46px;border:1px solid #d5d8e0;border-radius:10px;padding:0 14px;font:inherit;font-size:16px;color:var(--ink)}
+.lg input:focus{outline:none;border-color:var(--blue)}
+.lg .hint{font-size:12px;color:var(--dim);margin-top:4px;display:block}
+.lg .err{min-height:20px;margin:2px 0 8px;color:#c92a2a;font-size:13px}
+.lg .go{width:100%;height:48px;border:0;border-radius:10px;background:var(--blue);color:#fff;font-weight:700;font-size:16px;cursor:pointer}
+.lg .go:disabled{opacity:.6;cursor:default}
+.lg .or{display:flex;align-items:center;gap:12px;color:var(--dim);font-size:13px;margin:16px 0}
+.lg .or:before,.lg .or:after{content:"";flex:1;height:1px;background:var(--line)}
+.lg .gg{width:100%;height:48px;border:1px solid #d5d8e0;border-radius:10px;background:#fff;font-weight:600;font-size:15px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px}
+.lg .gg:hover{background:var(--soft)}
+.lg .gg svg{width:18px;height:18px}
+.lg .foot{margin:16px 0 0;font-size:12px;color:var(--dim)}
+.lg .x{position:absolute;top:14px;right:16px;background:none;border:0;font-size:24px;line-height:1;color:var(--dim);cursor:pointer;padding:4px}
+.empty .lgo{margin-top:14px;background:none;border:0;color:var(--blue);font-weight:700;cursor:pointer;font-size:15px;text-decoration:underline;text-underline-offset:3px}
 [hidden]{display:none!important}
 :focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 @media (max-width:980px){
@@ -151,6 +179,7 @@ footer a{color:var(--sub)}
   .logo svg{width:26px;height:26px}
   nav.menu{gap:18px;font-size:14px}
   nav.menu a{padding:16px 0 15px}
+  .acct .who{display:none}
   .hero .wrap{padding-top:34px;padding-bottom:30px}
   .hero h1{font-size:30px}
   .hero p.lead{font-size:15px;margin-bottom:20px}
@@ -185,6 +214,7 @@ footer a{color:var(--sub)}
     <a href="#new" data-view="new">새로 등록<span class="n">{{N_NEW}}</span></a>
     <a href="#saved" data-view="saved">관심 전시<span class="n" id="savedN"></span></a>
   </nav>
+  <div class="acct"><span class="who" id="acctWho" hidden></span><button type="button" id="acctBtn">로그인</button></div>
 </div></header>
 
 <div id="listView">
@@ -250,6 +280,22 @@ footer a{color:var(--sub)}
 <footer><div class="wrap">
   <b>{{TITLE}}</b> · 자료 출처: 한국전시산업진흥회, 대한무역투자진흥공사(공공데이터포털). 각 전시회 정보의 권리는 주최 측에 있습니다. · 마지막 갱신 {{UPDATED}}
 </div></footer>
+<dialog class="lg" id="lg" aria-labelledby="lgT">
+<form id="lgF" novalidate>
+  <button type="button" class="x" id="lgX" aria-label="닫기">×</button>
+  <h2 id="lgT">로그인</h2>
+  <p class="note" id="lgNote">로그인하면 관심 전시가 내 계정에 저장되어 어느 기기에서나 볼 수 있습니다.</p>
+  <div class="tabs" role="tablist"><button type="button" data-m="in" class="on" role="tab">로그인</button><button type="button" data-m="up" role="tab">회원가입</button></div>
+  <label>아이디<input id="lgId" name="username" autocomplete="username" autocapitalize="off" spellcheck="false" maxlength="20"><span class="hint" id="lgIdH" hidden>영문 소문자·숫자·밑줄(_) 4~20자</span></label>
+  <label>비밀번호<input id="lgPw" name="password" type="password" autocomplete="current-password"><span class="hint" id="lgPwH" hidden>6자 이상</span></label>
+  <label id="lgPw2L" hidden>비밀번호 확인<input id="lgPw2" type="password" autocomplete="new-password"></label>
+  <p class="err" id="lgErr" role="alert"></p>
+  <button type="submit" class="go" id="lgGo">로그인</button>
+  <div class="or">또는</div>
+  <button type="button" class="gg" id="lgG"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>Google 계정으로 계속</button>
+  <p class="foot" id="lgFoot">아이디로 가입한 계정은 비밀번호를 찾을 수 없으니 꼭 기억해 두세요. 이메일 등 다른 정보는 받지 않습니다.</p>
+</form>
+</dialog>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
@@ -265,8 +311,9 @@ const T=new Date();T.setHours(0,0,0,0);const TODAY=ymd(T);
 const plus=n=>{const d=new Date(T);d.setDate(d.getDate()+n);return ymd(d)};
 const monthRange=(y,m)=>[ymd(new Date(y,m,1)),ymd(new Date(y,m+1,0))];
 const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),2200)};
-let saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('expo-saved')||'[]'))}catch(e){}
-const saveSaved=()=>{try{localStorage.setItem('expo-saved',JSON.stringify([...saved]))}catch(e){}};
+let saved=new Set(),user=null;
+const EX=window.EXPO={toast};
+const saveSaved=()=>{if(EX.sync)EX.sync([...saved])};
 let view='all',mode='list',limit=150,calY=T.getFullYear(),calM=T.getMonth(),shown=[];
 
 for(const r of rows){const d=r.dataset,dd=r.querySelector('.dd');
@@ -303,6 +350,7 @@ function apply(keep){
   $('#more').hidden=mode!=='list'||shown.length<=limit;
   $('#more').textContent=`더 보기 (${(shown.length-limit).toLocaleString()}건 남음)`;
   $('#empty').hidden=shown.length>0||mode!=='list';
+  $('#empty').innerHTML=view==='saved'?(user?'<b>아직 담은 전시회가 없습니다</b>목록에서 ☆ 관심을 누르면 여기에 모입니다.':'<b>로그인하면 관심 전시를 모아 볼 수 있습니다</b>내 계정에 저장되어 다른 기기에서도 그대로 보입니다.<br><button type="button" class="lgo" data-login>로그인 또는 회원가입</button>'):'<b>조건에 맞는 전시회가 없습니다</b>분야나 시기를 넓혀 보세요.';
   $('#list').hidden=mode!=='list';$('#cal').hidden=mode!=='cal';
   const label={all:'전체',domestic:'국내 전시',overseas:'해외 전시',new:'최근 7일 새로 등록',saved:'관심 전시'}[view];
   $('#count').innerHTML=`${label} <b>${shown.length.toLocaleString()}</b>건`;
@@ -369,7 +417,8 @@ $('#more').onclick=()=>{limit+=300;apply(true)};
 const paintStars=()=>{$$('.star').forEach(b=>b.setAttribute('aria-pressed',saved.has(DATA[+b.dataset.i].k)));$('#savedN').textContent=saved.size||''};
 document.addEventListener('click',e=>{
   const s=e.target.closest('button.star');
-  if(s){const k=DATA[+s.dataset.i].k;if(saved.has(k)){saved.delete(k);toast('관심 전시에서 뺐습니다')}else{saved.add(k);toast('관심 전시에 담았습니다')}saveSaved();paintStars();if(view==='saved')apply(true);return}
+  if(s){if(!user){openLogin('관심 전시는 로그인한 뒤 내 계정에 저장됩니다.');return}const k=DATA[+s.dataset.i].k;if(saved.has(k)){saved.delete(k);toast('관심 전시에서 뺐습니다')}else{saved.add(k);toast('관심 전시에 담았습니다')}saveSaved();paintStars();if(view==='saved')apply(true);return}
+  if(e.target.closest('[data-login]')){openLogin();return}
   const b=e.target.closest('button.ics');if(b)ics(DATA[+b.dataset.i],+b.dataset.i);
 });
 
@@ -390,9 +439,70 @@ const P=new URLSearchParams(location.search);
 const setSel=(s,v)=>{if(v&&[...$(s).options].some(o=>o.value===v))$(s).value=v};
 if([...P.keys()].length){setSel('#fCat',P.get('cat'));setSel('#fWhen',P.get('when'));setSel('#fPlace',P.get('place'));$('#fQ').value=P.get('q')||'';if(P.get('mode')==='cal')mode='cal'}
 else{try{const f=JSON.parse(localStorage.getItem('expo-f')||'{}');setSel('#fCat',f.cat);setSel('#fPlace',f.place)}catch(e){}}
+const lg=$('#lg');let lgMode='in';
+const ERR={'auth/invalid-credential':'아이디나 비밀번호가 맞지 않습니다.','auth/wrong-password':'아이디나 비밀번호가 맞지 않습니다.','auth/user-not-found':'아이디나 비밀번호가 맞지 않습니다.','auth/invalid-email':'아이디나 비밀번호가 맞지 않습니다.',
+ 'auth/email-already-in-use':'이미 쓰고 있는 아이디입니다. 다른 아이디를 정해 주세요.','auth/weak-password':'비밀번호는 6자 이상으로 정해 주세요.','auth/too-many-requests':'시도가 너무 많았습니다. 잠시 뒤 다시 해 주세요.',
+ 'auth/network-request-failed':'인터넷 연결을 확인해 주세요.','auth/popup-closed-by-user':'','auth/cancelled-popup-request':''};
+const lgErr=t=>{$('#lgErr').textContent=t||''};
+function lgSet(m){lgMode=m;const up=m==='up';
+  $$('#lg .tabs button').forEach(b=>b.classList.toggle('on',b.dataset.m===m));
+  $('#lgT').textContent=up?'회원가입':'로그인';$('#lgGo').textContent=up?'가입하고 시작하기':'로그인';
+  $('#lgPw2L').hidden=!up;$('#lgIdH').hidden=!up;$('#lgPwH').hidden=!up;
+  $('#lgPw').autocomplete=up?'new-password':'current-password';lgErr('')}
+function openLogin(msg){if(!EX.ready){toast(EX.failed?'로그인 기능을 불러오지 못했습니다. 새로고침해 주세요':'로그인 기능을 불러오는 중입니다');return}
+  $('#lgNote').textContent=msg||'로그인하면 관심 전시가 내 계정에 저장되어 어느 기기에서나 볼 수 있습니다.';lgSet('in');
+  $('#lgPw').value='';$('#lgPw2').value='';if(!lg.open)lg.showModal();setTimeout(()=>$('#lgId').focus(),30)}
+$$('#lg .tabs button').forEach(b=>b.onclick=()=>{lgSet(b.dataset.m);$('#lgId').focus()});
+$('#lgX').onclick=()=>lg.close();
+lg.addEventListener('click',e=>{if(e.target===lg)lg.close()});
+$('#lgF').addEventListener('submit',async e=>{e.preventDefault();
+  const id=$('#lgId').value.trim().toLowerCase(),pw=$('#lgPw').value;
+  if(!id||!pw)return lgErr('아이디와 비밀번호를 입력해 주세요.');
+  if(lgMode==='up'){
+    if(!/^[a-z0-9_]{4,20}$/.test(id))return lgErr('아이디는 영문 소문자·숫자·밑줄(_)로 4~20자입니다.');
+    if(pw.length<6)return lgErr('비밀번호는 6자 이상으로 정해 주세요.');
+    if(pw!==$('#lgPw2').value)return lgErr('비밀번호 확인이 맞지 않습니다.');}
+  const go=$('#lgGo');go.disabled=true;lgErr('');
+  try{await (lgMode==='up'?EX.signUp(id,pw):EX.signIn(id,pw));lg.close();toast(lgMode==='up'?`${id} 님, 가입을 환영합니다`:`${id} 님, 반갑습니다`)}
+  catch(x){lgErr(ERR[x.code]??'잠시 문제가 생겼습니다. 다시 해 주세요.')}
+  finally{go.disabled=false}});
+$('#lgG').onclick=async()=>{lgErr('');try{await EX.google();if(lg.open)lg.close()}catch(x){lgErr(ERR[x.code]??'Google 로그인에 실패했습니다. 다시 해 주세요.')}};
+$('#acctBtn').onclick=async()=>{if(user){await EX.signOut();toast('로그아웃했습니다')}else openLogin()};
+EX.setUser=u=>{user=u;$('#acctWho').hidden=!u;$('#acctWho').textContent=u?u.name+' 님':'';
+  const b=$('#acctBtn');b.textContent=u?'로그아웃':'로그인';
+  if(!u){saved=new Set();EX.sync=null;paintStars();apply(true)}};
+EX.setSaved=a=>{saved=new Set(a);paintStars();if(view==='saved')apply(true)};
+EX.takeLocal=()=>{let a=[];try{a=JSON.parse(localStorage.getItem('expo-saved')||'[]');localStorage.removeItem('expo-saved')}catch(e){}return a};
 $$('nav.menu .n').forEach(n=>{if(n.textContent.trim()==='0')n.textContent=''});
 paintMode();paintStars();setView(fromHash());
 }
+</script>
+<script type="module">
+const EX=window.EXPO,DOM='@id.expo-moa.app',B='https://www.gstatic.com/firebasejs/13.5.0/';
+const cfg={apiKey:"AIzaSyCVXR4LZXkgMySr-oHgfsmzpk3uDVk8E6o",authDomain:"expo-moa.firebaseapp.com",projectId:"expo-moa",storageBucket:"expo-moa.firebasestorage.app",messagingSenderId:"409681044998",appId:"1:409681044998:web:ff49fd7ac1262359b6c587"};
+try{
+  const [{initializeApp},A,F]=await Promise.all([import(B+'firebase-app.js'),import(B+'firebase-auth.js'),import(B+'firebase-firestore.js')]);
+  const app=initializeApp(cfg),auth=A.getAuth(app),db=F.getFirestore(app);auth.languageCode='ko';
+  let off=null;
+  A.onAuthStateChanged(auth,u=>{
+    if(off){off();off=null}
+    if(!u){EX.setUser(null);return}
+    const ref=F.doc(db,'users',u.uid),em=u.email||'';
+    EX.setUser({name:em.endsWith(DOM)?em.slice(0,-DOM.length):(u.displayName||em||'회원')});
+    const put=a=>F.setDoc(ref,{saved:a,updated:F.serverTimestamp()},{merge:true}).catch(()=>EX.toast('저장하지 못했습니다. 잠시 뒤 다시 해 주세요'));
+    EX.sync=put;let first=true;
+    off=F.onSnapshot(ref,snap=>{
+      let a=(snap.exists()&&snap.data().saved)||[];
+      if(first){first=false;const loc=EX.takeLocal();const m=[...new Set([...a,...loc])];if(m.length!==a.length){a=m;put(m)}}
+      EX.setSaved(a);
+    },()=>EX.toast('관심 전시를 불러오지 못했습니다'));
+  });
+  EX.signIn=(id,pw)=>A.signInWithEmailAndPassword(auth,id+DOM,pw);
+  EX.signUp=(id,pw)=>A.createUserWithEmailAndPassword(auth,id+DOM,pw);
+  EX.google=async()=>{const pv=new A.GoogleAuthProvider();try{return await A.signInWithPopup(auth,pv)}catch(e){if(e.code==='auth/popup-blocked'||e.code==='auth/operation-not-supported-in-this-environment')return A.signInWithRedirect(auth,pv);throw e}};
+  EX.signOut=()=>A.signOut(auth);
+  EX.ready=true;
+}catch(e){EX.failed=true;console.error(e)}
 </script>
 </body>
 </html>
