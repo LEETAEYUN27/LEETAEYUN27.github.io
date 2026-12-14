@@ -10,7 +10,8 @@
 "meta": "별 1,274",
 "pub": "2026-12-08",
 "seen": "2026-12-14",
-"score": 1275
+"score": 1275,
+"ko": "잠자는 동안 남은 AI 토큰을 사용하여 노트의 아이디어를 프로젝트로 전환합니다."
 },
 {
 "id": "gh:warpdotdev/open-factory-spec",
@@ -23,7 +24,8 @@
 "meta": "별 1,259",
 "pub": "2026-12-09",
 "seen": "2026-12-14",
-"score": 1259
+"score": 1259,
+"ko": "Open Factory Spec은 소프트웨어 팩토리 구축을 위한 공개적이고 선언적인 사양입니다."
 },
 {
 "id": "gh:ThinkOffApp/tensorfold-iphone",
@@ -36,7 +38,8 @@
 "meta": "별 394",
 "pub": "2026-12-08",
 "seen": "2026-12-14",
-"score": 394
+"score": 394,
+"ko": "iPhone용 TensorFold: 8GB iPhone(미리보기)에서 Qwen4-35B-A3B를 실행하는 오프라인 음성 및 문자 채팅입니다. 앱: AGPL-3.0. 텐서폴드 엔진: 아파치 2.0."
 },
 {
 "id": "gh:bubugx/lumo",
@@ -49,7 +52,8 @@
 "meta": "별 289",
 "pub": "2026-12-08",
 "seen": "2026-12-14",
-"score": 289
+"score": 289,
+"ko": "Lumo · 에이전트 협업, 플러그인 확장 및 프라이빗 배포를 지원하는 로컬 우선 AI 워크벤치"
 },
 {
 "id": "gh:AFangTeam/TriBody-Agents",
@@ -62,7 +66,8 @@
 "meta": "별 235",
 "pub": "2026-12-08",
 "seen": "2026-12-14",
-"score": 235
+"score": 235,
+"ko": "자동 반중력 할당량 및 활동 추적 기능을 갖춘 다중 에이전트 조종석 및 3D 궤도. 3체 다중 에이전트 모니터링 플랫폼은 반중력 할당량과 활동 추적을 자동으로 동기화합니다."
 },
 {
 "id": "gh:MANMAY01-bug/local-llm-chat-ui",
@@ -75,7 +80,8 @@
 "meta": "별 224",
 "pub": "2026-12-11",
 "seen": "2026-12-14",
-"score": 224
+"score": 224,
+"ko": "로컬 GGUF 모델과의 채팅을 위한 휴대용 Windows exe - 실행하고 .gguf 파일을 선택하고 localhost를 통해 브라우저 채팅 UI를 얻으세요. 설치 없음, 클라우드 없음, API 없음"
 },
 {
 "id": "gh:MassLab-SII/WorldAAKit",
@@ -88,7 +94,8 @@
 "meta": "별 218",
 "pub": "2026-12-08",
 "seen": "2026-12-14",
-"score": 218
+"score": 218,
+"ko": "시각적 이해, 비디오 생성, 대화형 세계 응답 및 로봇 제어를 포괄하는 세계 모델을 위한 WorldAA의 통합 평가 툴킷입니다."
 },
 {
 "id": "gh:HyunSeob/droidpod",
@@ -101,7 +108,8 @@
 "meta": "별 210",
 "pub": "2026-12-10",
 "seen": "2026-12-14",
-"score": 210
+"score": 210,
+"ko": "AI 에이전트에게 실제 전화를 주세요. 예비 Android를 원격 MCP 서버로 전환하세요. 하나의 APK로 PC나 루트가 필요하지 않습니다."
 },
 {
 "id": "gh:Generated-Computers/GCPU",
@@ -114,7 +122,8 @@
 "meta": "별 194",
 "pub": "2026-12-09",
 "seen": "2026-12-14",
-"score": 194
+"score": 194,
+"ko": "완전히 GPU 내부에서 실행되는 AI 에이전트용 운영 체제입니다."
 },
 {
 "id": "gh:EH-bitcoin/true-story-video",
@@ -127,7 +136,8 @@
 "meta": "별 180",
 "pub": "2026-12-08",
 "seen": "2026-12-14",
-"score": 180
+"score": 180,
+"ko": "주요 소스를 짧은 다큐멘터리로 바꾸는 에이전트 기술입니다. 재생 가능한 예제와 로컬 FFmpeg 검토자가 포함되어 있습니다."
 },
 {
 "id": "gh:future-agi/omega",
@@ -140,7 +150,8 @@
 "meta": "별 156",
 "pub": "2026-12-10",
 "seen": "2026-12-14",
-"score": 156
+"score": 156,
+"ko": "장기간 실행되고 자체 개선되는 자율 AI 에이전트 및 에이전트 팀을 위한 차세대 오픈 소스 프레임워크(Apache-2.0)"
 },
 {
 "id": "itch:https://megadriverob.itch.io/bosconian-md",
@@ -154,7 +165,8 @@
 "free": true,
 "pub": "2026-12-12",
 "seen": "2026-12-14",
-"score": 100
+"score": 100,
+"ko": "이제 Sega Mega Drive와 Genesis에서 X68000 게임을 플레이할 수 있습니다!"
 },
 {
 "id": "hn:50861666",
@@ -169,7 +181,23 @@
 "pub": "2026-12-12",
 "seen": "2026-12-14",
 "score": 100,
-"img_tried": true
+"img_tried": true,
+"ko": "AI 시대: 1700년 이후 인공지능의 공개 연대표"
+},
+{
+"id": "itch:https://bog146.itch.io/1-genesis-god-simulator-ai-evolution",
+"k": "게임",
+"t": "1.  \t• Genesis: God Simulator & AI Evolution",
+"s": "3. • God sandbox simulator with self-learning AI civilizations evolving from Stone Age to Space.",
+"u": "https://bog146.itch.io/1-genesis-god-simulator-ai-evolution",
+"img": "https://img.itch.zone/aW1nLzMzODM1NTY3LnBuZw==/315x250%23c/EGnzL8.png",
+"src": "itch.io",
+"meta": "Simulation",
+"free": true,
+"pub": "2026-12-14",
+"seen": "2026-12-14",
+"score": 100,
+"ko": "3. • God sandbox simulator with self-learning AI civilizations evolving from Stone Age to Space."
 },
 {
 "id": "itch:https://ravelogamesproductions.itch.io/galacticalwars",
@@ -183,7 +211,38 @@
 "free": true,
 "pub": "2026-12-14",
 "seen": "2026-12-14",
-"score": 99
+"score": 99,
+"ko": "은하계 전쟁"
+},
+{
+"id": "itch:https://bentolp30.itch.io/factory-of-wood-joshy-boi",
+"k": "게임",
+"t": "Factory of Wood Joshy Boi",
+"s": "",
+"u": "https://bentolp30.itch.io/factory-of-wood-joshy-boi",
+"img": "https://img.itch.zone/aW1nLzMzNzQ4NTc0LnBuZw==/315x250%23c/PrllGB.png",
+"src": "itch.io",
+"meta": "Adventure",
+"free": true,
+"pub": "2026-12-12",
+"seen": "2026-12-14",
+"score": 99,
+"ko": "Factory of Wood Joshy Boi"
+},
+{
+"id": "itch:https://mrx0e.itch.io/we-come-in-peace-probably",
+"k": "게임",
+"t": "We Come in Peace (Probably)",
+"s": "Screen alien envoys, decode alien slang, spot impostors via X-ray & voice stress, and survive 6 sci-fi diplomacy modes!",
+"u": "https://mrx0e.itch.io/we-come-in-peace-probably",
+"img": "https://img.itch.zone/aW1nLzMzNzk0MDg2LnBuZw==/315x250%23c/Avx00W.png",
+"src": "itch.io",
+"meta": "게임",
+"free": true,
+"pub": "2026-12-13",
+"seen": "2026-12-14",
+"score": 98,
+"ko": "Screen alien envoys, decode alien slang, spot impostors via X-ray & voice stress, and survive 6 sci-fi diplomacy modes!"
 },
 {
 "id": "itch:https://enderkraip.itch.io/bakery-game",
@@ -197,7 +256,23 @@
 "free": true,
 "pub": "2026-12-14",
 "seen": "2026-12-14",
-"score": 97
+"score": 97,
+"ko": "베이킹에 관한 아늑한 픽셀 아트 리모콘입니다. 빵을 굽고 환생하세요!"
+},
+{
+"id": "itch:https://emre-or.itch.io/gull-friday",
+"k": "게임",
+"t": "Gull Friday",
+"s": "A seagull waiter who believes everything you tell him",
+"u": "https://emre-or.itch.io/gull-friday",
+"img": "https://img.itch.zone/aW1nLzMzODE2OTQ1LnBuZw==/315x250%23c/GqqD9f.png",
+"src": "itch.io",
+"meta": "Simulation · Windows",
+"free": true,
+"pub": "2026-12-13",
+"seen": "2026-12-14",
+"score": 97,
+"ko": "A seagull waiter who believes everything you tell him"
 },
 {
 "id": "itch:https://gamearttales.itch.io/brazi-battle-grounds",
@@ -211,7 +286,23 @@
 "free": true,
 "pub": "2026-12-14",
 "seen": "2026-12-14",
-"score": 96
+"score": 96,
+"ko": "Astra 6.3의 한계를 뛰어넘기 위해 재미를 위해 제작된 브라질 FPS입니다. 마음은 파괴되고, 세금은 재건됩니다!"
+},
+{
+"id": "itch:https://saberuboiza.itch.io/aida-chat",
+"k": "게임",
+"t": "AIDA CHAT",
+"s": "Chatea con Aida, tu chica IA favorita… hasta que deja de serlo.",
+"u": "https://saberuboiza.itch.io/aida-chat",
+"img": "https://img.itch.zone/aW1nLzMzNjkzNTQ5LnBuZw==/315x250%23c/m9%2BKHu.png",
+"src": "itch.io",
+"meta": "Visual Novel · Windows · Android",
+"free": true,
+"pub": "2026-12-12",
+"seen": "2026-12-14",
+"score": 96,
+"ko": "Chatea con Aida, tu chica IA favorita… hasta que deja de serlo."
 },
 {
 "id": "itch:https://pixelcoon.itch.io/pixelcoon-factory-tycoon",
@@ -225,7 +316,23 @@
 "free": true,
 "pub": "2026-12-12",
 "seen": "2026-12-14",
-"score": 95
+"score": 95,
+"ko": "드릴을 탭하고, 공장 라인을 건설하고, 작업자를 고용하고, 스킬 트리를 잠금 해제하세요. 브라우저에서 무료로 제공되며 당사 팩에서만 제작됩니다."
+},
+{
+"id": "itch:https://pandaouo.itch.io/gun-god",
+"k": "게임",
+"t": "Who's the Gun God?",
+"s": "Offline 3D battle royale in your browser · 50 players · Play on phone or PC",
+"u": "https://pandaouo.itch.io/gun-god",
+"img": "https://img.itch.zone/aW1nLzMzODAwMDgxLnBuZw==/315x250%23c/yEOgHC.png",
+"src": "itch.io",
+"meta": "Shooter",
+"free": true,
+"pub": "2026-12-13",
+"seen": "2026-12-14",
+"score": 95,
+"ko": "Offline 3D battle royale in your browser · 50 players · Play on phone or PC"
 },
 {
 "id": "itch:https://veriyerisgames.itch.io/a-promise-in-pink-10",
@@ -239,7 +346,23 @@
 "free": true,
 "pub": "2026-12-11",
 "seen": "2026-12-14",
-"score": 94
+"score": 94,
+"ko": "핑크 1.0의 약속"
+},
+{
+"id": "itch:https://jetjux.itch.io/first-contact-lost-in-translation",
+"k": "게임",
+"t": "First Contact: Lost in Translation",
+"s": "You come in peace. Your AI translator has other plans.",
+"u": "https://jetjux.itch.io/first-contact-lost-in-translation",
+"img": "https://img.itch.zone/aW1nLzMzODAwMzA2LnBuZw==/315x250%23c/EzRotw.png",
+"src": "itch.io",
+"meta": "게임",
+"free": true,
+"pub": "2026-12-13",
+"seen": "2026-12-14",
+"score": 94,
+"ko": "You come in peace. Your AI translator has other plans."
 },
 {
 "id": "itch:https://buzzwordenabled.itch.io/lumin8",
@@ -253,7 +376,23 @@
 "free": true,
 "pub": "2026-12-14",
 "seen": "2026-12-14",
-"score": 93
+"score": 93,
+"ko": "Commodore 64를 한계까지 밀어붙이는 Lumines 디메이크"
+},
+{
+"id": "itch:https://akdgdd.itch.io/breakdown-complex-fps",
+"k": "게임",
+"t": "BREAKDOWN COMPLEX　FPS",
+"s": "ハイスピード3D WebGL FPS｜多彩な武器・アビリティ・壁走りで戦場を駆け抜けろ！",
+"u": "https://akdgdd.itch.io/breakdown-complex-fps",
+"img": "https://img.itch.zone/aW1nLzMzNzk4MzMxLmpwZw==/315x250%23c/oxzdfE.jpg",
+"src": "itch.io",
+"meta": "Action",
+"free": true,
+"pub": "2026-12-13",
+"seen": "2026-12-14",
+"score": 93,
+"ko": "고속 3D WebGL FPS | 다채로운 무기 · 어빌리티 · 벽 달리기로 전장을 달려라!"
 },
 {
 "id": "itch:https://fsjsulu.itch.io/scrap-return-shift",
@@ -267,7 +406,23 @@
 "free": false,
 "pub": "2026-12-13",
 "seen": "2026-12-14",
-"score": 92
+"score": 92,
+"ko": "스크랩: 복귀 교대"
+},
+{
+"id": "itch:https://omakaseai-lab.itch.io/omakase-token",
+"k": "게임",
+"t": "おまかせ！10億トークン使い切り実験",
+"s": "AIを増殖させて京・垓トークンまで使い切る放置クリッカー。検品は1人。",
+"u": "https://omakaseai-lab.itch.io/omakase-token",
+"img": "https://img.itch.zone/aW1nLzMzNzMwMDg4LnBuZw==/315x250%23c/O6p58q.png",
+"src": "itch.io",
+"meta": "Simulation",
+"free": true,
+"pub": "2026-12-12",
+"seen": "2026-12-14",
+"score": 92,
+"ko": "AI를 증식시켜 쿄・垓 토큰까지 다 사용하는 방치 크리커. 검품은 1명."
 },
 {
 "id": "itch:https://simonbut.itch.io/the-view-from-the-top",
@@ -281,7 +436,23 @@
 "free": true,
 "pub": "2026-12-13",
 "seen": "2026-12-14",
-"score": 91
+"score": 91,
+"ko": "정상에서의 전망"
+},
+{
+"id": "itch:https://bibizyan5.itch.io/last-line-tower-defense-beta",
+"k": "게임",
+"t": "Last Line: Tower Defense",
+"s": "Defend your road against zombies, lava monsters and the Fallen in this tower defense with upgradable towers.",
+"u": "https://bibizyan5.itch.io/last-line-tower-defense-beta",
+"img": "https://img.itch.zone/aW1nLzMzNjgzNDQzLnBuZw==/315x250%23c/i1Ej89.png",
+"src": "itch.io",
+"meta": "Strategy",
+"free": true,
+"pub": "2026-12-11",
+"seen": "2026-12-14",
+"score": 91,
+"ko": "Defend your road against zombies, lava monsters and the Fallen in this tower defense with upgradable towers."
 },
 {
 "id": "itch:https://mouren2333.itch.io/checkpoint-zero",
@@ -295,7 +466,23 @@
 "free": true,
 "pub": "2026-12-13",
 "seen": "2026-12-14",
-"score": 90
+"score": 90,
+"ko": "방문자를 검사하십시오. 이상 현상을 찾아보세요. 평화를 보호하세요."
+},
+{
+"id": "itch:https://big-k-the-based-leader.itch.io/aeonis",
+"k": "게임",
+"t": "Aeonis",
+"s": "Grand Strategy from the Stone Age to the stars, with an AI that writes your dynasty's history.",
+"u": "https://big-k-the-based-leader.itch.io/aeonis",
+"img": "https://img.itch.zone/aW1nLzMzNzEzMjU5LnBuZw==/315x250%23c/jHk9rH.png",
+"src": "itch.io",
+"meta": "Strategy · Windows",
+"free": true,
+"pub": "2026-12-12",
+"seen": "2026-12-14",
+"score": 90,
+"ko": "Grand Strategy from the Stone Age to the stars, with an AI that writes your dynasty's history."
 },
 {
 "id": "itch:https://spyninja07.itch.io/soul-reaper-versus",
@@ -309,7 +496,23 @@
 "free": true,
 "pub": "2026-12-13",
 "seen": "2026-12-14",
-"score": 89
+"score": 89,
+"ko": "Bleach 프랜차이즈를 기반으로 한 경쟁적인 테트리스 팬 게임입니다. 바이브 코딩."
+},
+{
+"id": "itch:https://neeraj-singh23.itch.io/smart-tic-tac-toe-ai",
+"k": "게임",
+"t": "Smart Tic-Tac-Toe AI",
+"s": "Play Tic-Tac-Toe against Easy, Medium, or Impossible AI!",
+"u": "https://neeraj-singh23.itch.io/smart-tic-tac-toe-ai",
+"img": "https://img.itch.zone/aW1nLzMzNjQ4ODc0LmpwZWc=/315x250%23c/EH7ttm.jpeg",
+"src": "itch.io",
+"meta": "Puzzle",
+"free": true,
+"pub": "2026-12-11",
+"seen": "2026-12-14",
+"score": 89,
+"ko": "Play Tic-Tac-Toe against Easy, Medium, or Impossible AI!"
 },
 {
 "id": "itch:https://miiaukaa.itch.io/the-unwritten",
@@ -323,7 +526,23 @@
 "free": true,
 "pub": "2026-12-13",
 "seen": "2026-12-14",
-"score": 88
+"score": 88,
+"ko": "역사가 언제 정확하게 기록되는지 알 수 없습니다. 사람들은 살아남은 기록에 의존하여 역사를 만든다"
+},
+{
+"id": "itch:https://rozanluo.itch.io/ai-tank-carnage",
+"k": "게임",
+"t": "AI Tank Carnage",
+"s": "You pick the tactics. Your AI writes the code. 20 tanks enter. One survives.",
+"u": "https://rozanluo.itch.io/ai-tank-carnage",
+"img": "https://img.itch.zone/aW1nLzMzNjI4NTM4LnBuZw==/315x250%23c/8tnwEn.png",
+"src": "itch.io",
+"meta": "Strategy",
+"free": true,
+"pub": "2026-12-10",
+"seen": "2026-12-14",
+"score": 88,
+"ko": "You pick the tactics. Your AI writes the code. 20 tanks enter. One survives."
 },
 {
 "id": "itch:https://peladodev.itch.io/peter-el-de-los-helados",
@@ -337,7 +556,23 @@
 "free": true,
 "pub": "2026-12-14",
 "seen": "2026-12-14",
-"score": 87
+"score": 87,
+"ko": "피터 엘 데 로스 헬라도스"
+},
+{
+"id": "itch:https://rileywebgames.itch.io/threadfall",
+"k": "게임",
+"t": "Threadfall",
+"s": "Three tales. One thread. A solo AI-narrated RPG: zombie hospital, fantasy fen, kingdom to rule.",
+"u": "https://rileywebgames.itch.io/threadfall",
+"img": "https://img.itch.zone/aW1nLzMzNzczMzY5LnBuZw==/315x250%23c/NvuUUV.png",
+"src": "itch.io",
+"meta": "Role Playing",
+"free": true,
+"pub": "2026-12-13",
+"seen": "2026-12-14",
+"score": 87,
+"ko": "Three tales. One thread. A solo AI-narrated RPG: zombie hospital, fantasy fen, kingdom to rule."
 },
 {
 "id": "itch:https://abodyty60.itch.io/bros-box",
@@ -351,7 +586,23 @@
 "free": true,
 "pub": "2026-12-14",
 "seen": "2026-12-14",
-"score": 86
+"score": 86,
+"ko": "친구들과 함께하는 물리 샌드박스: 물건 생성, 운전, 건설, 비행 및 친구들과 함께 플레이하세요. Windows의 경우."
+},
+{
+"id": "itch:https://sunkeeper7667.itch.io/classicspacegamev3",
+"k": "게임",
+"t": "Classic Space Game Version 3",
+"s": "New bosses, bonus rounds, full Ra AI — beat 157,840?",
+"u": "https://sunkeeper7667.itch.io/classicspacegamev3",
+"img": "https://img.itch.zone/aW1nLzMzODYwODQ2LmpwZWc=/315x250%23c/pMsbsb.jpeg",
+"src": "itch.io",
+"meta": "Shooter",
+"free": true,
+"pub": "2026-12-14",
+"seen": "2026-12-14",
+"score": 86,
+"ko": "New bosses, bonus rounds, full Ra AI — beat 157,840?"
 },
 {
 "id": "itch:https://kori10001.itch.io/atc-game",
@@ -365,7 +616,23 @@
 "free": true,
 "pub": "2026-12-13",
 "seen": "2026-12-14",
-"score": 85
+"score": 85,
+"ko": "LHBP 공항을 특징으로 하는 부다페스트를 기반으로 한 ATC 게임입니다."
+},
+{
+"id": "itch:https://wrenzap.itch.io/gomoku-five-in-a-row-ai",
+"k": "게임",
+"t": "Gomoku — Five in a Row Against a Sharp AI",
+"s": "Five in a row against a sharp AI — three difficulty levels.",
+"u": "https://wrenzap.itch.io/gomoku-five-in-a-row-ai",
+"img": "https://img.itch.zone/aW1nLzMzNjI2NDA1LnBuZw==/315x250%23c/pNm%2Bbz.png",
+"src": "itch.io",
+"meta": "Strategy",
+"free": true,
+"pub": "2026-12-10",
+"seen": "2026-12-14",
+"score": 85,
+"ko": "Five in a row against a sharp AI — three difficulty levels."
 },
 {
 "id": "itch:https://marzz06.itch.io/two-wishes",
@@ -379,7 +646,23 @@
 "free": true,
 "pub": "2026-12-13",
 "seen": "2026-12-14",
-"score": 84
+"score": 84,
+"ko": "한 가지 좋은 소원을 들어주고, 다른 소원은 거절하고, 세상이 지나친 친절로 무너지지 않도록 지켜주세요."
+},
+{
+"id": "itch:https://afirebearrr.itch.io/counterloop-td",
+"k": "게임",
+"t": "Counterloop TD",
+"s": "A tower defense that's really rock-paper-scissors against a petty A.I.",
+"u": "https://afirebearrr.itch.io/counterloop-td",
+"img": "https://img.itch.zone/aW1nLzMzNjY5Mjc0LnBuZw==/315x250%23c/q8Y8ww.png",
+"src": "itch.io",
+"meta": "Strategy",
+"free": true,
+"pub": "2026-12-11",
+"seen": "2026-12-14",
+"score": 84,
+"ko": "A tower defense that's really rock-paper-scissors against a petty A.I."
 },
 {
 "id": "itch:https://fritzmonkor.itch.io/fritz-monkors-traingirl-gacha",
@@ -393,7 +676,23 @@
 "free": true,
 "pub": "2026-12-14",
 "seen": "2026-12-14",
-"score": 83
+"score": 83,
+"ko": "철도 위 전투와 여행 지도가 포함된 기차 테마의 가챠 프로토타입입니다."
+},
+{
+"id": "itch:https://passandplaygames.itch.io/four-in-a-row-online",
+"k": "게임",
+"t": "Four in a Row Online Free: How to Play 4 in a Row, 2 Player or vs Computer",
+"s": "Free four in a row (4 in a row) game: 2 players on one phone, vs computer or online with a friend. Rules and strategy.",
+"u": "https://passandplaygames.itch.io/four-in-a-row-online",
+"img": "https://img.itch.zone/aW1nLzMzNjg3MjMzLnBuZw==/315x250%23c/TevV1x.png",
+"src": "itch.io",
+"meta": "Strategy",
+"free": true,
+"pub": "2026-12-11",
+"seen": "2026-12-14",
+"score": 83,
+"ko": "Free four in a row (4 in a row) game: 2 players on one phone, vs computer or online with a friend. Rules and strategy."
 },
 {
 "id": "itch:https://rupward.itch.io/dribble4life",
@@ -407,7 +706,23 @@
 "free": true,
 "pub": "2026-12-07",
 "seen": "2026-12-14",
-"score": 82
+"score": 82,
+"ko": "얼마나 멀리 드리블할 수 있나요? 코드로 그려진 단일 이미지가 사용되지 않았습니다."
+},
+{
+"id": "itch:https://passandplaygames.itch.io/gomoku-online",
+"k": "게임",
+"t": "Gomoku Online Free: How to Play Five in a Row, Rules, 2 Player or vs Computer",
+"s": "Free gomoku (five in a row) online: 2 players on one phone, vs computer or a friend online. Rules and strategy.",
+"u": "https://passandplaygames.itch.io/gomoku-online",
+"img": "https://img.itch.zone/aW1nLzMzNzE0OTc3LnBuZw==/315x250%23c/HgoBcy.png",
+"src": "itch.io",
+"meta": "Strategy",
+"free": true,
+"pub": "2026-12-12",
+"seen": "2026-12-14",
+"score": 82,
+"ko": "Free gomoku (five in a row) online: 2 players on one phone, vs computer or a friend online. Rules and strategy."
 },
 {
 "id": "itch:https://mythicsteak.itch.io/virus-maker",
@@ -421,7 +736,8 @@
 "free": true,
 "pub": "2026-12-13",
 "seen": "2026-12-14",
-"score": 81
+"score": 81,
+"ko": "자신만의 컴퓨터 바이러스를 만들고 싶었던 적이 있나요??? 글쎄요, (부분적으로) 좋은 소식이 있어요!"
 },
 {
 "id": "hn:50840628",
@@ -436,7 +752,8 @@
 "pub": "2026-12-10",
 "seen": "2026-12-14",
 "score": 81,
-"img_tried": true
+"img_tried": true,
+"ko": "Cekura – 음성 AI의 감성 지능 벤치마킹"
 },
 {
 "id": "itch:https://instant-horror.itch.io/midnight-cat",
@@ -450,7 +767,23 @@
 "free": true,
 "pub": "2026-12-09",
 "seen": "2026-12-14",
-"score": 80
+"score": 80,
+"ko": "이 게임은 무서운 AF입니다"
+},
+{
+"id": "itch:https://livedeck.itch.io/ai-avatar-live",
+"k": "게임",
+"t": "AI Avatar Live – Interactive TikTok LIVE Game",
+"s": "An AI avatar hosts your TikTok LIVE: answers your chat out loud, thanks gifts and tells jokes.",
+"u": "https://livedeck.itch.io/ai-avatar-live",
+"img": "https://img.itch.zone/aW1nLzMzNjEwNDUxLnBuZw==/315x250%23c/CZyziW.png",
+"src": "itch.io",
+"meta": "Simulation",
+"free": true,
+"pub": "2026-12-10",
+"seen": "2026-12-14",
+"score": 80,
+"ko": "An AI avatar hosts your TikTok LIVE: answers your chat out loud, thanks gifts and tells jokes."
 },
 {
 "id": "itch:https://bikegol.itch.io/the-seed",
@@ -464,7 +797,23 @@
 "free": true,
 "pub": "2026-12-13",
 "seen": "2026-12-14",
-"score": 79
+"score": 79,
+"ko": "당신이 지하 깊은 곳에 잠들어 있는 하나의 씨앗이 되는 주변 성장 경험."
+},
+{
+"id": "itch:https://sunkeeper7667.itch.io/classicspacegameversion2",
+"k": "게임",
+"t": "Classic Space Game Version 2",
+"s": ": 8 levels, 8 bosses, RA AI flies with you — can you beat 112,800?",
+"u": "https://sunkeeper7667.itch.io/classicspacegameversion2",
+"img": "https://img.itch.zone/aW1nLzMzODI3NzkwLmpwZWc=/315x250%23c/X1eQyq.jpeg",
+"src": "itch.io",
+"meta": "Action",
+"free": true,
+"pub": "2026-12-14",
+"seen": "2026-12-14",
+"score": 79,
+"ko": ": 8 levels, 8 bosses, RA AI flies with you — can you beat 112,800?"
 },
 {
 "id": "itch:https://ravelogamesproductions.itch.io/ainralrpg",
@@ -478,7 +827,23 @@
 "free": true,
 "pub": "2026-12-12",
 "seen": "2026-12-14",
-"score": 78
+"score": 78,
+"ko": "아이랄RPG"
+},
+{
+"id": "itch:https://tttina.itch.io/ai-glasses-exam",
+"k": "게임",
+"t": "AI 안경: 감독관 몰래 시험보기(AI Glasses: Secret Exam)",
+"s": "감독관 눈을 피해 AI 안경으로 시험을 통과하라!",
+"u": "https://tttina.itch.io/ai-glasses-exam",
+"img": "https://img.itch.zone/aW1nLzMzNjgwNDg1LnBuZw==/315x250%23c/AYIpNr.png",
+"src": "itch.io",
+"meta": "Action",
+"free": true,
+"pub": "2026-12-11",
+"seen": "2026-12-14",
+"score": 78,
+"ko": ""
 },
 {
 "id": "itch:https://goodbuy.itch.io/blogger-life-clicker",
@@ -492,7 +857,23 @@
 "free": true,
 "pub": "2026-12-14",
 "seen": "2026-12-14",
-"score": 77
+"score": 77,
+"ko": "블로거 라이프 클리커"
+},
+{
+"id": "itch:https://k-akihiro.itch.io/wave-crest",
+"k": "게임",
+"t": "WAVE CREST 波頭",
+"s": "300 m の客船と架空の潜水艦で、本物の港と天気の海を航海する。",
+"u": "https://k-akihiro.itch.io/wave-crest",
+"img": "https://img.itch.zone/aW1nLzMzNTczNzM3LnBuZw==/315x250%23c/6DDLRX.png",
+"src": "itch.io",
+"meta": "Simulation · Windows",
+"free": true,
+"pub": "2026-12-09",
+"seen": "2026-12-14",
+"score": 77,
+"ko": "300m의 여객선과 가상의 잠수함으로 진짜 항구와 날씨 바다를 항해한다."
 },
 {
 "id": "itch:https://system-iiii-software.itch.io/ringside-boxing-for-the-vic-20",
@@ -506,7 +887,23 @@
 "free": true,
 "pub": "2026-12-09",
 "seen": "2026-12-14",
-"score": 76
+"score": 76,
+"ko": "프로 복싱 시뮬레이터"
+},
+{
+"id": "itch:https://tameshi-kobo.itch.io/moshi-vol1",
+"k": "게임",
+"t": "もしあの時ＡＩがあれば vol.1",
+"s": "AIのない世界で、あなただけがAI。人を成功へと導く",
+"u": "https://tameshi-kobo.itch.io/moshi-vol1",
+"img": "https://img.itch.zone/aW1nLzMzNzM5OTE4LnBuZw==/315x250%23c/jCYmga.png",
+"src": "itch.io",
+"meta": "Interactive Fiction",
+"free": true,
+"pub": "2026-12-12",
+"seen": "2026-12-14",
+"score": 76,
+"ko": "AI가 없는 세계에서, 당신만이 AI. 사람을 성공으로 이끌다"
 },
 {
 "id": "itch:https://skidmarxgames.itch.io/realm-run",
@@ -520,7 +917,23 @@
 "free": true,
 "pub": "2026-12-14",
 "seen": "2026-12-14",
-"score": 75
+"score": 75,
+"ko": "Rotmg에서 영감을 받은 보스 러시 로그라이크"
+},
+{
+"id": "itch:https://tarosuke0707.itch.io/luna-chronicle-2",
+"k": "게임",
+"t": "ルナ・クロニクル2",
+"s": "人間のふりをしたAIたちが、工具店と草野球で消された記憶を追う物語",
+"u": "https://tarosuke0707.itch.io/luna-chronicle-2",
+"img": "https://img.itch.zone/aW1nLzMzNjI0MDQ1LnBuZw==/315x250%23c/gG1cgB.png",
+"src": "itch.io",
+"meta": "Simulation",
+"free": true,
+"pub": "2026-12-08",
+"seen": "2026-12-14",
+"score": 75,
+"ko": "인간의 척한 AI들이 공구점과 풀야구에서 지워진 기억을 쫓는 이야기"
 },
 {
 "id": "itch:https://ec4games.itch.io/python-quest",
@@ -534,7 +947,23 @@
 "free": true,
 "pub": "2026-12-13",
 "seen": "2026-12-14",
-"score": 74
+"score": 74,
+"ko": "145개의 짧은 레벨과 무료 Code Lab을 통해 Python을 배워보세요."
+},
+{
+"id": "itch:https://duothinkgames.itch.io/ai-start-up-tycoon",
+"k": "게임",
+"t": "AI Start-up Tycoon",
+"s": "Build an AI empire from your garage. Haggle, scheme and race four rivals before Global Melting ends it all.",
+"u": "https://duothinkgames.itch.io/ai-start-up-tycoon",
+"img": "https://img.itch.zone/aW1nLzMyODc1OTEwLnBuZw==/315x250%23c/SqrX%2Fd.png",
+"src": "itch.io",
+"meta": "Simulation",
+"free": true,
+"pub": "2026-11-27",
+"seen": "2026-12-14",
+"score": 74,
+"ko": "Build an AI empire from your garage. Haggle, scheme and race four rivals before Global Melting ends it all."
 },
 {
 "id": "itch:https://levieuxgildas.itch.io/egalite-des-chances",
@@ -548,7 +977,23 @@
 "free": true,
 "pub": "2026-12-13",
 "seen": "2026-12-14",
-"score": 73
+"score": 73,
+"ko": "Tu ne choisis pas ta naissance. Mais jusqu'où iras-tu dans la vie ?"
+},
+{
+"id": "itch:https://chiken-games.itch.io/proyecto-caja",
+"k": "게임",
+"t": "PROYECTO CAJA",
+"s": "Thriller psicológico de contención IA. Eres el Operador. No dejes salir a SUJETO-01.",
+"u": "https://chiken-games.itch.io/proyecto-caja",
+"img": "https://img.itch.zone/aW1nLzMzNjQxNjQ0LmpwZWc=/315x250%23c/AfeBgs.jpeg",
+"src": "itch.io",
+"meta": "Interactive Fiction",
+"free": true,
+"pub": "2026-12-11",
+"seen": "2026-12-14",
+"score": 73,
+"ko": "Thriller psicológico de contención IA. Eres el Operador. No dejes salir a SUJETO-01."
 },
 {
 "id": "itch:https://balasarius.itch.io/signal-from-mu",
@@ -562,7 +1007,23 @@
 "free": true,
 "pub": "2026-12-11",
 "seen": "2026-12-14",
-"score": 72
+"score": 72,
+"ko": "잃어버린 문명이 도착하기 전에 전파를 수신하지 않도록 조정하세요."
+},
+{
+"id": "itch:https://a7medelswedy.itch.io/zaman-detective",
+"k": "게임",
+"t": "Zaman Detective — محقق الزمن",
+"s": "A detective game across three eras where AI characters talk freely and you check every claim against the evidence.",
+"u": "https://a7medelswedy.itch.io/zaman-detective",
+"img": "https://img.itch.zone/aW1nLzMzNTQxNjkyLnBuZw==/315x250%23c/c7QlT6.png",
+"src": "itch.io",
+"meta": "Adventure",
+"free": true,
+"pub": "2026-12-09",
+"seen": "2026-12-14",
+"score": 72,
+"ko": "A detective game across three eras where AI characters talk freely and you check every claim against the evidence."
 },
 {
 "id": "itch:https://eazydstudio.itch.io/outbreak",
@@ -576,7 +1037,23 @@
 "free": true,
 "pub": "2026-12-12",
 "seen": "2026-12-14",
-"score": 71
+"score": 71,
+"ko": "20명의 플레이어, 5명의 외계 종족, 하나의 작은 행성. 당신이 쓰러뜨리는 사람은 누구나 당신의 경주에 합류합니다."
+},
+{
+"id": "itch:https://playplot.itch.io/plot",
+"k": "게임",
+"t": "PLOT",
+"s": "Live another life in a social feed. Post, DM 1,000+ stars, start drama.",
+"u": "https://playplot.itch.io/plot",
+"img": "https://img.itch.zone/aW1nLzMzNDkwMjY3LnBuZw==/315x250%23c/qEG2Rk.png",
+"src": "itch.io",
+"meta": "Simulation",
+"free": true,
+"pub": "2026-12-08",
+"seen": "2026-12-14",
+"score": 71,
+"ko": "Live another life in a social feed. Post, DM 1,000+ stars, start drama."
 },
 {
 "id": "itch:https://irvantesting.itch.io/night-swarm",
@@ -590,7 +1067,23 @@
 "free": true,
 "pub": "2026-12-13",
 "seen": "2026-12-14",
-"score": 70
+"score": 70,
+"ko": "Raja Slime과 괴물이 함께하는 것을 도와주세요. 게임 생존자와 같은 2D 양 디부앗 덴간 생성 AI."
+},
+{
+"id": "itch:https://villamorstudio.itch.io/pifia",
+"k": "게임",
+"t": "Pifia",
+"s": "La tele narra, tu móvil juega. Rol para el sofá con IA opcional · Party RPG for the couch",
+"u": "https://villamorstudio.itch.io/pifia",
+"img": "https://img.itch.zone/aW1nLzMzNTk2NDQ4LnBuZw==/315x250%23c/opjVbM.png",
+"src": "itch.io",
+"meta": "Role Playing",
+"free": true,
+"pub": "2026-12-10",
+"seen": "2026-12-14",
+"score": 70,
+"ko": "La tele narra, tu móvil juega. Rol para el sofá con IA opcional · Party RPG for the couch"
 },
 {
 "id": "itch:https://kermdawgent.itch.io/night-shift-nevada-demo",
@@ -604,7 +1097,23 @@
 "free": true,
 "pub": "2026-12-12",
 "seen": "2026-12-14",
-"score": 69
+"score": 69,
+"ko": "UFO 충돌 복구 관리 시뮬레이터"
+},
+{
+"id": "itch:https://spkrz.itch.io/voidrun",
+"k": "게임",
+"t": "Voidrun - AI test",
+"s": "AI game I made and I really love it and its hard",
+"u": "https://spkrz.itch.io/voidrun",
+"img": "https://img.itch.zone/aW1nLzMzNzI5MDMyLnBuZw==/315x250%23c/Ncb22i.png",
+"src": "itch.io",
+"meta": "Action",
+"free": true,
+"pub": "2026-12-10",
+"seen": "2026-12-14",
+"score": 69,
+"ko": "AI game I made and I really love it and its hard"
 },
 {
 "id": "itch:https://bigmacs3.itch.io/claudeballrun",
@@ -618,7 +1127,23 @@
 "free": true,
 "pub": "2026-12-13",
 "seen": "2026-12-14",
-"score": 68
+"score": 68,
+"ko": "클로드볼런"
+},
+{
+"id": "itch:https://passandplaygames.itch.io/chinese-checkers-online",
+"k": "게임",
+"t": "Chinese Checkers Online Free: How to Play, Rules, 2 to 6 Players",
+"s": "Free Chinese checkers online: 2, 3, 4 or 6 players on one phone, vs computer or friends online. Rules and directions.",
+"u": "https://passandplaygames.itch.io/chinese-checkers-online",
+"img": "https://img.itch.zone/aW1nLzMzNjg2ODc5LnBuZw==/315x250%23c/cewHT9.png",
+"src": "itch.io",
+"meta": "Strategy",
+"free": true,
+"pub": "2026-12-11",
+"seen": "2026-12-14",
+"score": 68,
+"ko": "Free Chinese checkers online: 2, 3, 4 or 6 players on one phone, vs computer or friends online. Rules and directions."
 },
 {
 "id": "itch:https://hallow821.itch.io/the-library-of-genres",
@@ -632,7 +1157,23 @@
 "free": true,
 "pub": "2026-12-13",
 "seen": "2026-12-14",
-"score": 67
+"score": 67,
+"ko": "비디오 게임 장르의 라이브러리를 탐색해 보세요."
+},
+{
+"id": "itch:https://drakkeng-dev.itch.io/hills-memory",
+"k": "게임",
+"t": "Hills Memory",
+"s": "3D medieval strategy & god-game in Rust/WASM where nobody dies, everybody remembers, and a single lie can start a war.",
+"u": "https://drakkeng-dev.itch.io/hills-memory",
+"img": "https://img.itch.zone/aW1nLzMzNTU5MzM0LmdpZg==/original/G0Pwep.gif",
+"src": "itch.io",
+"meta": "Strategy",
+"free": true,
+"pub": "2026-12-09",
+"seen": "2026-12-14",
+"score": 67,
+"ko": "3D medieval strategy & god-game in Rust/WASM where nobody dies, everybody remembers, and a single lie can start a war."
 },
 {
 "id": "itch:https://hoshikuzumeno.itch.io/snowfall",
@@ -646,7 +1187,23 @@
 "free": true,
 "pub": "2026-12-12",
 "seen": "2026-12-14",
-"score": 66
+"score": 66,
+"ko": "스키게임"
+},
+{
+"id": "itch:https://fractalgame.itch.io/coach-burst-3d-chess",
+"k": "게임",
+"t": "Coach / Burst 3D Chess",
+"s": "3D Chess with explosive shatter VFX, an interactive Chess Coach, Auto-Undo trainer & tactical puzzles.",
+"u": "https://fractalgame.itch.io/coach-burst-3d-chess",
+"img": "https://img.itch.zone/aW1nLzMzNTA0NTE3LnBuZw==/315x250%23c/pjRQ4R.png",
+"src": "itch.io",
+"meta": "Strategy",
+"free": true,
+"pub": "2026-12-08",
+"seen": "2026-12-14",
+"score": 66,
+"ko": "3D Chess with explosive shatter VFX, an interactive Chess Coach, Auto-Undo trainer & tactical puzzles."
 },
 {
 "id": "itch:https://platinoshare.itch.io/el-otro-lado",
@@ -660,7 +1217,23 @@
 "free": true,
 "pub": "2026-12-12",
 "seen": "2026-12-14",
-"score": 65
+"score": 65,
+"ko": "Hay cosas que nunca debieron despertar."
+},
+{
+"id": "itch:https://passandplaygames.itch.io/dominoes-online",
+"k": "게임",
+"t": "Dominoes Online Free: How to Play Dominoes, Rules and Scoring, 2 to 4 Players",
+"s": "Free dominoes online: 2 to 4 players on one phone, vs computer or friends online. Draw or Block game, rules, scoring.",
+"u": "https://passandplaygames.itch.io/dominoes-online",
+"img": "https://img.itch.zone/aW1nLzMzNjg4MTIyLnBuZw==/315x250%23c/mjhRl1.png",
+"src": "itch.io",
+"meta": "Strategy",
+"free": true,
+"pub": "2026-12-11",
+"seen": "2026-12-14",
+"score": 65,
+"ko": "Free dominoes online: 2 to 4 players on one phone, vs computer or friends online. Draw or Block game, rules, scoring."
 },
 {
 "id": "hn:50807502",
@@ -675,7 +1248,8 @@
 "pub": "2026-12-08",
 "seen": "2026-12-14",
 "score": 58,
-"img_tried": true
+"img_tried": true,
+"ko": ""
 },
 {
 "id": "hn:50802246",
@@ -690,7 +1264,8 @@
 "pub": "2026-12-07",
 "seen": "2026-12-14",
 "score": 58,
-"img_tried": true
+"img_tried": true,
+"ko": "Frostbyte – 귀하와 Claude Code를 위한 경량 선형 대안"
 },
 {
 "id": "ph:https://www.producthunt.com/products/brewping",
@@ -704,7 +1279,8 @@
 "pub": "2026-12-06",
 "seen": "2026-12-14",
 "score": 50,
-"img_tried": true
+"img_tried": true,
+"ko": "LAN을 통해 전화기에서 코딩 에이전트를 제어하세요."
 },
 {
 "id": "ph:https://www.producthunt.com/products/treehouse-2",
@@ -718,7 +1294,8 @@
 "pub": "2026-11-27",
 "seen": "2026-12-14",
 "score": 50,
-"img_tried": true
+"img_tried": true,
+"ko": "팀과 AI 에이전트를 위한 공유 폴더"
 },
 {
 "id": "ph:https://www.producthunt.com/products/gemini-6",
@@ -732,7 +1309,8 @@
 "pub": "2026-12-10",
 "seen": "2026-12-14",
 "score": 50,
-"img_tried": true
+"img_tried": true,
+"ko": "실시간 통화 및 장시간 녹음을 위한 Google의 음성-문자 변환 기능"
 },
 {
 "id": "ph:https://www.producthunt.com/products/docsalot-2",
@@ -746,7 +1324,8 @@
 "pub": "2026-12-11",
 "seen": "2026-12-14",
 "score": 50,
-"img_tried": true
+"img_tried": true,
+"ko": "웹사이트에서 바로 AI 지원 답변을 문서에서 확인하세요"
 },
 {
 "id": "ph:https://www.producthunt.com/products/google",
@@ -760,7 +1339,8 @@
 "pub": "2026-12-03",
 "seen": "2026-12-14",
 "score": 50,
-"img_tried": true
+"img_tried": true,
+"ko": "휴대전화에서 실행되는 Google의 개방형 건강 AI 모델"
 },
 {
 "id": "ph:https://www.producthunt.com/products/aucert",
@@ -774,7 +1354,8 @@
 "pub": "2026-12-11",
 "seen": "2026-12-14",
 "score": 50,
-"img_tried": true
+"img_tried": true,
+"ko": "모든 모바일 릴리스를 검증하는 전문 AI 에이전트"
 },
 {
 "id": "ph:https://www.producthunt.com/products/softsync",
@@ -788,7 +1369,8 @@
 "pub": "2026-11-08",
 "seen": "2026-12-14",
 "score": 50,
-"img_tried": true
+"img_tried": true,
+"ko": "성장을 위한 올인원 AI CRM"
 },
 {
 "id": "ph:https://www.producthunt.com/products/agent-by-tarrasmart",
@@ -802,7 +1384,8 @@
 "pub": "2026-12-06",
 "seen": "2026-12-14",
 "score": 50,
-"img_tried": true
+"img_tried": true,
+"ko": "하나의 받은편지함에 모든 부재중 채팅과 판매용 도구 포함"
 },
 {
 "id": "ph:https://www.producthunt.com/products/artifactkit",
@@ -816,7 +1399,8 @@
 "pub": "2026-12-04",
 "seen": "2026-12-14",
 "score": 50,
-"img_tried": true
+"img_tried": true,
+"ko": "AI 에이전트로 만든 아티팩트를 위한 하나의 집"
 },
 {
 "id": "ph:https://www.producthunt.com/products/satellite-4",
@@ -830,7 +1414,8 @@
 "pub": "2026-12-11",
 "seen": "2026-12-14",
 "score": 50,
-"img_tried": true
+"img_tried": true,
+"ko": "코딩 에이전트 개발 환경"
 },
 {
 "id": "ph:https://www.producthunt.com/products/localbrief",
@@ -844,7 +1429,8 @@
 "pub": "2026-12-07",
 "seen": "2026-12-14",
 "score": 50,
-"img_tried": true
+"img_tried": true,
+"ko": "iPhone 및 Mac용 100% 오프라인 AI 회의 녹음기 및 스튜디오"
 },
 {
 "id": "ph:https://www.producthunt.com/products/free-ai-mastering",
@@ -858,7 +1444,8 @@
 "pub": "2026-12-11",
 "seen": "2026-12-14",
 "score": 50,
-"img_tried": true
+"img_tried": true,
+"ko": "AI mastering that runs in your browser – no upload to master"
 },
 {
 "id": "ph:https://www.producthunt.com/products/tickabee",
@@ -872,7 +1459,8 @@
 "pub": "2026-11-10",
 "seen": "2026-12-14",
 "score": 50,
-"img_tried": true
+"img_tried": true,
+"ko": "Schedule social media inside ChatGPT and Claude"
 },
 {
 "id": "ph:https://www.producthunt.com/products/soloriff",
@@ -886,6 +1474,22 @@
 "pub": "2026-12-11",
 "seen": "2026-12-14",
 "score": 50,
+"img_tried": true,
+"ko": "Proactive AI sales agent finds leads, runs demos, wins deals"
+},
+{
+"id": "ph:https://www.producthunt.com/products/weaver-5",
+"k": "앱·서비스",
+"t": "Weaver",
+"s": "Your proactive AI agent for email and message",
+"u": "https://www.producthunt.com/products/weaver-5",
+"img": "",
+"src": "Product Hunt",
+"meta": "오늘의 신제품",
+"pub": "2026-12-10",
+"seen": "2026-12-14",
+"score": 50,
+"ko": "Your proactive AI agent for email and message",
 "img_tried": true
 }
 ]
