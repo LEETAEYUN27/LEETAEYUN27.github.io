@@ -126,18 +126,12 @@ nav.menu a .n{font-size:12px;color:var(--blue);font-weight:700;margin-left:3px}
 .grid .day.out .num{color:var(--dim)!important}
 .grid .day.today .num{background:var(--blue);color:#fff!important;border-radius:999px;padding:0 7px}
 .grid .num{font-weight:700;font-size:13px;display:inline-block;margin-bottom:4px}
-.grid .day a{display:block;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:2px 0 2px 7px;border-left:2px solid var(--blue);margin-bottom:3px}
-.grid .day a.o{border-left-color:var(--dim)}
+.grid .day a{display:block;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:1px 0;margin-bottom:2px;color:var(--ink)}
+.grid .day a.o{color:var(--sub)}
+.grid .day .cnt{display:none}
 .grid .day a:hover{color:var(--blue)}
 .grid .day .plus{color:var(--sub);background:none;border:0;padding:0;cursor:pointer;font-size:12px}
 .cal-note{font-size:13px;color:var(--dim);margin-top:10px}
-.cal-note i{display:inline-block;width:10px;height:2px;background:var(--blue);vertical-align:3px;margin:0 4px 0 10px}
-.cal-note i.o{background:var(--dim)}
-.guide{padding:46px 0 10px;max-width:760px}
-.guide h2{font-size:28px;margin:0 0 14px;letter-spacing:-.03em}
-.guide h3{font-size:17px;margin:30px 0 8px}
-.guide p,.guide li{color:var(--sub);font-size:15px}
-.guide ul{padding-left:18px;margin:6px 0}
 .toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:50}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 footer{margin-top:70px;background:var(--soft);padding:34px 0 50px;font-size:13px;color:var(--sub)}
@@ -174,8 +168,8 @@ footer a{color:var(--sub)}
   .ev .act{grid-column:2;flex-direction:row;justify-content:flex-start;gap:18px;padding-top:6px}
   .ev h3{font-size:16px}
   .grid .day{min-height:74px;padding:4px}
-  .grid .day a{font-size:0;border-left-width:0;height:5px;background:var(--blue);padding:0;border-radius:2px}
-  .grid .day a.o{background:var(--dim)}
+  .grid .day a,.grid .day .plus{display:none}
+  .grid .day .cnt{display:block;font-size:12px;font-weight:700;color:var(--blue);cursor:pointer;background:none;border:0;padding:0}
   .grid .wd{padding:6px 4px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -190,7 +184,6 @@ footer a{color:var(--sub)}
     <a href="#overseas" data-view="overseas">해외 전시</a>
     <a href="#new" data-view="new">새로 등록<span class="n">{{N_NEW}}</span></a>
     <a href="#saved" data-view="saved">관심 전시<span class="n" id="savedN"></span></a>
-    <a href="#guide" data-view="guide">이용 안내</a>
   </nav>
 </div></header>
 
@@ -248,40 +241,14 @@ footer a{color:var(--sub)}
   <section class="cal" id="cal" hidden>
     <div class="cal-h"><button type="button" id="calPrev" aria-label="이전 달">‹</button><h2 id="calTitle"></h2><button type="button" id="calNext" aria-label="다음 달">›</button></div>
     <div class="grid" id="calGrid"></div>
-    <p class="cal-note">시작일에 표시합니다.<i></i>국내<i class="o"></i>해외 · 위의 분야·지역·검색 조건이 그대로 적용됩니다.</p>
+    <p class="cal-note">시작일에 표시합니다. 진한 글자는 국내, 회색 글자는 해외 전시입니다. 위의 분야·지역·검색 조건이 그대로 적용됩니다.</p>
   </section>
 </main>
 </div>
 
-<main class="wrap" id="guideView" hidden>
-  <section class="guide">
-    <h2>이용 안내</h2>
-    <p>{{TITLE}}은 전시회를 참관하려는 누구나 쓸 수 있는 무료 일정 모음입니다. 회원 가입도, 광고도 없습니다.</p>
-    <h3>이렇게 쓰세요</h3>
-    <ul>
-      <li>분야·시기·지역을 고르거나 검색하면 바로 걸러집니다. 머리 영역의 막대를 누르면 그 달만 봅니다.</li>
-      <li>별표 「관심」을 누르면 이 브라우저에 담아 두고, 위 메뉴 「관심 전시」에서 모아 볼 수 있습니다.</li>
-      <li>「조건 링크 복사」로 지금 보는 조건 그대로 동료에게 보낼 수 있습니다.</li>
-      <li>「엑셀로 받기」는 지금 걸러진 목록을 엑셀에서 열리는 파일(.csv)로 내려받습니다.</li>
-      <li>「일정 추가」는 휴대폰·아웃룩·구글 캘린더에 넣을 수 있는 일정 파일(.ics)을 내려받습니다.</li>
-      <li>검색창은 키보드 <b>/</b> 키로 바로 열립니다.</li>
-    </ul>
-    <h3>어디서 가져오나요</h3>
-    <ul>
-      <li>국내 전시: <a href="https://www.akei.or.kr/bbs/board.php?bo_table=schedule" target="_blank" rel="noopener">한국전시산업진흥회 국내전시 통합일정</a>을 매일 아침 확인합니다. 앞으로 18개월 일정을 모읍니다.</li>
-      <li>해외 전시: <a href="https://www.data.go.kr/data/15135584/fileData.do" target="_blank" rel="noopener">대한무역투자진흥공사(KOTRA) 해외전시회 개최 정보</a>(공공데이터포털, 이용 제한 없음)를 매주 확인합니다.</li>
-    </ul>
-    <h3>알아 두실 점</h3>
-    <ul>
-      <li>일정과 장소는 주최 측 사정으로 바뀔 수 있습니다. 방문 전 꼭 공식 홈페이지를 확인하세요.</li>
-      <li>해외 전시의 분야는 전시회 이름을 보고 자동으로 나눈 것이라 일부 맞지 않을 수 있습니다. 날짜가 「○월 · 날짜 미정」인 전시는 출처에 정확한 날짜가 아직 없는 경우입니다.</li>
-      <li>새로 등록된 전시는 <a href="rss.xml">RSS</a>로도 받아 보실 수 있습니다.</li>
-    </ul>
-  </section>
-</main>
 
 <footer><div class="wrap">
-  <b>{{TITLE}}</b> · 자료 출처: 한국전시산업진흥회, 대한무역투자진흥공사(공공데이터포털). 각 전시회 정보의 권리는 주최 측에 있습니다. · 마지막 갱신 {{UPDATED}} · <a href="#guide">이용 안내</a>
+  <b>{{TITLE}}</b> · 자료 출처: 한국전시산업진흥회, 대한무역투자진흥공사(공공데이터포털). 각 전시회 정보의 권리는 주최 측에 있습니다. · 마지막 갱신 {{UPDATED}}
 </div></footer>
 <div class="toast" id="toast" role="status"></div>
 
@@ -364,7 +331,7 @@ function drawCal(){
     if(i>=35&&d.getMonth()!==calM)break;
     h+=`<div class="day${d.getMonth()!==calM?' out':''}${k===TODAY?' today':''}"><span class="num">${d.getDate()}</span>`+
       list.slice(0,4).map(j=>`<a href="#e${j}" data-go="${j}" class="${DATA[j].d?'':'o'}" title="${DATA[j].n.replace(/"/g,'&quot;')}">${DATA[j].n.replace(/[<>&]/g,'')}</a>`).join('')+
-      (list.length>4?`<button type="button" class="plus" data-day="${k}">+${list.length-4}건</button>`:'')+'</div>'}
+      (list.length>4?`<button type="button" class="plus" data-day="${k}">+${list.length-4}건</button>`:'')+(list.length?`<button type="button" class="cnt" data-day="${k}">${list.length}건</button>`:'')+'</div>'}
   $('#calGrid').innerHTML=h;}
 $('#calPrev').onclick=()=>{calM--;if(calM<0){calM=11;calY--}drawCal()};
 $('#calNext').onclick=()=>{calM++;if(calM>11){calM=0;calY++}drawCal()};
@@ -380,15 +347,14 @@ $$('.viewsw button').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;paintMode();
 function setView(v){
   view=v||'all';
   $$('nav.menu a').forEach(a=>a.classList.toggle('on',a.dataset.view===view));
-  $('#guideView').hidden=view!=='guide';$('#listView').hidden=view==='guide';
-  $('#pDom').hidden=view==='overseas';$('#pOvs').hidden=view==='domestic';
+    $('#pDom').hidden=view==='overseas';$('#pOvs').hidden=view==='domestic';
   const p=$('#fPlace');if(p.value&&p.selectedOptions[0].parentNode.hidden)p.value='';
-  if(view!=='guide')apply();window.scrollTo({top:0});
+  apply();window.scrollTo({top:0});
 }
-const VIEWS=['all','domestic','overseas','new','saved','guide'];
+const VIEWS=['all','domestic','overseas','new','saved'];
 const fromHash=()=>VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'all';
 window.addEventListener('hashchange',()=>setView(fromHash()));
-$$('nav.menu a, footer a[href="#guide"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const v=a.dataset.view||'guide';try{history.pushState(null,'',location.pathname+location.search+'#'+v)}catch(x){}setView(v)}));
+$$('nav.menu a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const v=a.dataset.view;try{history.pushState(null,'',location.pathname+location.search+'#'+v)}catch(x){}setView(v)}));
 ['#fCat','#fWhen','#fPlace'].forEach(s=>$(s).addEventListener('change',()=>apply()));
 let tm;$('#fQ').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(()=>apply(),180)});
 $('#fQ').addEventListener('keydown',e=>{if(e.key==='Enter'){apply();$('.filters').scrollIntoView({behavior:'smooth'})}});
