@@ -78,7 +78,7 @@ vseen = set(); V = []
 for v in sorted(videos, key=lambda v: (v.get("pub") or v.get("seen") or "", v.get("views", 0)), reverse=True):
     if v["id"] in vseen: continue
     vseen.add(v["id"]); V.append(v)
-VCATS = ["단편영화", "뮤직비디오", "애니메이션", "광고", "실험"]
+VCATS = ["단편영화", "숏드라마", "뮤직비디오", "애니메이션", "광고"]
 news = load("news.json", [])
 contests = load("contests.json", []) + load("contests_manual.json", [])
 cseen = set(); CT = []
@@ -277,7 +277,7 @@ ul.vgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:r
 .modal .bar{display:flex;justify-content:space-between;gap:12px;color:#fff;padding:10px 0;font-size:.92rem}.modal button{background:none;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:4px;padding:4px 12px}
 '''
 vid_body = f'''<main><div class="wrap">
-  <div class="ph"><h1>AI로 만든 영상</h1><p>사람들이 AI로 만들어 YouTube에 올린 단편영화, 뮤직비디오, 애니메이션, 광고를 모았습니다. 최근 한 달 안에 올라온 영상을 하루 두 번 새로 찾습니다.</p></div>
+  <div class="ph"><h1>AI로 만든 영상</h1><p>사람들이 AI로 만들어 YouTube에 올린 단편영화, 숏드라마, 뮤직비디오, 애니메이션, 광고를 모았습니다. 만드는 법 강의나 도구 리뷰는 빼고 작품만 골랐습니다. 최근 한 달 안에 올라온 영상을 하루 두 번 새로 찾습니다.</p></div>
   <div class="sub" role="tablist" aria-label="분류">{vsub}</div>
   <div class="tool"><span id="count"></span><span>썸네일을 누르면 바로 재생됩니다</span></div>
   <ul class="vgrid">

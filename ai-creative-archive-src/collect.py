@@ -64,13 +64,17 @@ def news():
 
 # ---------------- AI 영상 ----------------
 VID_Q = [  # (검색어, 분류)
-    ("AI short film", "단편영화"), ("AI 단편영화", "단편영화"), ("AI generated movie trailer", "단편영화"),
+    ("AI short film", "단편영화"), ("AI 단편영화", "단편영화"), ("AI film trailer", "단편영화"), ("AI 영화 예고편", "단편영화"),
     ("AI music video", "뮤직비디오"), ("AI 뮤직비디오", "뮤직비디오"),
-    ("AI animation short", "애니메이션"), ("AI 애니메이션", "애니메이션"),
-    ("AI commercial ad spec", "광고"), ("AI 광고 영상", "광고"),
-    ("Sora video", "실험"), ("Veo 3 video", "실험"), ("Kling AI video", "실험"), ("AI 영상 만들기 결과", "실험"),
+    ("AI animated short film", "애니메이션"), ("AI 애니메이션 단편", "애니메이션"),
+    ("AI commercial", "광고"), ("AI 광고 영상", "광고"),
+    ("AI 숏드라마", "숏드라마"), ("AI short drama series", "숏드라마"),
 ]
-BAD = re.compile(r"how to|tutorial|course|step by step|beginner|강의|강좌|만드는 법|만드는 방법|사용법|무료로|돈 버는|수익|부업|tips|review|리뷰|news|뉴스|podcast|live|라이브|반응|reaction|explained", re.I)
+# 작품이 아닌 것(강의·리뷰·도구 소개·뉴스·게임 캐릭터 Sora 등) 제외
+BAD = re.compile(r"how to|tutorial|course|step by step|beginner|강의|강좌|만드는 법|만드는 방법|만들기|사용법|무료|free|공유|프롬프트|prompt|스킬|skill|workflow|워크플로|크레딧|credit|비용|is here|better than|\bvs\.?\b|tested|test|review|리뷰|news|뉴스|podcast|live|라이브|반응|reaction|explained|i built|i made \d|i uploaded|faceless|수익|부업|돈 버는|tips|팁|kingdom hearts|\bign\b|illegal|update|업데이트|출시|공개합니다|비교|tool|툴|generator|설정|guide|가이드|만드는법|make viral|deceiving|opens in|/ ?(SBS|KBS|MBC|YTN|JTBC|KNN|MBN|채널A|TV조선|연합뉴스)|리포트|놀랐|작업자|강사|수업|why |the truth", re.I)
+WORK = re.compile(r"film|movie|trailer|short|MV|music video|뮤직비디오|단편|영화|예고편|애니|animation|animated|광고|commercial|\bad\b|드라마|drama|series|episode|에피소드|화\b", re.I)
+AIW = re.compile(r"\bAI\b|인공지능|생성형|Sora|Veo|Kling|Runway|Midjourney|Higgsfield|Seedance|Hailuo|Luma|HappyWan|AI로|AI\s|AI\]|AI\||\[AI", re.I)
+def good_video(t): return bool(AIW.search(t) and WORK.search(t) and not BAD.search(t))
 def parse_views(s):
     s = (s or "").replace(",", "")
     m = re.search(r"([\d.]+)\s*(만|천|억|K|M|B)?", s)
@@ -110,15 +114,14 @@ def videos():
             except Exception as ex:
                 print("video fail", q, ex, file=sys.stderr); continue
             for v in res:
-                if BAD.search(v["t"]) or ago_days(v["ago"]) > 31 or v["views"] < 5000: continue
-                if not re.search(r"\bAI\b|인공지능|생성형|Sora|Veo|Kling|Runway|Midjourney|Higgsfield|Seedance|Hailuo|Luma|AI로|AI\s", v["t"], re.I): continue
+                if not good_video(v["t"]) or ago_days(v["ago"]) > 31 or v["views"] < 5000: continue
                 pub = (TODAY - datetime.timedelta(days=ago_days(v["ago"]))).isoformat()
                 if v["id"] in old:
                     old[v["id"]].update(views=v["views"]); continue
                 got += 1
                 old[v["id"]] = {"id": v["id"], "t": v["t"], "ch": v["ch"], "views": v["views"], "len": v["len"], "c": cat, "pub": pub, "seen": TODAY.isoformat()}
             time.sleep(1.5)
-    keep = [v for v in old.values() if (TODAY - datetime.date.fromisoformat(v.get("pub") or v["seen"])).days <= 75]
+    keep = [v for v in old.values() if good_video(v["t"]) and v.get("c") in {c for _, c in VID_Q} and (TODAY - datetime.date.fromisoformat(v.get("pub") or v["seen"])).days <= 75]
     keep.sort(key=lambda v: (v.get("pub", ""), v["views"]), reverse=True)
     save("videos.json", keep[:240])
     print(f"videos +{got}, total {len(keep[:240])}")
@@ -128,7 +131,7 @@ AI_T = re.compile(r"\bAI\b|A\.I|인공지능|생성형|GPT|LLM|챗봇|에이전�
 def contests():
     old = {c["u"]: c for c in load("contests.json", [])}
     got = 0; ok = False
-    for sw in ("AI", "인공지능", "생성형", "해커톤"):
+    for sw in ():  # 위비티는 GitHub 서버 접속을 막아 두어 사용하지 않음(403)
         for gp in (1, 2, 3):
             url = "https://www.wevity.com/?" + urllib.parse.urlencode({"c": "find", "s": "1", "sw": sw, "gp": gp})
             try: page = get(url, ua=BOT_UA)
