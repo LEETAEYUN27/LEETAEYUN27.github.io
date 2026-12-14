@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://leetaeyun27.github.io/sitemap.xml
 Sitemap: https://leetaeyun27.github.io/ai-creative-archive/sitemap.xml
 Sitemap: https://leetaeyun27.github.io/paperwire/sitemap.xml

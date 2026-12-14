@@ -1,0 +1,14 @@
+# LEETAEYUN27
+
+> 한국어 무료 사이트 모음. 세계 논문 한국어 요약, AI 활용 사례 데이터베이스, 1인 사업 시뮬레이션, 추리 퍼즐 게임을 운영합니다. 대부분 매일 자동 갱신됩니다.
+
+## 사이트
+
+- [페이퍼와이어](https://leetaeyun27.github.io/paperwire/): 전 세계 신규 연구 논문을 매일 수집해 한국어로 요약하는 연구 일간지. 매일 오전 발행, 날짜별 지난 호 보관.
+- [AI로 무엇을 만들었을까](https://leetaeyun27.github.io/ai-creative-archive/): AI 해커톤 수상작, GitHub AI 프로젝트, AI 창업·서비스 사례를 유형·분야별로 정리한 한국어 아카이브. 매일 아침 새 사례 추가. 피드: https://leetaeyun27.github.io/ai-creative-archive/feed.json
+- [AI 사장 실험실](https://leetaeyun27.github.io/ai-ceo-sim/): 150만 원으로 자판기 6대를 30일 운영하는 1인 사업 시뮬레이션. 사람이 직접 하거나 LLM 에이전트에게 맡겨 비교. ProsusAI/vending-bench(Apache-2.0)의 한국어 브라우저 이식판.
+- [Puzzleking](https://play.google.com/store/apps/details?id=com.turtlesoup.puzzleking): 구글 플레이의 추리 퍼즐 게임.
+
+## 연락
+
+- taeyun27@naver.com
