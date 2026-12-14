@@ -31,7 +31,7 @@ header.top .wrap{display:flex;align-items:center;gap:36px;height:62px}
 .logo svg{width:24px;height:24px;flex:none}
 nav.menu{display:flex;gap:28px;font-size:15px;overflow-x:auto;scrollbar-width:none;flex:1}
 nav.menu::-webkit-scrollbar{display:none}
-nav.menu a{text-decoration:none;color:var(--sub);padding:19px 0 18px;border-bottom:2px solid transparent;white-space:nowrap}
+nav.menu a{flex:none;text-decoration:none;color:var(--sub);padding:19px 0 18px;border-bottom:2px solid transparent;white-space:nowrap}
 nav.menu a:hover{color:var(--ink)}
 nav.menu a.on{color:var(--ink);font-weight:700;border-bottom-color:var(--blue)}
 nav.menu a .n{font-size:12px;color:var(--blue);font-weight:700;margin-left:3px}
@@ -424,6 +424,7 @@ const P=new URLSearchParams(location.search);
 const setSel=(s,v)=>{if(v&&[...$(s).options].some(o=>o.value===v))$(s).value=v};
 if([...P.keys()].length){setSel('#fCat',P.get('cat'));setSel('#fWhen',P.get('when'));setSel('#fPlace',P.get('place'));$('#fQ').value=P.get('q')||'';if(P.get('mode')==='cal')mode='cal'}
 else{try{const f=JSON.parse(localStorage.getItem('expo-f')||'{}');setSel('#fCat',f.cat);setSel('#fPlace',f.place)}catch(e){}}
+$$('nav.menu .n').forEach(n=>{if(n.textContent.trim()==='0')n.textContent=''});
 paintMode();paintStars();setView(fromHash());
 }
 </script>
