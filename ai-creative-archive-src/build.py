@@ -9,7 +9,7 @@ from email.utils import format_datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(os.path.dirname(HERE), "ai-creative-archive")
 URL = "https://leetaeyun27.github.io/ai-creative-archive/"
-e = lambda x: html.escape(str(x or ""), quote=True)
+e = lambda x: html.escape(str(x or "").replace(" — ", " - ").replace("—", "-"), quote=True)
 KST = datetime.timezone(datetime.timedelta(hours=9))
 TODAY = datetime.datetime.now(KST).date()
 
@@ -91,12 +91,12 @@ for it in items:
         f'<div class="src"><span>{e(it["src"])}</span><a href="{e(it["u"])}" target="_blank" rel="noopener" aria-label="원문 보기">원문 →</a></div>'
         f'</article>')
 
-chips_t = '<button class="chip on" data-k="ty" data-v="">전체 <b>%d</b></button>' % len(items) + "".join(
-    f'<button class="chip" data-k="ty" data-v="{e(t)}"><i class="dot {TYPE_CLS[t]}"></i>{e(t)} <b>{tcount[t]}</b></button>' for t in TYPES if tcount[t])
-chips_f = '<button class="chip on" data-k="f" data-v="">모든 분야</button>' + "".join(
-    f'<button class="chip" data-k="f" data-v="{e(f)}">{e(f)} <b>{fields[f]}</b></button>' for f in FIELD_ORDER)
+chips_t = '<a href="#list" class="on" data-v="">전체</a>' + "".join(
+    f'<a href="#list" data-v="{e(t)}">{e(t)}</a>' for t in TYPES if tcount[t])
+chips_f = '<option value="">분야 전체</option>' + "".join(
+    f'<option value="{e(f)}">{e(f)} ({fields[f]})</option>' for f in FIELD_ORDER)
 
-TITLE = "AI로 무엇을 만들었을까 — 해커톤 수상작·GitHub AI 프로젝트·AI 창업 사례 모음"
+TITLE = "AI로 무엇을 만들었을까 - 해커톤 수상작·GitHub AI 프로젝트·AI 창업 사례 모음"
 DESC = f"AI 해커톤 수상작, GitHub에서 뜨는 AI 프로젝트, AI로 만든 사업과 서비스 사례 {len(items)}건을 해커톤·수상작·GitHub·분야별로 정리했습니다. 매일 아침 새 사례를 추가합니다."
 ld = {"@context": "https://schema.org", "@graph": [
     {"@type": "WebSite", "@id": URL + "#site", "url": URL, "name": "AI로 무엇을 만들었을까", "alternateName": "AI 창의 사례 아카이브", "inLanguage": "ko-KR"},
@@ -136,33 +136,35 @@ body{{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f);lin
 a{{color:inherit}}button{{font:inherit;color:inherit;cursor:pointer}}
 .wrap{{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}}
 :focus-visible{{outline:2px solid var(--verm);outline-offset:3px;border-radius:6px}}
+.gnb{{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line)}}
+.gnb .wrap{{display:flex;align-items:center;gap:28px;height:64px}}
+.logo{{font-weight:900;font-size:1.05rem;letter-spacing:-.01em;text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:8px}}
+.logo i{{width:12px;height:12px;border-radius:50%;background:var(--verm);box-shadow:0 0 0 4px color-mix(in srgb,var(--verm) 20%,transparent)}}
+.menu{{display:flex;gap:4px;height:100%;overflow-x:auto;scrollbar-width:none}}.menu::-webkit-scrollbar{{display:none}}
+.menu a{{position:relative;display:flex;align-items:center;padding:0 12px;height:100%;text-decoration:none;color:var(--ink-2);font-weight:500;font-size:.95rem;white-space:nowrap}}
+.menu a:hover{{color:var(--ink)}}
+.menu a.on{{color:var(--ink);font-weight:700}}.menu a.on::after{{content:"";position:absolute;left:12px;right:12px;bottom:-1px;height:3px;background:var(--verm)}}
+.util{{margin-left:auto;display:flex;align-items:center;gap:10px}}
+.search{{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:8px;padding:0 10px;height:36px;background:var(--paper)}}
+.search input{{border:0;background:transparent;color:inherit;font:inherit;font-size:.9rem;outline:none;width:180px}}
+.theme{{width:36px;height:36px;border-radius:8px;border:1px solid var(--line);background:transparent;display:grid;place-items:center}}
 .hero{{position:relative;color:#fff;background:var(--ultra-3);overflow:hidden;isolation:isolate}}
 .hero video,.hero img.bg{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.55}}
-.hero::after{{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,35,88,.35),rgba(14,35,88,.92))}}
-.hero .wrap{{padding-top:clamp(56px,10vw,110px);padding-bottom:clamp(36px,6vw,64px)}}
-.top{{display:flex;justify-content:space-between;align-items:center;position:absolute;inset:0 0 auto 0;padding:16px clamp(16px,4vw,32px);max-width:1120px;margin:0 auto}}
-.brand{{font-family:var(--fn);font-weight:700;letter-spacing:.02em;font-size:.95rem;opacity:.9}}
-.theme{{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);display:grid;place-items:center}}
-h1{{margin:0;font-size:clamp(2.1rem,6vw,4rem);font-weight:900;line-height:1.15;letter-spacing:-.02em}}
+.hero::after{{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(14,35,88,.92),rgba(14,35,88,.4))}}
+.hero .wrap{{padding-top:clamp(40px,7vw,80px);padding-bottom:clamp(36px,6vw,64px)}}
+h1{{margin:0;font-size:clamp(2rem,5vw,3.4rem);font-weight:900;line-height:1.2;letter-spacing:-.02em}}
 h1 em{{font-style:normal;color:#ff7a5c}}
-.lead{{margin:16px 0 0;max-width:620px;color:rgba(255,255,255,.85);font-size:clamp(1rem,2vw,1.12rem)}}
-.stats{{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}}
-.stats span{{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(8px);border-radius:999px;padding:6px 14px;font-size:.9rem}}
-.stats b{{font-family:var(--fn)}}
-.bar{{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}}
-.bar .wrap{{padding-top:12px;padding-bottom:10px;display:grid;gap:8px}}
-.row{{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}}.row::-webkit-scrollbar{{display:none}}
-.chip{{flex:none;border:0;background:var(--chip);border-radius:999px;padding:7px 14px;font-size:.9rem;display:inline-flex;align-items:center;gap:6px;transition:background .2s,color .2s}}
-.chip b{{font-family:var(--fn);font-weight:500;opacity:.6;font-size:.8rem}}
-.chip.on{{background:var(--ink);color:var(--paper)}}
-.row.f .chip{{font-size:.84rem;padding:5px 12px;background:transparent;border:1px solid var(--line)}}.row.f .chip.on{{background:var(--ink);border-color:var(--ink)}}
-.search{{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 12px}}
-.search input{{flex:1;border:0;background:transparent;color:inherit;font:inherit;padding:10px 0;outline:none;min-width:0}}
+.lead{{margin:14px 0 0;max-width:600px;color:rgba(255,255,255,.85);font-size:clamp(1rem,2vw,1.08rem)}}
+.stats{{display:flex;flex-wrap:wrap;gap:22px;margin-top:22px;font-size:.92rem;color:rgba(255,255,255,.8)}}
+.stats b{{font-family:var(--fn);color:#fff;font-size:1.15rem;margin-left:4px}}
+#list{{scroll-margin-top:90px}}.tool{{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}}
+.tool select{{font:inherit;font-size:.9rem;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 10px}}
+@media (max-width:820px){{.gnb .wrap{{flex-wrap:wrap;height:auto;gap:0;padding-top:8px}}.logo{{flex:1;min-width:0;height:44px;font-size:.98rem}}.util{{order:2;margin-left:8px;gap:6px}}.search input{{width:84px}}.menu{{order:3;width:calc(100% + 24px);height:46px;border-top:1px solid var(--line);margin:4px -12px 0}}#list{{scroll-margin-top:120px}}}}
 .dot{{width:8px;height:8px;border-radius:50%;display:inline-block;background:currentColor}}
 .t-hack{{color:#e5432a}}.t-award{{color:#c58a00}}.t-gh{{color:#3d63c4}}.t-biz{{color:#14876a}}.t-dev{{color:#7a52c7}}.t-cre{{color:#d24f8c}}
 [data-theme=dark] .t-gh{{color:#7f9cf0}}[data-theme=dark] .t-award{{color:#f0b429}}
-main .wrap{{padding-top:22px;padding-bottom:60px}}
-.count{{color:var(--ink-3);font-size:.9rem;margin-bottom:14px}}
+main .wrap{{scroll-margin-top:80px;padding-top:26px;padding-bottom:60px}}
+.count{{color:var(--ink-3);font-size:.9rem}}
 .grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px}}
 .card{{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 14px;display:flex;flex-direction:column;gap:8px;transition:transform .25s var(--ease),box-shadow .25s;animation:in .5s var(--ease) both}}
 .card:hover{{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(14,35,88,.5)}}
@@ -187,26 +189,28 @@ footer{{border-top:1px solid var(--line);color:var(--ink-3);font-size:.84rem}}fo
 </style>
 </head>
 <body>
-<header class="hero">
-  <img class="bg" src="img/hero.webp" alt="" aria-hidden="true">
-  <video autoplay muted loop playsinline preload="metadata" poster="img/hero.webp" aria-hidden="true"><source src="video/hero.mp4" type="video/mp4"></video>
-  <div class="top"><span class="brand">AI CREATIVE ARCHIVE</span><button class="theme" id="theme" aria-label="밝기 전환"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></div>
+<header class="gnb">
   <div class="wrap">
-    <h1>AI로 <em>무엇을</em><br>만들었을까</h1>
-    <p class="lead">해커톤 수상작, GitHub에서 뜨는 AI 프로젝트, AI로 만든 사업까지. 매일 아침 새 사례를 모아 한두 줄로 정리합니다.</p>
-    <div class="stats"><span>전체 <b>{len(items)}</b>건</span><span>최근 추가 <b>{new_n}</b>건</span><span>업데이트 <b>{e(fmt_d(latest))}</b></span></div>
+    <a class="logo" href="./"><i></i>AI로 무엇을 만들었을까</a>
+    <nav class="menu" aria-label="유형">{chips_t}</nav>
+    <div class="util">
+      <label class="search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="검색" aria-label="검색"></label>
+      <button class="theme" id="theme" aria-label="밝기 전환"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    </div>
   </div>
 </header>
-<nav class="bar" aria-label="분류">
+<section class="hero">
+  <img class="bg" src="img/hero.webp" alt="" aria-hidden="true">
+  <video autoplay muted loop playsinline preload="metadata" poster="img/hero.webp" aria-hidden="true"><source src="video/hero.mp4" type="video/mp4"></video>
   <div class="wrap">
-    <div class="row t" role="group" aria-label="유형">{chips_t}</div>
-    <div class="row f" role="group" aria-label="분야">{chips_f}</div>
-    <label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="키워드로 찾기 (예: 게임, 영상, 농업, 에이전트)" aria-label="검색"></label>
+    <h1>AI로 <em>무엇을</em> 만들었을까</h1>
+    <p class="lead">해커톤 수상작, GitHub에서 뜨는 AI 프로젝트, AI로 만든 사업까지. 매일 아침 새 사례를 모아 짧게 정리합니다.</p>
+    <div class="stats"><span>전체<b>{len(items)}</b>건</span><span>최근 추가<b>{new_n}</b>건</span><span>업데이트<b>{e(fmt_d(latest))}</b></span></div>
   </div>
-</nav>
+</section>
 <main>
   <div class="wrap">
-    <div class="count" id="count"></div>
+    <div class="tool" id="list"><div class="count" id="count"></div><select id="field" aria-label="분야">{chips_f}</select></div>
     <div class="grid" id="grid">
 {chr(10).join(cards)}
     </div>
@@ -229,7 +233,8 @@ cards.forEach(c=>c._t=c.textContent.toLowerCase());
 function render(){{const q=S.q.trim().toLowerCase();let n=0,shown=0;
   cards.forEach(c=>{{const ok=(!S.ty||c.dataset.ty===S.ty)&&(!S.f||c.dataset.f===S.f)&&(!q||c._t.includes(q));if(ok)n++;const vis=ok&&shown<S.lim;if(vis)shown++;c.hidden=!vis}});
   $("#count").textContent=`${{n}}건${{S.ty||S.f||q?" (필터 적용)":""}} · 최신순`;$("#empty").hidden=n>0;$("#more").hidden=shown>=n;}}
-$$(".chip").forEach(b=>b.onclick=()=>{{const k=b.dataset.k;S[k]=b.dataset.v;S.lim=30;$$(`.chip[data-k="${{k}}"]`).forEach(x=>x.classList.toggle("on",x===b));render()}});
+$$(".menu a").forEach(b=>b.onclick=ev=>{{ev.preventDefault();S.ty=b.dataset.v;S.lim=30;$$(".menu a").forEach(x=>x.classList.toggle("on",x===b));render();$("#list").scrollIntoView({{behavior:"smooth",block:"start"}})}});
+$("#field").onchange=ev=>{{S.f=ev.target.value;S.lim=30;render()}};
 let tm;$("#q").oninput=e=>{{clearTimeout(tm);tm=setTimeout(()=>{{S.q=e.target.value;S.lim=30;render()}},120)}};
 $("#more").onclick=()=>{{S.lim+=30;render()}};
 const h=location.hash.slice(1);if(h&&document.getElementById(h)){{S.lim=999}}
@@ -239,6 +244,7 @@ render();if(h&&document.getElementById(h))document.getElementById(h).scrollIntoV
 </html>
 '''
 os.makedirs(OUT, exist_ok=True)
+PAGE = PAGE.replace(" — ", " - ").replace("—", "-")
 open(os.path.join(OUT, "index.html"), "w", encoding="utf8").write(PAGE)
 json.dump([f for f in feed], open(os.path.join(OUT, "feed.json"), "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
 open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf8").write(
