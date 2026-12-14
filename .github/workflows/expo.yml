@@ -1,0 +1,54 @@
+name: expo
+
+# 전시회 모아보기 - 매일 07:10 KST (= 22:10 UTC 전일) 수집·빌드
+on:
+  schedule:
+    - cron: "10 22 * * *"
+  workflow_dispatch: {}
+  push:
+    paths:
+      - "expo-src/collect.py"
+      - "expo-src/build.py"
+      - "expo-src/template.html"
+      - ".github/workflows/expo.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: expo-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install --quiet requests beautifulsoup4
+
+      - name: 국내 전시 (한국전시산업진흥회)
+        run: python expo-src/collect.py domestic || echo "  [warn] 국내 실패 - 직전 데이터 유지"
+
+      - name: 해외 전시 (KOTRA 공공데이터, 월요일·수동·소스 변경 때만)
+        run: |
+          if [ "$(TZ=Asia/Seoul date +%u)" = "1" ] || [ "${{ github.event_name }}" != "schedule" ] || [ ! -f expo-src/raw/overseas.json ]; then
+            python expo-src/collect.py overseas || echo "  [warn] 해외 실패 - 직전 데이터 유지"
+          fi
+
+      - name: 페이지 생성
+        run: python expo-src/build.py
+
+      - name: 커밋
+        run: |
+          git config user.name  "expo-bot"
+          git config user.email "actions@github.com"
+          git add expo expo-src/raw
+          git diff --cached --quiet || git commit -m "chore: 전시회 모아보기 자동 갱신 $(TZ=Asia/Seoul date +'%Y-%m-%d %H:%M KST')"
+          git push

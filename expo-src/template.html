@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}} - 국내·해외 전시회 일정 한곳에서</title>
+<meta name="description" content="{{DESC}}">
+<link rel="canonical" href="{{SITE}}">
+<link rel="alternate" type="application/rss+xml" title="새로 등록된 전시" href="{{SITE}}rss.xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{TITLE}} - 국내·해외 전시회 일정 한곳에서">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:url" content="{{SITE}}">
+<meta property="og:locale" content="ko_KR">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<script type="application/ld+json">{{LDJSON}}</script>
+<style>
+:root{--ink:#16181d;--sub:#5b616e;--dim:#9aa0ab;--line:#e6e8ec;--bg:#fff;--accent:#1d4ed8;--new:#c2410c}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:16px;line-height:1.6;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(6px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:32px;height:60px}
+.logo{font-weight:800;font-size:19px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+nav.menu{display:flex;gap:26px;font-size:15px;overflow-x:auto;scrollbar-width:none}
+nav.menu::-webkit-scrollbar{display:none}
+nav.menu a{text-decoration:none;color:var(--sub);padding:18px 0 17px;border-bottom:2px solid transparent;white-space:nowrap}
+nav.menu a:hover{color:var(--ink)}
+nav.menu a.on{color:var(--ink);font-weight:700;border-bottom-color:var(--ink)}
+.intro{padding:44px 0 8px}
+.intro h1{font-size:32px;line-height:1.3;letter-spacing:-.03em;margin:0 0 10px;font-weight:800}
+.intro p{margin:0;color:var(--sub)}
+.intro .stat{margin-top:14px;font-size:14px;color:var(--sub)}
+.intro .stat b{color:var(--ink);font-weight:700}
+.filters{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:22px 0 14px;border-bottom:1px solid var(--ink);margin-top:18px}
+.filters label{font-size:14px;color:var(--sub);display:flex;align-items:center;gap:8px}
+.filters select,.filters input{font:inherit;font-size:15px;color:var(--ink);border:0;border-bottom:1px solid var(--line);background:transparent;padding:6px 2px;border-radius:0;outline:none}
+.filters select{padding-right:4px;cursor:pointer}
+.filters select:focus,.filters input:focus{border-bottom-color:var(--ink)}
+.filters .q{flex:1;min-width:200px}
+.filters .q input{width:100%}
+.filters .reset{font:inherit;font-size:14px;color:var(--sub);background:none;border:0;text-decoration:underline;cursor:pointer;padding:0}
+.count{font-size:14px;color:var(--sub);padding:12px 0 0}
+.month h2{font-size:15px;font-weight:700;margin:34px 0 0;padding-bottom:10px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+.month ol{list-style:none;margin:0;padding:0}
+.ev{display:grid;grid-template-columns:150px 1fr auto;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.ev .date{font-size:15px;font-variant-numeric:tabular-nums;line-height:1.5}
+.ev .date span{display:block}
+.ev .d2{color:var(--sub)}
+.ev .dim{color:var(--dim);font-size:13px}
+.ev h3{font-size:17px;font-weight:700;margin:0;letter-spacing:-.01em;line-height:1.45}
+.ev h3 a{text-decoration:none}
+.ev h3 a:hover{text-decoration:underline;text-underline-offset:3px}
+.ev .new{font-style:normal;font-size:12px;font-weight:700;color:var(--new);margin-left:8px;white-space:nowrap}
+.ev .en{margin:2px 0 0;font-size:13px;color:var(--dim)}
+.ev .meta{margin:6px 0 0;font-size:14px;color:var(--sub)}
+.ev .meta span{color:var(--line);margin:0 4px}
+.ev .act{display:flex;flex-direction:column;align-items:flex-end;gap:6px;font-size:13px;white-space:nowrap;padding-top:2px}
+.ev .act a{color:var(--accent);text-decoration:none}
+.ev .act a:hover{text-decoration:underline}
+.ev .act button{font:inherit;font-size:13px;background:none;border:0;padding:0;color:var(--sub);cursor:pointer}
+.ev .act button:hover{color:var(--ink);text-decoration:underline}
+.empty{padding:60px 0;text-align:center;color:var(--sub)}
+.guide{padding:40px 0 10px}
+.guide h2{font-size:22px;margin:0 0 14px;letter-spacing:-.02em}
+.guide h3{font-size:16px;margin:26px 0 6px}
+.guide p,.guide li{color:var(--sub);font-size:15px}
+.guide ul{padding-left:18px;margin:6px 0}
+footer{margin-top:60px;border-top:1px solid var(--line);padding:28px 0 50px;font-size:13px;color:var(--dim)}
+footer a{color:var(--sub)}
+[hidden]{display:none!important}
+@media (max-width:760px){
+  .wrap{padding:0 18px}
+  header.top .wrap{gap:20px}
+  .logo{font-size:17px}
+  nav.menu{gap:18px;font-size:14px}
+  .intro{padding:30px 0 4px}
+  .intro h1{font-size:25px}
+  .ev{grid-template-columns:1fr;gap:6px;padding:16px 0}
+  .ev .date span{display:inline;margin-right:6px}
+  .ev .act{flex-direction:row;justify-content:flex-start;gap:16px}
+  .filters{gap:8px 14px}
+  .filters .q{flex-basis:100%}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="./">{{TITLE}}</a>
+  <nav class="menu" aria-label="주 메뉴">
+    <a href="#all" data-view="all" class="on">전체</a>
+    <a href="#domestic" data-view="domestic">국내 전시</a>
+    <a href="#overseas" data-view="overseas">해외 전시</a>
+    <a href="#new" data-view="new">새로 등록</a>
+    <a href="#guide" data-view="guide">이용 안내</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <div id="listView">
+    <section class="intro">
+      <h1>가 볼 만한 전시회,<br>여기 한곳에서 찾으세요</h1>
+      <p>주최사마다 흩어져 있는 국내·해외 전시회 일정을 분야별로 모았습니다. 매일 아침 새 일정을 반영합니다.</p>
+      <p class="stat">국내 <b>{{N_DOM}}</b>건 · 해외 <b>{{N_OVS}}</b>건 · 최근 7일 새로 등록 <b>{{N_NEW}}</b>건 · {{UPDATED}} 갱신</p>
+    </section>
+
+    <form class="filters" onsubmit="return false" aria-label="전시회 찾기">
+      <label>분야 <select id="fCat"><option value="">전체 분야</option>{{CAT_OPTS}}</select></label>
+      <label>시기 <select id="fWhen">
+        <option value="">전체 기간</option>
+        <option value="m0">이번 달</option>
+        <option value="m1">다음 달</option>
+        <option value="d90">앞으로 3개월</option>
+        <option value="d180">앞으로 6개월</option>
+      </select></label>
+      <label>지역 <select id="fPlace"><option value="">전체 지역</option>
+        <optgroup label="국내" id="pDom">{{PLACE_DOM}}</optgroup>
+        <optgroup label="해외 (국가)" id="pOvs">{{PLACE_OVS}}</optgroup>
+      </select></label>
+      <label class="q"><input id="fQ" type="search" placeholder="전시회 이름, 품목, 주최, 장소로 찾기" autocomplete="off"></label>
+      <button type="button" class="reset" id="fReset">조건 지우기</button>
+    </form>
+    <p class="count" id="count" aria-live="polite"></p>
+
+    <div id="list">
+{{ROWS}}
+    </div>
+    <p class="empty" id="empty" hidden>조건에 맞는 전시회가 없습니다. 조건을 바꿔 보세요.</p>
+  </div>
+
+  <section class="guide" id="guideView" hidden>
+    <h2>이용 안내</h2>
+    <p>{{TITLE}}은 전시회를 참관하려는 누구나 쓸 수 있도록 만든 무료 일정 모음입니다. 회원 가입이나 광고가 없습니다.</p>
+    <h3>어디서 가져오나요</h3>
+    <ul>
+      <li>국내 전시: <a href="https://www.akei.or.kr/bbs/board.php?bo_table=schedule" target="_blank" rel="noopener">한국전시산업진흥회 국내전시 통합일정</a>을 매일 아침 확인합니다. 앞으로 18개월 일정을 모읍니다.</li>
+      <li>해외 전시: <a href="https://www.data.go.kr/data/15135584/fileData.do" target="_blank" rel="noopener">대한무역투자진흥공사(KOTRA) 해외전시회 개최 정보</a>(공공데이터포털, 이용 제한 없음)를 매주 확인합니다.</li>
+    </ul>
+    <h3>알아 두실 점</h3>
+    <ul>
+      <li>일정과 장소는 주최 측 사정으로 바뀔 수 있습니다. 방문 전 꼭 공식 홈페이지를 확인하세요.</li>
+      <li>해외 전시의 분야는 전시회 이름을 보고 자동으로 나눈 것이라 일부 맞지 않을 수 있습니다. 날짜가 "○월 중"으로 나오는 전시는 출처에 정확한 날짜가 아직 없는 경우입니다.</li>
+      <li>"내 일정에 추가"를 누르면 휴대폰·아웃룩·구글 캘린더에 넣을 수 있는 일정 파일(.ics)이 내려받아집니다.</li>
+      <li>마지막으로 고른 분야·지역은 이 브라우저에 기억해 두어 다음에 열면 바로 보입니다.</li>
+      <li>새로 등록된 전시는 <a href="rss.xml">RSS</a>로도 받아 보실 수 있습니다.</li>
+    </ul>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  자료 출처: 한국전시산업진흥회, 대한무역투자진흥공사(공공데이터포털). 각 전시회 정보의 권리는 주최 측에 있습니다. · 마지막 갱신 {{UPDATED}}
+</div></footer>
+
+<script>
+const DATA={{DATA}};
+const $=s=>document.querySelector(s);
+const rows=[...document.querySelectorAll('.ev')];
+rows.forEach(r=>{r._t=r.textContent.toLowerCase()});
+const months=[...document.querySelectorAll('.month')];
+let view='all';
+const today=new Date();today.setHours(0,0,0,0);
+const iso=d=>d.toISOString().slice(0,10);
+function addDays(n){const d=new Date(today);d.setDate(d.getDate()+n);return iso(d)}
+function monthRange(off){const a=new Date(today.getFullYear(),today.getMonth()+off,1),b=new Date(today.getFullYear(),today.getMonth()+off+1,0);return[a,b].map(x=>`${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`)}
+function apply(){
+  const cat=$('#fCat').value,when=$('#fWhen').value,place=$('#fPlace').value,q=$('#fQ').value.trim().toLowerCase();
+  let lo='',hi='9999';
+  if(when==='m0')[lo,hi]=monthRange(0);else if(when==='m1')[lo,hi]=monthRange(1);
+  else if(when.startsWith('d')){lo=iso(today);hi=addDays(+when.slice(1))}
+  const terms=q.split(/\s+/).filter(Boolean);
+  let n=0;
+  for(const r of rows){
+    const d=r.dataset;
+    let ok=(view==='all'||view==='new'||(view==='domestic'?d.scope==='국내':d.scope==='해외'))
+      &&(view!=='new'||d.new==='1')&&(!cat||d.cat===cat)&&(!place||d.place===place)
+      &&(!lo||(d.e>=lo&&d.s<=hi))&&terms.every(t=>r._t.includes(t));
+    r.hidden=!ok;if(ok)n++;
+  }
+  months.forEach(m=>m.hidden=!m.querySelector('.ev:not([hidden])'));
+  $('#empty').hidden=n>0;
+  $('#count').textContent=`${n.toLocaleString()}건`+(view==='new'?' (최근 7일 새로 등록)':'');
+  try{localStorage.setItem('expo-f',JSON.stringify({cat,place}))}catch(e){}
+}
+function setView(v){
+  view=v||'all';
+  document.querySelectorAll('nav.menu a').forEach(a=>a.classList.toggle('on',a.dataset.view===view));
+  $('#guideView').hidden=view!=='guide';$('#listView').hidden=view==='guide';
+  $('#pDom').hidden=view==='overseas';$('#pOvs').hidden=view==='domestic';
+  const p=$('#fPlace');if(p.selectedOptions[0]&&p.selectedOptions[0].parentNode.hidden)p.value='';
+  if(view!=='guide')apply();
+  window.scrollTo({top:0});
+}
+const map={'#all':'all','#domestic':'domestic','#overseas':'overseas','#new':'new','#guide':'guide'};
+window.addEventListener('hashchange',()=>setView(map[location.hash]));
+['#fCat','#fWhen','#fPlace'].forEach(s=>$(s).addEventListener('change',apply));
+let tm;$('#fQ').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(apply,120)});
+$('#fReset').addEventListener('click',()=>{$('#fCat').value='';$('#fWhen').value='';$('#fPlace').value='';$('#fQ').value='';apply()});
+try{const f=JSON.parse(localStorage.getItem('expo-f')||'{}');if(f.cat)$('#fCat').value=f.cat;if(f.place)$('#fPlace').value=f.place}catch(e){}
+// .ics 내보내기
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button.ics');if(!b)return;
+  const x=DATA[+b.dataset.i];const nx=new Date(x.e+'T00:00:00');nx.setDate(nx.getDate()+1);
+  const f=s=>s.replace(/-/g,'');const t=s=>String(s).replace(/([,;\\])/g,'\\$1');
+  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//expo//KO','BEGIN:VEVENT','UID:'+f(x.s)+'-'+b.dataset.i+'@expo',
+    'DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z','DTSTART;VALUE=DATE:'+f(x.s),
+    'DTEND;VALUE=DATE:'+iso(new Date(nx.getTime()-nx.getTimezoneOffset()*6e4)).replace(/-/g,''),
+    'SUMMARY:'+t(x.n),'LOCATION:'+t(x.v),'URL:'+x.u,'DESCRIPTION:'+t((x.a?'(날짜 미정, 공식 홈페이지 확인) ':'')+x.u),'END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download=x.n.slice(0,40)+'.ics';a.click();
+});
+setView(map[location.hash]||'all');
+</script>
+</body>
+</html>
