@@ -45,7 +45,7 @@ cases="\n".join(parts)
 # 3) 신호 아카이브 (날짜별)
 by={}
 for f in F: by.setdefault(f.get("d",""),[]).append(f)
-arch="\n".join(f'<h3>{e(d)} 신호 {len(v)}건</h3><ul>'+"".join(f'<li>[{e(KIND.get(f.get("k"),f.get("k")))}] <a href="{e(f.get("u"))}" target="_blank" rel="noopener noreferrer">{e(f["t"])}</a> — {e(f.get("s"))}</li>' for f in sorted(v,key=lambda f:f.get("r",99)))+'</ul>' for d,v in sorted(by.items(),reverse=True))
+arch="\n".join(f'<h3>{e(d)} 신호 {len(v)}건</h3><ul>'+"".join(f'<li id="sig-{e(f.get("id") or "")}">[{e(KIND.get(f.get("k"),f.get("k")))}] <a href="{e(f.get("u"))}" target="_blank" rel="noopener noreferrer">{e(f["t"])}</a> — {e(f.get("s"))}</li>' for f in sorted(v,key=lambda f:f.get("r",99)))+'</ul>' for d,v in sorted(by.items(),reverse=True))
 
 # 4) 구조화 데이터
 latest=F[0]["d"] if F else datetime.date.today().isoformat()
@@ -73,7 +73,7 @@ def rfc(f):
     except Exception: dt=datetime.datetime.now(datetime.timezone.utc)
     if dt.tzinfo is None: dt=dt.replace(tzinfo=datetime.timezone.utc)
     return format_datetime(dt)
-items="".join(f'<item><title>{e(f["t"])}</title><link>{e(f.get("u"))}</link><guid isPermaLink="false">{e(f.get("id") or f.get("u"))}</guid><category>{e(KIND.get(f.get("k"),f.get("k")))}</category><pubDate>{rfc(f)}</pubDate><description>{e(f.get("s"))}</description></item>' for f in F[:60])
+items="".join(f'<item><title>{e(f["t"])}</title><link>{URL}#sig-{e(f.get("id") or "")}</link><source url="{URL}rss.xml">AI 창의 사례 아카이브</source><guid isPermaLink="false">{e(f.get("id") or f.get("u"))}</guid><category>{e(KIND.get(f.get("k"),f.get("k")))}</category><pubDate>{rfc(f)}</pubDate><description>{e(f.get("s"))} 원문: {e(f.get("u"))}</description></item>' for f in F[:60])
 open(os.path.join(OUT,"rss.xml"),"w",encoding="utf8").write(
- f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>AI 창의 사례 아카이브 — 오늘의 신호</title><link>{URL}</link><description>매일 아침 모으는 AI 프로젝트·해커톤 수상작·AI 사업 소식</description><language>ko</language>{items}</channel></rss>\n')
+ f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI 창의 사례 아카이브 — 오늘의 신호</title><link>{URL}</link><atom:link href="{URL}rss.xml" rel="self" type="application/rss+xml"/><description>매일 아침 모으는 AI 프로젝트·해커톤 수상작·AI 사업 소식</description><language>ko</language><lastBuildDate>{format_datetime(datetime.datetime.now(datetime.timezone.utc))}</lastBuildDate>{items}</channel></rss>\n')
 print(f"built: cases {len(D)}, signals {len(F)}, latest {latest}")
