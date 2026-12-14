@@ -22,6 +22,17 @@ TYPE_CLS = {"해커톤": "t-hack", "수상작": "t-award", "GitHub": "t-gh", "AI
 def is_hack(*xs):
     return any(re.search(r"해커톤|hackathon|해카톤|랄프톤", str(x or ""), re.I) for x in xs)
 
+FIELD_KW = [("게임·시뮬레이션", r"게임|game|시뮬레이|3D 세계|플레이"), ("미디어·콘텐츠", r"영상|영화|음악|작곡|노래|애니메이션|뮤직|콘텐츠|이미지|그림|웹툰|유튜브|video|music"),
+    ("교육", r"교육|학습|교과서|학생|강의"), ("헬스케어·바이오", r"의료|병원|헬스|바이오|신약|건강|환자"), ("농업·식품", r"농업|농장|식품|작물|음식|급식|빵"),
+    ("제조·하드웨어", r"로봇|드론|하드웨어|제조|공장|센서|기기"), ("금융·커머스", r"금융|투자|쇼핑|커머스|결제|주식"), ("마케팅·광고", r"마케팅|광고|브랜드"),
+    ("법률·공공", r"공공|정부|법률|재난|안전|복지|실종|검열"), ("에너지·기후", r"에너지|기후|탄소|전력"), ("과학·소재", r"연구|과학|소재|논문|수학"),
+    ("경영·창업", r"창업|소상공인|1인|매출|사업"), ("소프트웨어·앱", r"앱|에이전트|코드|코딩|개발|운영체제|agent")]
+def guess_field(t, s):
+    txt = f"{t} {s}"
+    for name, pat in FIELD_KW:
+        if re.search(pat, txt, re.I): return name
+    return "기타"
+
 items, seen = [], set()
 for f in feed:
     u = f.get("u")
@@ -32,7 +43,7 @@ for f in feed:
     elif k == "hackathon": ty = "해커톤" if is_hack(f.get("t"), f.get("s")) else "수상작"
     elif k == "news": ty = "AI 사업"
     else: ty = "창작"
-    items.append(dict(id=f.get("id") or "", ty=ty, f=f.get("f") or "기타", t=f["t"], s=f.get("s", ""), r="",
+    items.append(dict(id=f.get("id") or "", ty=ty, f=f.get("f") or guess_field(f.get("t"), f.get("s")), t=f["t"], s=f.get("s", ""), r="",
                       src=f.get("src", ""), u=u, d=f.get("d", ""), at=f.get("at", ""), rk=f.get("r", 99), live=True))
 for i, x in enumerate(C["D"]):
     if x.get("u") in seen: continue
