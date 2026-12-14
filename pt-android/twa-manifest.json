@@ -1,0 +1,42 @@
+{
+  "packageId": "io.github.leetaeyun27.oneulpt",
+  "host": "leetaeyun27.github.io",
+  "name": "오늘의 PT",
+  "launcherName": "오늘의 PT",
+  "display": "standalone",
+  "themeColor": "#FBFBF9",
+  "themeColorDark": "#1A1A1A",
+  "navigationColor": "#FBFBF9",
+  "navigationColorDark": "#000000",
+  "navigationDividerColor": "#FBFBF9",
+  "navigationDividerColorDark": "#000000",
+  "backgroundColor": "#FBFBF9",
+  "enableNotifications": false,
+  "startUrl": "/pt/#today",
+  "iconUrl": "https://leetaeyun27.github.io/pt/img/icon-512.png",
+  "maskableIconUrl": "https://leetaeyun27.github.io/pt/img/icon-512-maskable.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./upload.keystore",
+    "alias": "upload"
+  },
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://leetaeyun27.github.io/pt/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://leetaeyun27.github.io/pt/",
+  "minSdkVersion": 24,
+  "orientation": "portrait",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "displayOverride": []
+}
