@@ -313,7 +313,7 @@ news_css = '''
 @media (max-width:820px){.day{grid-template-columns:1fr;gap:4px}.nw{grid-template-columns:44px minmax(0,1fr)}.nw span{grid-column:2;white-space:normal}}
 '''
 news_body = f'''<main><div class="wrap">
-  <div class="ph"><h1>오늘의 AI 기사</h1><p>생성형 AI, AI 서비스 출시, AI 스타트업 투자, AI 에이전트 소식을 국내외 언론에서 모았습니다. 하루 두 번 새로 모으고, 최근 2주치를 보여 드립니다.</p></div>
+  <div class="ph"><h1>오늘의 AI 기사</h1><p>생성형 AI, AI 서비스 출시, AI 스타트업 투자, AI 에이전트 소식을 국내외 언론에서 모았습니다. 하루 두 번 새로 모으고, 최근 1주일치를 보여 드립니다.</p></div>
   <div class="sub" role="tablist" aria-label="구분">{nsub}</div>
   <div class="tool"><span id="count"></span><span>제목을 누르면 언론사 원문으로 이동합니다</span></div>
   {"".join(nb)}

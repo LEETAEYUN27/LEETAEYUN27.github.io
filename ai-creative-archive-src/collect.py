@@ -14,8 +14,9 @@ NOW = datetime.datetime.now(KST)
 TODAY = NOW.date()
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 
-def get(url, lang="ko-KR,ko;q=0.9,en;q=0.6"):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": lang, "Cookie": "CONSENT=YES+cb; SOCS=CAI"})
+BOT_UA = "ai-archive-bot/1.0 (+https://leetaeyun27.github.io/ai-creative-archive/)"
+def get(url, lang="ko-KR,ko;q=0.9,en;q=0.6", ua=None):
+    req = urllib.request.Request(url, headers={"User-Agent": ua or UA, "Accept-Language": lang, "Cookie": "CONSENT=YES+cb; SOCS=CAI"})
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read().decode("utf-8", "replace")
 
@@ -56,10 +57,10 @@ def news():
             seen.add(norm(title)); got += 1
             old.append({"t": title, "u": (it.findtext("link") or "").strip(), "src": src, "g": grp, "q": q, "at": dt.isoformat(timespec="minutes")})
         time.sleep(1)
-    old = [n for n in old if (NOW - datetime.datetime.fromisoformat(n["at"])).days <= 14]
+    old = [n for n in old if (NOW - datetime.datetime.fromisoformat(n["at"])).days <= 7]
     old.sort(key=lambda n: n["at"], reverse=True)
-    save("news.json", old[:400])
-    print(f"news +{got}, total {len(old[:400])}")
+    save("news.json", old[:300])
+    print(f"news +{got}, total {len(old[:300])}")
 
 # ---------------- AI 영상 ----------------
 VID_Q = [  # (검색어, 분류)
@@ -130,7 +131,7 @@ def contests():
     for sw in ("AI", "인공지능", "생성형", "해커톤"):
         for gp in (1, 2, 3):
             url = "https://www.wevity.com/?" + urllib.parse.urlencode({"c": "find", "s": "1", "sw": sw, "gp": gp})
-            try: page = get(url)
+            try: page = get(url, ua=BOT_UA)
             except Exception as ex:
                 print("contest fail", sw, gp, ex, file=sys.stderr); continue
             ok = True
@@ -152,6 +153,26 @@ def contests():
                 if u not in old: got += 1
                 old[u] = {"t": title, "u": u, "org": organ, "fd": field, "dl": dl or old.get(u, {}).get("dl", ""), "src": "위비티", "seen": old.get(u, {}).get("seen", TODAY.isoformat())}
             time.sleep(1)
+    for pg in range(1, 9):
+        try: page = get(f"https://linkareer.com/list/contest?page={pg}", ua=BOT_UA)
+        except Exception as ex:
+            print("linkareer fail", pg, ex, file=sys.stderr); break
+        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
+        if not m: print("linkareer no data", file=sys.stderr); break
+        ok = True
+        st = json.loads(m.group(1)).get("props", {}).get("pageProps", {}).get("__APOLLO_STATE__", {}) or {}
+        for key, act in st.items():
+            if not key.startswith("Activity:") or act.get("activityTypeID") != 3: continue
+            title = (act.get("title") or "").strip()
+            cats = [ (st.get(c.get("__ref"), {}) if isinstance(c, dict) else {}).get("name", "") for c in act.get("categories") or []]
+            if not AI_T.search(title): continue
+            u = f"https://linkareer.com/activity/{act['id']}"
+            ms = act.get("recruitCloseAt")
+            dl = datetime.datetime.fromtimestamp(ms / 1000, KST).date().isoformat() if ms else ""
+            if dl and dl < TODAY.isoformat(): continue
+            if u not in old: got += 1
+            old[u] = {"t": title, "u": u, "org": act.get("organizationName") or "", "fd": ", ".join(c for c in cats if c), "dl": dl, "src": "링커리어", "seen": old.get(u, {}).get("seen", TODAY.isoformat())}
+        time.sleep(1.5)
     if ok:
         keep = [c for c in old.values() if not c["dl"] or c["dl"] >= TODAY.isoformat()]
         keep.sort(key=lambda c: c["dl"] or "9999")
