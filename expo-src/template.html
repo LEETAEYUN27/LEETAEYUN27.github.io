@@ -44,10 +44,10 @@ nav.menu a .n{font-size:12px;color:var(--blue);font-weight:700;margin-left:3px}
 .search input{flex:1;border:0;outline:0;font:inherit;font-size:17px;color:var(--ink);padding:0 12px;background:transparent;height:100%}
 .search kbd{font:inherit;font-size:12px;color:var(--dim);border:1px solid var(--line);border-radius:5px;padding:1px 7px;margin-right:12px}
 .search .go{height:100%;border:0;border-left:1px solid var(--line);background:none;padding:0 22px;font-weight:700;cursor:pointer;color:var(--ink)}
-.months{display:flex;gap:0;overflow-x:auto;scrollbar-width:none;margin-top:26px;border-bottom:1px solid var(--line)}
+.months{display:flex;flex-wrap:wrap;gap:0;margin-top:26px;border-bottom:1px solid var(--line)}
 .months::-webkit-scrollbar{display:none}
-.months button{flex:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:10px 14px 11px;cursor:pointer;font-size:15px;color:var(--sub);white-space:nowrap}
-.months button:first-child{padding-left:0}
+.months button{flex:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:10px 12px 11px;cursor:pointer;font-size:15px;color:var(--sub);white-space:nowrap}
+
 .months button .c{font-size:12px;color:var(--dim);margin-left:4px;font-variant-numeric:tabular-nums}
 .months button:hover{color:var(--ink)}
 .months button.on{color:var(--ink);font-weight:700;border-bottom-color:var(--ink)}
@@ -180,7 +180,7 @@ dialog.lg::backdrop{background:rgba(20,22,27,.45)}
   .head h1{font-size:24px}
   .head p.lead{font-size:14px;margin-bottom:16px}
   .search{height:50px}.search kbd{display:none}.search .go{padding:0 16px}
-  .months{margin-top:18px}.months button{font-size:14px;padding:9px 11px 10px}
+  .months{margin-top:18px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.months button{font-size:14px;padding:9px 4px 10px}
   .filters{position:static}
   .filters .row{gap:8px 14px;padding:10px 0}
   .filters label{font-size:0;gap:0}
