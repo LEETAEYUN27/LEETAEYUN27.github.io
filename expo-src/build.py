@@ -230,7 +230,7 @@ def row_html(ev, i):
             + f'<p class="meta">{"<i></i>".join(meta)}</p></div>'
             f'<div class="act"><button type="button" class="star" data-i="{i}" aria-pressed="false" title="관심 전시에 담기">{STAR}<span>관심</span></button>'
             f'<a href="{esc(link)}" target="_blank" rel="noopener">{link_label}</a>'
-            f'<button type="button" class="ics" data-i="{i}">일정 추가</button></div></li>')
+            f'<button type="button" class="ics" data-i="{i}" title="휴대폰·아웃룩·구글 캘린더에 이 일정을 넣습니다">내 캘린더에 넣기</button></div></li>')
 
 
 def build():

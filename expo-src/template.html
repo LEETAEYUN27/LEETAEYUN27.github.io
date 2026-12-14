@@ -417,7 +417,7 @@ function ics(x,i){const nx=new Date(x.e+'T00:00:00');nx.setDate(nx.getDate()+1);
   const body=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//expo//KO','BEGIN:VEVENT','UID:'+f(x.s)+'-'+i+'@expo',
    'DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z','DTSTART;VALUE=DATE:'+f(x.s),'DTEND;VALUE=DATE:'+f(ymd(nx)),
    'SUMMARY:'+t(x.n),'LOCATION:'+t(x.v),'URL:'+x.u,'DESCRIPTION:'+t((x.a?'(날짜 미정, 공식 홈페이지 확인) ':'')+x.u),'END:VEVENT','END:VCALENDAR'].join('\r\n');
-  dl(x.n.slice(0,40)+'.ics',new Blob([body],{type:'text/calendar'}));toast('일정 파일을 내려받았습니다')}
+  dl(x.n.slice(0,40)+'.ics',new Blob([body],{type:'text/calendar'}));toast('캘린더 파일을 받았습니다. 열면 내 캘린더에 들어갑니다')}
 $('#csv').onclick=()=>{const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';
   const lines=[['구분','시작일','종료일','날짜 미정','전시회명','영문명','분야','장소','주최','링크'].map(q).join(',')]
    .concat(shown.map(r=>{const x=DATA[+r.dataset.i];return[x.d?'국내':'해외',x.s,x.e,x.a?'예':'',x.n,x.en,CATS[x.c],x.v,x.o,x.u].map(q).join(',')}));
