@@ -310,6 +310,29 @@ export const IMG_CDN = 'https://cdn.jsdelivr.net/gh/yuhonas/free-exercise-db@mai
 export function imgUrl(id, n) {
   return byId[id] ? `img/ex/${id}/${n}.webp` : `${IMG_CDN}${id}/${n}.jpg`;
 }
+// 운동별로 골라 둔 짧은 시범 영상 (s = 세로 쇼츠)
+export const YT = {
+  Barbell_Squat:'6bMcLX3aMuI:s', Goblet_Squat:'6b3ytExP0xc:s', Bodyweight_Squat:'WjLvyBtRX_I:s', Leg_Press:'iXiPFPI8SlY:s',
+  Smith_Machine_Squat:'l5A2MHBbj3U:s', Barbell_Deadlift:'BfaqavI3nDU:s', Romanian_Deadlift:'NuNYp-gaK54:s', Dumbbell_Lunges:'p300_G37uts:s',
+  Bodyweight_Walking_Lunge:'-Xuu0pRWYaY:s', Leg_Extensions:'Hc8Mez_11qs:s', Lying_Leg_Curls:'vJvQn9sqjtU', Seated_Leg_Curl:'S4iq6__ncFg:s',
+  Barbell_Hip_Thrust:'C_7q__ER0B0:s', Butt_Lift_Bridge:'shHGv3ZHHIQ:s', Standing_Calf_Raises:'w0WsgL93oUY:s',
+  'Barbell_Bench_Press_-_Medium_Grip':'nt9ghRd-Otg:s', Dumbbell_Bench_Press:'twFyhhH3nco:s', Incline_Dumbbell_Press:'W6cFl2V1yRQ:s',
+  Machine_Bench_Press:'J8SYoYG4jG0:s', Pushups:'5WhDcuhCQ6k:s', Dumbbell_Flyes:'VncwXXLZRXU', Butterfly:'ghwja1eKUT4:s', Cable_Crossover:'qB05F7H1ywo:s',
+  'Wide-Grip_Lat_Pulldown':'csftSW0WANo:s', Pullups:'lZ5W8feac8A:s', Seated_Cable_Rows:'YeQDG8uUE3M:s', Bent_Over_Barbell_Row:'cuvzl4A0dZw:s',
+  'One-Arm_Dumbbell_Row':'j1EyGHSSw-0:s', Superman:'feymzF3qq_E', Face_Pull:'Acqstyr9OB4:s', Dumbbell_Shoulder_Press:'6V_b4ACkD9U:s',
+  Standing_Military_Press:'Wtqk3IKmq3k:s', Machine_Shoulder_Military_Press:'jPwvT8AriEc:s', Side_Lateral_Raise:'4vqme4Uk1rA:s',
+  Reverse_Flyes:'v-HS07Az6Mc:s', Barbell_Curl:'llkivbV-C1A:s', Dumbbell_Bicep_Curl:'cOver4_h5Uw', Hammer_Curls:'G3erEXi3bGg',
+  'Triceps_Pushdown_-_Rope_Attachment':'4gkAe9J3YHI', Lying_Triceps_Press:'_gBJEkwaCfw', Bench_Dips:'HonYSjOerqs:s', Plank:'3WExCN0mDbY',
+  Crunches:'OGvR1diUzmA', Dead_Bug:'aOk4zYcw__I:s', Hanging_Leg_Raise:'8OEuaiwol74:s', Flat_Bench_Lying_Leg_Raise:'IA1d8hZQj4A',
+  Side_Bridge:'m9rP8p-sPBU:s', Cable_Crunch:'SIVscSf2PJo:s', Mountain_Climbers:'F9-VnvZx4AI:s', Walking_Treadmill:'CFToAm4l_zs',
+  Jogging_Treadmill:'2GeCrSkNPK0', Bicycling_Stationary:'M4uvf280gXU', Rowing_Stationary:'q5QHmLeBpbY',
+};
+export function ytPick(id) {
+  const v = YT[id]; if (!v) return null;
+  const [vid, f] = v.split(':');
+  return { id: vid, short: f === 's', watch: f === 's' ? `https://www.youtube.com/shorts/${vid}` : `https://www.youtube.com/watch?v=${vid}`,
+    embed: `https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&playsinline=1&rel=0` };
+}
 export function ytUrl(name) {
   return 'https://www.youtube.com/results?search_query=' + encodeURIComponent(name + ' 자세 방법');
 }

@@ -1,6 +1,8 @@
-import { EX, byId, GROUPS, CAM_TITLE, MUSCLE_KO, EQUIP_KO, imgUrl, ytUrl } from './exercises.js';
+import { EX, byId, GROUPS, CAM_TITLE, MUSCLE_KO, EQUIP_KO, imgUrl, ytUrl, ytPick } from './exercises.js';
 import { GOALS, PAIN_KO, PLACE_KO, makeRoutine, energy, makeMeals, warnings, bmi } from './plan.js';
 import { RULES } from './pose-rules.js';
+import { dayStats, streak, GRADE, repsMin } from './progress.js';
+import { celebrate, audio, playTick, playBell } from './celebrate.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const view = $('#view');
@@ -103,86 +105,169 @@ function plan() {
 }
 
 // ───────── 오늘 운동
+const MARK = {
+  perfect: '<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="currentColor" opacity=".92"/><path d="M12 20.5l5.5 5.5L28.5 14" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  done: '<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.4"/><path d="M12.5 20.5l5 5L27.5 14.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  half: '<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3"/><path d="M20 4a16 16 0 0 1 0 32z" fill="currentColor"/></svg>',
+  light: '<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="7" fill="currentColor"/></svg>',
+};
+function sessionFor(r, logs, key, wd) {
+  const saved = logs[key]?.session;
+  if (saved) return r.split.find(d => d.name === saved.name && d.weekday === saved.weekday) || r.split.find(d => d.name === saved.name) || null;
+  return r.split.find(d => d.weekday === wd) || null;
+}
 function today() {
   const p = profile(); if (!p) return start();
   const r = routine();
   const now = new Date(); const wd = now.getDay();
-  const todays = r.split.find(d => d.weekday === wd);
-  const next = r.split.find(d => d.weekday > wd) || r.split[0];
   const key = todayKey();
   const logs = store.get('log', {});
-  const day = logs[key] || { items: {} };
+  const cur = sessionFor(r, logs, key, wd);
+  const next = r.split.find(d => d.weekday > wd) || r.split[0];
+  const st = dayStats(logs[key]);
   view.innerHTML = `
   <h1>${now.getMonth() + 1}월 ${now.getDate()}일 ${DAY_KO[wd]}요일</h1>
   <div class="weekline">${[1, 2, 3, 4, 5, 6, 0].map(i => { const d = r.split.find(x => x.weekday === i); return `<div class="${i === wd ? 'today' : ''} ${d ? 'on' : ''}"><span class="wk">${DAY_KO[i]}</span>${d ? esc(d.name.split('(')[0]) : '휴식'}</div>`; }).join('')}</div>
-  ${todays ? `<p class="lead">오늘은 <b>${esc(todays.name)}</b> 날입니다. 세트를 마칠 때마다 네모를 눌러 주세요. 쉬는 시간 타이머가 바로 돌아갑니다.</p>
-  <div id="exs"></div>
-  <p class="mute" style="margin-top:16px">다른 날 운동을 하고 싶으면: ${r.split.map((d, i) => `<button class="link" data-alt="${i}">${d.wdKo} ${esc(d.name.split('(')[0])}</button>`).join(' · ')}</p>`
-    : `<p class="lead">오늘은 쉬는 날입니다. 가볍게 20~30분 걷거나 스트레칭을 하면 회복에 도움이 됩니다. 다음 운동은 ${next.wdKo}요일 <b>${esc(next.name)}</b>입니다.</p>
-  <p class="row">${r.split.map((d, i) => `<button class="btn line small" data-alt="${i}">${d.wdKo} ${esc(d.name.split('(')[0])} 지금 하기</button>`).join('')}</p><div id="exs"></div>`}`;
-  const render = d => renderSession(d, day, key);
-  if (todays) render(todays);
-  view.querySelectorAll('[data-alt]').forEach(b => (b.onclick = () => render(r.split[+b.dataset.alt])));
+  <div id="intro"></div>
+  <div id="exs"></div>`;
+  const intro = $('#intro');
+  const pick = `<p class="mute" style="margin-top:16px">다른 운동을 하고 싶으면: ${r.split.map((d, i) => `<button class="link" data-alt="${i}">${d.wdKo} ${esc(d.name.split('(')[0])}</button>`).join(' · ')}</p>`;
+  const showSession = d => {
+    intro.innerHTML = `<p class="lead">${d.weekday === wd ? '오늘은' : '오늘은 ' + d.wdKo + '요일 운동인'} <b>${esc(d.name)}</b> 날입니다. 세트를 마칠 때마다 네모를 눌러 주세요. 쉬는 시간 타이머가 바로 돌아갑니다.</p>`;
+    renderSession(d, key);
+    $('#exs').insertAdjacentHTML('beforeend', pick);
+    bindAlt();
+  };
+  const bindAlt = () => view.querySelectorAll('[data-alt]').forEach(b => (b.onclick = () => {
+    const d = r.split[+b.dataset.alt];
+    const lg = store.get('log', {});
+    const has = Object.values(lg[key]?.items || {}).some(i => i.sets?.some(s => s.done));
+    if (has && lg[key]?.session?.name !== d.name && !confirm('오늘 이미 체크한 세트가 있습니다. 다른 운동으로 바꾸면 달성도는 새 운동 기준으로 계산됩니다. 바꿀까요?')) return;
+    showSession(d);
+  }));
+  if (cur) showSession(cur);
+  else {
+    intro.innerHTML = `<p class="lead">오늘은 쉬는 날입니다. 가볍게 20~30분 걷거나 스트레칭을 하면 회복에 도움이 됩니다. 다음 운동은 ${next.wdKo}요일 <b>${esc(next.name)}</b>입니다.</p>
+    ${st?.grade ? `<p>오늘 기록: ${GRADE[st.grade].ko} (${st.done + st.extra}세트)</p>` : ''}
+    <p class="row">${r.split.map((d, i) => `<button class="btn line small" data-alt="${i}">${d.wdKo} ${esc(d.name.split('(')[0])} 지금 하기</button>`).join('')}</p>`;
+    bindAlt();
+  }
 }
 
-function renderSession(d, day, key) {
+function renderSession(d, key) {
+  const logs = store.get('log', {});
+  const day = logs[key] || { items: {} };
+  // 오늘 고른 운동을 기록에 고정(새로고침해도 유지, 달성도 계산 기준)
+  day.session = { name: d.name, weekday: d.weekday, items: d.items.map(it => ({ id: it.id, sets: it.cardio ? 1 : it.sets, reps: it.reps, cardio: !!it.cardio })) };
+  day.start = day.start || Date.now();
+  logs[key] = day; store.set('log', logs);
   const box = $('#exs');
-  box.innerHTML = d.items.map((it, i) => {
+  box.innerHTML = `<p class="doneln" id="doneLine">${doneLine(day)}</p><div class="prog"><div class="pt"><span>진행</span><span><b id="pg-n">0</b> / <span id="pg-t">0</span> 세트</span></div><div class="pb"><i id="pg-b" style="width:0"></i></div></div>` + d.items.map((it, i) => {
     const e = byId[it.id];
     const rec = day.items[it.id]?.sets || [];
     const sets = it.cardio ? 1 : it.sets;
+    const timeEx = e.time && !it.cardio;
     return `<div class="ex" data-id="${it.id}">
       <div class="ex-h"><img src="${imgUrl(it.id, 0)}" alt="" loading="lazy"><div class="tx">
-        <b>${i + 1}. ${esc(e.ko)}</b><div class="sub">${it.cardio ? esc(it.reps) : `${it.sets}세트 × ${esc(it.reps)}${e.time ? '' : '회'}`}${it.rest ? ` · 쉬기 ${it.rest}초` : ''}</div>
+        <b>${i + 1}. ${esc(e.ko)}</b><div class="sub">${it.cardio ? esc(it.reps) : `${it.sets}세트 × ${esc(it.reps)}${timeEx ? '' : '회'}`}${it.rest ? ` · 쉬기 ${it.rest}초` : ''}</div>
         <div class="row" style="margin-top:6px"><a class="link" href="#ex/${it.id}">자세 보기</a>${e.cam ? `<a class="link" href="#coach/${e.cam}?${it.id}">카메라로 하기</a>` : ''}</div>
       </div></div>
-      ${it.cardio ? `<div class="sets"><span></span><span class="h">${esc(it.reps)} 하기</span><span></span><button class="chk ${rec[0]?.done ? 'done' : ''}" data-s="0" aria-label="완료">✓</button></div>` : `
-      <div class="sets"><span class="h">세트</span><span class="h">무게(kg)</span><span class="h">${e.time ? '초' : '횟수'}</span><span></span>
-      ${Array.from({ length: sets }, (_, s) => `<span class="num">${s + 1}</span><input type="number" inputmode="decimal" data-kg="${s}" value="${rec[s]?.kg ?? lastKg(it.id) ?? ''}" placeholder="${e.eq === '맨몸' ? '맨몸' : '-'}"><input type="number" inputmode="numeric" data-reps="${s}" value="${rec[s]?.reps ?? ''}" placeholder="${esc(String(it.reps).replace(/[^0-9~]/g, ''))}"><button class="chk ${rec[s]?.done ? 'done' : ''}" data-s="${s}" aria-label="${s + 1}세트 완료">${rec[s]?.done ? '✓' : ''}</button>`).join('')}</div>`}
+      ${it.cardio ? `<div class="sets"><span></span><span class="h">${esc(it.reps)} 하기</span><span></span><button class="chk ${rec[0]?.done ? 'done' : ''}" data-s="0" aria-label="완료">${rec[0]?.done ? '✓' : ''}</button></div>` : `
+      <div class="sets"><span class="h">세트</span><span class="h">무게(kg)</span><span class="h">${timeEx ? '초' : '횟수'}</span><span></span>
+      ${Array.from({ length: sets }, (_, s) => `<span class="num">${s + 1}</span><input type="number" inputmode="decimal" min="0" max="500" step="0.5" data-kg="${s}" value="${esc(rec[s]?.kg ?? '')}" placeholder="${e.eq === '맨몸' ? '맨몸' : esc(lastKg(it.id) ?? '-')}"><input type="number" inputmode="numeric" min="0" max="300" data-reps="${s}" value="${esc(rec[s]?.reps ?? '')}" placeholder="${esc(String(it.reps).replace(/[^0-9~]/g, ''))}"><button class="chk ${rec[s]?.done ? 'done' : ''}" data-s="${s}" aria-label="${s + 1}세트 완료">${rec[s]?.done ? '✓' : ''}</button>`).join('')}</div>`}
     </div>`;
-  }).join('');
+  }).join('') + `<div class="finish"><button class="btn" id="fin">오늘 운동 마치기</button><span class="mute">다 못 했어도 여기까지 한 만큼 기록됩니다.</span></div>`;
+  bindDoneLine(key);
+
+  const refresh = () => {
+    const s = dayStats(store.get('log', {})[key]);
+    $('#pg-n').textContent = s?.done || 0; $('#pg-t').textContent = s?.planned || 0;
+    $('#pg-b').style.width = (s ? Math.min(100, s.ratio * 100) : 0) + '%';
+    box.querySelectorAll('.ex').forEach(el => el.classList.toggle('allset', [...el.querySelectorAll('.chk')].every(b => b.classList.contains('done'))));
+    return s;
+  };
+  refresh();
   box.querySelectorAll('.ex').forEach(el => {
     const id = el.dataset.id; const it = d.items.find(x => x.id === id);
     const save = () => {
-      const logs = store.get('log', {});
-      const dd = logs[key] || { items: {} };
+      const lg = store.get('log', {});
+      const dd = lg[key] || { items: {} };
+      const old = dd.items[id]?.sets || [];
       const sets = [...el.querySelectorAll('.chk')].map(b => {
         const s = +b.dataset.s;
-        return { done: b.classList.contains('done'), kg: el.querySelector(`[data-kg="${s}"]`)?.value || null, reps: el.querySelector(`[data-reps="${s}"]`)?.value || null };
+        const kg = el.querySelector(`[data-kg="${s}"]`)?.value, reps = el.querySelector(`[data-reps="${s}"]`)?.value;
+        return { ...(old[s] || {}), done: b.classList.contains('done'), kg: kg === '' || kg == null ? null : Math.max(0, +kg), reps: reps === '' || reps == null ? null : Math.max(0, Math.round(+reps)) };
       });
-      dd.items[id] = { ...(dd.items[id] || {}), sets, day: d.name };
-      logs[key] = dd; store.set('log', logs);
+      dd.items[id] = { ...(dd.items[id] || {}), sets: sets.concat(old.slice(sets.length)) };
+      lg[key] = dd; store.set('log', lg);
     };
-    el.querySelectorAll('input').forEach(i => (i.onchange = save));
+    el.querySelectorAll('input').forEach(i => (i.onchange = () => { if (+i.value < 0) i.value = 0; save(); }));
     el.querySelectorAll('.chk').forEach(b => (b.onclick = () => {
-      b.classList.toggle('done'); b.textContent = b.classList.contains('done') ? '✓' : '';
-      const repIn = el.querySelector(`[data-reps="${b.dataset.s}"]`);
-      if (b.classList.contains('done') && repIn && !repIn.value) repIn.value = (String(it.reps).match(/\d+/g) || []).pop() || '';
-      save();
-      if (b.classList.contains('done') && it.rest) restTimer(it.rest);
+      audio();
+      b.classList.toggle('done'); const on = b.classList.contains('done'); b.textContent = on ? '✓' : '';
+      const s = +b.dataset.s;
+      const repIn = el.querySelector(`[data-reps="${s}"]`), kgIn = el.querySelector(`[data-kg="${s}"]`);
+      if (on && repIn && !repIn.value) repIn.value = el.querySelector(`[data-reps="${s - 1}"]`)?.value || repsMin(it.reps) || '';
+      if (on && kgIn && !kgIn.value) { const prev = el.querySelector(`[data-kg="${s - 1}"]`)?.value; if (prev) kgIn.value = prev; }
+      save(); playTick();
+      const stt = refresh();
+      if (on && stt && stt.ratio >= 1) return finishDay(key, true);
+      if (on && it.rest) restTimer(it.rest);
     }));
   });
+  $('#fin').onclick = () => {
+    const s = dayStats(store.get('log', {})[key]);
+    if (!s?.grade) { alert('아직 체크한 세트가 없습니다. 세트를 마칠 때마다 네모를 눌러 주세요.'); return; }
+    finishDay(key, false);
+  };
 }
+
+function doneLine(day) {
+  if (!day?.finished || !day.grade) return '';
+  return `오늘 운동 기록 완료 - <b>${GRADE[day.grade].ko}</b> <button class="link" data-replay>도장 다시 보기</button>`;
+}
+function bindDoneLine(key) {
+  const el = document.getElementById('doneLine'); if (!el) return;
+  el.innerHTML = doneLine(store.get('log', {})[key]);
+  const b = el.querySelector('[data-replay]'); if (b) b.onclick = () => finishDay(key, false, true);
+}
+
+function finishDay(key, auto, replay) {
+  stopTimer();
+  const logs = store.get('log', {});
+  const day = logs[key];
+  const s = dayStats(day);
+  if (!s?.grade) return;
+  day.finished = true; if (!replay) day.end = Date.now(); day.grade = s.grade;
+  store.set('log', logs);
+  bindDoneLine(key);
+  const vol = Object.values(day.items).reduce((a, i) => a + (i.sets || []).filter(x => x.done).reduce((b, x) => b + (+x.kg || 0) * (+x.reps || 0), 0), 0);
+  const minutes = day.start ? Math.max(1, Math.round((day.end - day.start) / 60000)) : 0;
+  const r = routine();
+  const now = new Date();
+  celebrate({
+    grade: s.grade, dateText: `${now.getMonth() + 1}월 ${now.getDate()}일 ${DAY_KO[now.getDay()]}요일`,
+    stats: { done: s.done + s.extra, planned: s.planned, volume: Math.round(vol), minutes: minutes <= 240 ? minutes : 0 },
+    streak: streak(logs, r ? r.split.map(d => d.weekday) : []),
+  });
+}
+
 function lastKg(id) {
   const logs = store.get('log', {});
   for (const k of Object.keys(logs).sort().reverse()) { const s = logs[k].items?.[id]?.sets?.find(x => x.kg); if (s) return s.kg; }
   return null;
 }
 
-// 휴식 타이머
-let timerInt = null;
+// 휴식 타이머: 화면이 꺼졌다 켜져도 맞도록 끝나는 시각 기준으로 계산
+let timerInt = null, timerEnd = 0;
+function stopTimer() { clearInterval(timerInt); $('#timer').hidden = true; document.body.classList.remove('timer-on'); }
 function restTimer(sec) {
   const el = $('#timer'); clearInterval(timerInt);
-  let left = sec; el.hidden = false;
-  const draw = () => (el.innerHTML = `<span>쉬는 시간</span><b>${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}</b><button id="t15">+15초</button><button id="tx">건너뛰기</button>`);
+  timerEnd = Date.now() + sec * 1000; el.hidden = false; document.body.classList.add('timer-on');
+  const draw = () => { const left = Math.max(0, Math.ceil((timerEnd - Date.now()) / 1000)); el.innerHTML = `<span>쉬는 시간</span><b>${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}</b><button id="t15">+15초</button><button id="tx">건너뛰기</button>`; return left; };
   draw();
-  el.onclick = e => { if (e.target.id === 't15') { left += 15; draw(); } if (e.target.id === 'tx') { clearInterval(timerInt); el.hidden = true; } };
-  timerInt = setInterval(() => {
-    left--; if (left <= 0) { clearInterval(timerInt); el.hidden = true; beep(); navigator.vibrate?.([200, 100, 200]); return; } draw();
-  }, 1000);
-}
-function beep() {
-  try { const a = new AudioContext(); const o = a.createOscillator(); o.frequency.value = 880; o.connect(a.destination); o.start(); o.stop(a.currentTime + 0.25); } catch {}
+  el.onclick = e => { if (e.target.id === 't15') { timerEnd += 15000; draw(); } if (e.target.id === 'tx') stopTimer(); };
+  timerInt = setInterval(() => { if (draw() <= 0) { stopTimer(); playBell(); navigator.vibrate?.([200, 100, 200]); } }, 250);
 }
 
 // ───────── 식단
@@ -257,15 +342,17 @@ async function exDetail(id) {
   if (!e) { await loadFull(); x = FULL.find(y => y.id === id); if (!x) { view.innerHTML = '<p>운동을 찾을 수 없습니다.</p>'; return; } }
   const name = e ? e.ko : x.n;
   const hasImg = e || x.k >= 2;
+  const yt = ytPick(id);
   view.innerHTML = `
   <p class="mute"><a href="#library">운동 도감</a> / ${esc(e ? e.g : groupOf(x))}</p>
   <h1>${esc(name)}</h1>
   <p class="sub">${esc(e ? e.muscles : x.m.map(m => MUSCLE_KO[m] || m).join(', '))} · ${esc(e ? e.eq : EQUIP_KO[x.e] || x.e)}${e ? ' · ' + ['', '처음 하는 분도 가능', '기본 자세를 익힌 뒤', '숙련자용'][e.lv] : ''}</p>
   ${hasImg ? `<div class="demo"><img src="${imgUrl(id, 0)}" alt="${esc(name)} 시작 자세"><img class="b" src="${imgUrl(id, 1)}" alt="${esc(name)} 끝 자세"><span class="cap">시작 자세와 끝 자세를 번갈아 보여 줍니다</span></div>` : ''}
   <div class="row" style="margin:14px 0">
-    <a class="btn" href="${ytUrl(e ? e.ko : x.n)}" target="_blank" rel="noopener">유튜브 시범 영상 보기</a>
+    ${yt ? `<button class="btn" id="ytPlay">시범 영상 보기${yt.short ? ' (쇼츠)' : ''}</button>` : `<a class="btn" href="${ytUrl(name)}" target="_blank" rel="noopener">유튜브에서 시범 영상 찾기</a>`}
     ${e?.cam ? `<a class="btn acc" href="#coach/${e.cam}?${id}">카메라로 자세 확인</a>` : ''}
   </div>
+  <div id="ytBox"></div>
   ${e ? `
   <h2>준비</h2><p>${esc(e.setup)}</p>
   <h2>핵심 포인트</h2><ol class="pts">${e.points.map(t => `<li>${esc(t)}</li>`).join('')}</ol>
@@ -273,6 +360,14 @@ async function exDetail(id) {
   ${e.cam ? `<h2>카메라 코치 촬영 위치</h2><p>${esc(RULES[e.cam].guide)}</p>` : ''}` : `
   <h2>방법 (영문 원문)</h2><ol class="pts">${x.i.map(t => `<li>${esc(t)}</li>`).join('')}</ol>
   <p class="mute">이 운동은 아직 한국어 설명이 없어 원문을 보여 드립니다.</p>`}`;
+  const pb = document.getElementById('ytPlay');
+  if (pb) pb.onclick = () => {
+    const box = document.getElementById('ytBox');
+    if (box.firstChild) { box.innerHTML = ''; pb.textContent = '시범 영상 보기' + (yt.short ? ' (쇼츠)' : ''); return; }
+    box.innerHTML = `<div class="yt${yt.short ? ' v' : ''}"><iframe src="${yt.embed}" title="${esc(name)} 시범 영상" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+      <p class="mute">재생이 안 되면 <a href="${yt.watch}" target="_blank" rel="noopener">유튜브에서 바로 보기</a></p>`;
+    pb.textContent = '영상 닫기';
+  };
 }
 
 // ───────── 카메라 코치
@@ -355,10 +450,16 @@ async function coach(arg) {
       const logs = store.get('log', {}); const key = todayKey();
       const dd = logs[key] || { items: {} };
       const it = dd.items[e.id] || { sets: [] };
-      it.sets.push({ done: true, reps: r.hold ? s.holdGood : s.reps, kg: null, cam: true, score: s.avg });
+      const rec = { done: true, reps: r.hold ? s.holdGood : s.reps, kg: null, cam: true, score: s.avg };
+      const planned = dd.session?.items.find(x => x.id === e.id);
+      let slot = it.sets.findIndex(x => !x?.done);
+      if (slot < 0 && planned && it.sets.length < planned.sets) slot = it.sets.length;
+      if (slot < 0) it.sets.push(rec); else it.sets[slot] = { ...(it.sets[slot] || {}), ...rec };
       dd.items[e.id] = it; logs[key] = dd; store.set('log', logs);
-      $('#saved').textContent = '저장했습니다.'; $('#save').disabled = true;
+      const st = dayStats(dd);
+      $('#saved').textContent = planned ? `저장했습니다. 오늘 운동 ${st.done}/${st.planned}세트` : '저장했습니다.'; $('#save').disabled = true;
       sess.reset(); feed.innerHTML = '';
+      if (planned && st.ratio >= 1 && !dd.finished) finishDay(key, true);
     };
   };
   $('#end').onclick = finish;
@@ -366,27 +467,71 @@ async function coach(arg) {
 }
 
 // ───────── 기록
+let calMonth = null, calSel = null;
 function log() {
   const logs = store.get('log', {});
-  const keys = Object.keys(logs).filter(k => Object.values(logs[k].items || {}).some(i => i.sets?.some(s => s.done))).sort().reverse();
-  const vol = d => Object.values(d.items).reduce((a, i) => a + (i.sets || []).filter(s => s.done).reduce((b, s) => b + (+s.kg || 0) * (+s.reps || 0), 0), 0);
-  const setsN = d => Object.values(d.items).reduce((a, i) => a + (i.sets || []).filter(s => s.done).length, 0);
+  const r = routine();
+  const wds = r ? r.split.map(d => d.weekday) : [];
+  const now = new Date();
+  calMonth = calMonth || new Date(now.getFullYear(), now.getMonth(), 1);
+  const keys = Object.keys(logs).filter(k => dayStats(logs[k])?.grade).sort();
   const since = new Date(); since.setDate(since.getDate() - 27);
   const recent = keys.filter(k => k >= todayKey(since));
+  const mKey = todayKey(calMonth).slice(0, 7);
+  const monthKeys = keys.filter(k => k.startsWith(mKey));
+  const cnt = g => monthKeys.filter(k => dayStats(logs[k]).grade === g).length;
   view.innerHTML = `
   <h1>운동 기록</h1>
-  <div class="stats"><div><span>최근 4주 운동한 날</span><b class="num">${recent.length}일</b></div><div><span>전체 운동한 날</span><b class="num">${keys.length}일</b></div><div><span>최근 4주 완료 세트</span><b class="num">${recent.reduce((a, k) => a + setsN(logs[k]), 0)}</b></div></div>
-  ${keys.length ? keys.map(k => { const d = logs[k]; const v = vol(d); return `<h2>${k.slice(5).replace('-', '월 ')}일</h2>
-    <table><thead><tr><th>운동</th><th>세트별 기록</th></tr></thead><tbody>
-    ${Object.entries(d.items).filter(([, i]) => i.sets?.some(s => s.done)).map(([id, i]) => `<tr><td>${esc(exName(id))}</td><td class="num">${i.sets.filter(s => s.done).map(s => (s.kg ? s.kg + 'kg×' : '') + (s.reps ?? '-') + (s.cam ? ` (카메라 ${s.score ?? '-'}점)` : '')).join(', ')}</td></tr>`).join('')}
-    </tbody></table>${v ? `<p class="mute">총 들어 올린 무게 ${v.toLocaleString()}kg</p>` : ''}`; }).join('')
-    : '<p class="lead">아직 기록이 없습니다. 「오늘 운동」에서 세트를 마칠 때마다 체크하면 여기에 쌓입니다.</p>'}
-  <hr><p class="row"><button class="btn line small" id="exp">기록 파일로 내보내기</button><button class="link" id="wipe">모든 기록 지우기</button></p>`;
+  <div class="stats"><div><span>연속 기록</span><b class="num">${streak(logs, wds)}일</b></div><div><span>최근 4주 운동한 날</span><b class="num">${recent.length}일</b></div><div><span>전체 운동한 날</span><b class="num">${keys.length}일</b></div></div>
+  <div class="cal-h"><button id="pm" aria-label="이전 달">‹</button><h2>${calMonth.getFullYear()}년 ${calMonth.getMonth() + 1}월</h2><button id="nm" aria-label="다음 달">›</button></div>
+  <div class="cal" id="cal"></div>
+  <div class="legend">${Object.entries(GRADE).map(([g, v]) => `<span class="mk ${g}" style="color:${g === 'perfect' || g === 'done' ? '#c8321a' : '#b57a14'}">${MARK[g]}<span style="color:var(--sub)">${v.ko} ${cnt(g)}일</span></span>`).join('')}<span><span style="width:6px;height:6px;border-radius:50%;background:#c9c8c1;display:inline-block"></span>계획한 운동일</span></div>
+  <div id="dayd"></div>
+  <hr><p class="row"><button class="btn line small" id="exp">기록 파일로 내보내기</button><label class="btn line small" for="imp">기록 파일 불러오기</label><input type="file" id="imp" accept="application/json,.json" class="hide"><button class="link" id="wipe">모든 기록 지우기</button></p>
+  <p class="mute">기록은 이 기기의 브라우저에만 저장됩니다. 폰을 바꾸거나 브라우저 데이터를 지우기 전에 파일로 내보내 두세요.</p>`;
+  // 달력
+  const y = calMonth.getFullYear(), m = calMonth.getMonth();
+  const first = new Date(y, m, 1).getDay(), last = new Date(y, m + 1, 0).getDate();
+  let html = ['일', '월', '화', '수', '목', '금', '토'].map((d, i) => `<div class="dw ${i ? '' : 'sun'}">${d}</div>`).join('');
+  for (let i = 0; i < first; i++) html += '<div class="d out"></div>';
+  for (let dd = 1; dd <= last; dd++) {
+    const dt = new Date(y, m, dd), k = todayKey(dt), s = dayStats(logs[k]);
+    const isToday = k === todayKey();
+    const plan = !s?.grade && wds.includes(dt.getDay()) && k >= (profile()?.since || '9999');
+    html += `<div class="d ${isToday ? 'today' : ''} ${plan ? 'plan' : ''} ${calSel === k ? 'sel' : ''}" data-k="${k}"><span>${dd}</span>${s?.grade ? `<span class="mk ${s.grade}">${MARK[s.grade]}</span>` : ''}</div>`;
+  }
+  const tail = (7 - ((first + last) % 7)) % 7;
+  for (let i = 0; i < tail; i++) html += '<div class="d out"></div>';
+  $('#cal').innerHTML = html;
+  $('#cal').onclick = e => { const c = e.target.closest('.d[data-k]'); if (!c) return; calSel = c.dataset.k; log(); };
+  $('#pm').onclick = () => { calMonth = new Date(y, m - 1, 1); calSel = null; log(); };
+  $('#nm').onclick = () => { calMonth = new Date(y, m + 1, 1); calSel = null; log(); };
+  // 고른 날 상세
+  const sel = calSel || (monthKeys.length ? monthKeys[monthKeys.length - 1] : null);
+  if (sel) {
+    const d = logs[sel], s = dayStats(d);
+    const [, mm, dd] = sel.split('-');
+    $('#dayd').innerHTML = `<h2>${+mm}월 ${+dd}일${s?.grade ? ` · ${GRADE[s.grade].ko}` : ''}</h2>` + (s?.grade ? `
+      <p class="sub">${d.session ? esc(d.session.name) + ' · ' : ''}${s.planned ? `계획 ${s.planned}세트 중 ${s.done}세트` : `${s.done + s.extra}세트`}${s.extra && s.planned ? `, 추가 ${s.extra}세트` : ''}${s.short ? ` · 목표 횟수에 못 미친 세트 ${s.short}개` : ''}</p>
+      <table><thead><tr><th>운동</th><th>세트별 기록</th></tr></thead><tbody>
+      ${Object.entries(d.items).filter(([, i]) => i.sets?.some(x => x.done)).map(([id, i]) => `<tr><td>${esc(exName(id))}</td><td class="num">${(byId[id]?.slot === 'cardio' && !i.sets.some(x => x.reps) ? ['완료'] : i.sets.filter(x => x.done).map(x => (x.kg ? x.kg + 'kg×' : '') + (x.reps ?? '완료') + (x.cam ? ` (카메라${x.score ? ' ' + x.score + '점' : ''})` : ''))).join(', ')}</td></tr>`).join('')}
+      </tbody></table>` : '<p class="sub">이날은 기록이 없습니다.</p>');
+  }
   $('#exp').onclick = () => {
-    const blob = new Blob([JSON.stringify({ profile: profile(), log: logs }, null, 1)], { type: 'application/json' });
+    const blob = new Blob([JSON.stringify({ app: 'oneul-pt', v: 1, profile: profile(), log: logs }, null, 1)], { type: 'application/json' });
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `오늘의PT-기록-${todayKey()}.json`; a.click();
   };
-  $('#wipe').onclick = () => { if (confirm('운동 기록을 모두 지울까요? 되돌릴 수 없습니다.')) { store.set('log', {}); go(); } };
+  $('#imp').onchange = async e => {
+    try {
+      const data = JSON.parse(await e.target.files[0].text());
+      if (!data.log || typeof data.log !== 'object') throw new Error('형식');
+      if (!confirm('불러온 기록을 지금 기록과 합칠까요? 같은 날짜는 불러온 파일 내용으로 바뀝니다.')) return;
+      store.set('log', { ...store.get('log', {}), ...data.log });
+      if (data.profile && !profile()) store.set('profile', data.profile);
+      log();
+    } catch { alert('오늘의 PT에서 내보낸 기록 파일이 아닙니다.'); }
+  };
+  $('#wipe').onclick = () => { if (confirm('운동 기록을 모두 지울까요? 되돌릴 수 없습니다.')) { store.set('log', {}); log(); } };
 }
 
 function about() {

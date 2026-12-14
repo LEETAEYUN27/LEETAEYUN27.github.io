@@ -128,3 +128,61 @@ ul.bad{padding-left:20px;margin:6px 0;color:#7a2a12}
 .foot p{margin:4px 0}
 .hide{display:none!important}
 .tag{display:block;color:var(--mute);font-size:12px}
+
+/* 진행 막대 */
+.prog{position:sticky;top:54px;z-index:10;background:#fbfbf9;padding:10px 0 8px;border-bottom:1px solid var(--line);margin-bottom:4px}
+.prog .pt{display:flex;justify-content:space-between;font-size:14px;color:var(--sub);margin-bottom:6px}
+.prog .pt b{color:var(--ink)}
+.prog .pb{height:6px;background:#e9e8e2;border-radius:3px;overflow:hidden}
+.prog .pb i{display:block;height:100%;background:var(--acc);transition:width .35s}
+.finish{margin:22px 0 6px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.ex.allset .ex-h b{text-decoration:line-through;text-decoration-color:#b9b8b1}
+body.timer-on main{padding-bottom:110px}
+
+/* 완료 효과 */
+.cele{position:fixed;inset:0;z-index:60;background:rgba(15,16,20,.78);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;transition:opacity .25s}
+.cele.show{opacity:1}
+.cele-fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+.cele-box{position:relative;background:#fbfbf9;border-radius:10px;max-width:380px;width:100%;padding:26px 22px 20px;text-align:center;transform:translateY(16px);transition:transform .35s}
+.cele.show .cele-box{transform:none}
+.cele-date{color:var(--mute);font-size:14px;margin:0}
+.stamp{width:190px;height:190px;margin:8px auto 4px;color:#c8321a;opacity:0;transform:scale(2.6) rotate(-28deg)}
+.cele.show .stamp{animation:stamp .55s .35s cubic-bezier(.2,1.4,.4,1) forwards}
+.cele.half .stamp,.cele.light .stamp{color:#9a6a12}
+@keyframes stamp{0%{opacity:0;transform:scale(2.6) rotate(-28deg)}60%{opacity:.95;transform:scale(.92) rotate(-11deg)}100%{opacity:.9;transform:scale(1) rotate(-12deg)}}
+.stamp svg{width:100%;height:100%;overflow:visible}
+.stamp text{fill:currentColor;font-weight:900;font-family:inherit}
+.st-top,.st-bot{font-size:15px;letter-spacing:2px}
+.cele-title{margin:6px 0 4px;font-size:24px}
+.cele-desc{color:var(--sub);margin:0 0 14px}
+.cele-stats{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 22px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;margin-bottom:16px}
+.cele-stats span{display:block;font-size:12px;color:var(--mute)}
+.cele-stats b{font-size:19px;font-variant-numeric:tabular-nums}
+.cele-btns{display:flex;gap:10px;justify-content:center}
+
+/* 달력 */
+.cal-h{display:flex;align-items:center;justify-content:space-between;margin:18px 0 8px}
+.cal-h h2{margin:0}
+.cal-h button{background:none;border:1px solid var(--line);border-radius:6px;width:40px;height:36px;cursor:pointer;font-size:18px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.cal .dw{padding:6px 0;text-align:center;font-size:13px;color:var(--mute);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cal .dw.sun{color:#c8321a}
+.cal .d{position:relative;aspect-ratio:1/1.08;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:4px 5px;font-size:13px;background:#fff;cursor:pointer;min-width:0}
+.cal .d.out{background:#f4f4f0;color:#bbb;cursor:default}
+.cal .d.today{box-shadow:inset 0 0 0 2px var(--ink)}
+.cal .d.plan::after{content:'';position:absolute;left:6px;bottom:6px;width:5px;height:5px;border-radius:50%;background:#c9c8c1}
+.cal .d.sel{background:#f6efe9}
+.cal .d>span:first-child{position:relative;z-index:2;font-weight:600;text-shadow:0 0 3px #fff,0 0 3px #fff}
+.cal .mk{position:absolute;inset:30% 10% 4%;opacity:.9;display:flex;align-items:center;justify-content:center}
+.cal .mk svg{width:100%;height:100%;max-width:64px;max-height:64px}
+.cal .mk.perfect,.cal .mk.done{color:#c8321a}
+.cal .mk.half,.cal .mk.light{color:#b57a14}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0;font-size:13px;color:var(--sub)}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend svg{width:20px;height:20px}
+.yt{position:relative;width:100%;max-width:720px;aspect-ratio:16/9;background:#000;margin:4px 0 6px}
+.yt.v{max-width:340px;aspect-ratio:9/16}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.doneln:empty{display:none}
+.doneln{margin:0 0 10px;font-size:15px}
+.doneln b{color:#c8321a}
