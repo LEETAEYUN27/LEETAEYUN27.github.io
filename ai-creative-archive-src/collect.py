@@ -205,7 +205,7 @@ def made():
     # 1) itch.io - AI Assisted 태그 새로 뜬 게임
     for feedurl in ("https://itch.io/games/new-and-popular/tag-ai-generated.xml", "https://itch.io/games/new-and-popular/tag-ai.xml"):
         try: root = ET.fromstring(get(feedurl, ua=BOT_UA))
-        except Exception as ex: print("itch fail", ex, file=sys.stderr); continue
+        except Exception as ex: print("itch fail", ex, file=sys.stderr); time.sleep(8); continue
         for i, it in enumerate(root.iter("item")):
             link = (it.findtext("link") or "").strip()
             if not link: continue
@@ -243,18 +243,24 @@ def made():
             add({"id": "ph:" + u, "k": "앱·서비스", "t": t, "s": body[:160], "u": u, "img": "", "src": "Product Hunt", "meta": "오늘의 신제품",
                  "pub": (en.findtext("a:published", "", ns) or TODAY.isoformat())[:10], "seen": TODAY.isoformat(), "score": 50})
     except Exception as ex: print("producthunt fail", ex, file=sys.stderr)
+    # 별 조작 저장소·강의·자료 모음은 뺌
+    GHBAD = re.compile(r"usdt|vcc|crypto|airdrop|cookbook|guide|tutorial|workshop|course|awesome|ebook|lab$|-lab|prompt|interview|roadmap|catalog|toolkit$", re.I)
+    for k in [k for k, m in old.items() if k.startswith("gh:") and (m.get("score", 0) < 150 or GHBAD.search(k))]: del old[k]
     # 4) GitHub - 최근 1주일 새로 만든 AI 저장소 중 별이 빨리 는 것
     d7 = (TODAY - datetime.timedelta(days=7)).isoformat()
     tok = os.environ.get("GITHUB_TOKEN", "")
+    owners = {m["src"].split(" · ")[-1].lower() for m in old.values() if m["id"].startswith("gh:")}
     for topic in ("ai", "llm", "ai-agents", "generative-ai", "agent"):
-        url = "https://api.github.com/search/repositories?" + urllib.parse.urlencode({"q": f"topic:{topic} created:>{d7} stars:>60", "sort": "stars", "order": "desc", "per_page": 20})
+        url = "https://api.github.com/search/repositories?" + urllib.parse.urlencode({"q": f"topic:{topic} created:>{d7} stars:>150", "sort": "stars", "order": "desc", "per_page": 20})
         try:
             req = urllib.request.Request(url, headers={"User-Agent": BOT_UA, "Accept": "application/vnd.github+json", **({"Authorization": "Bearer " + tok} if tok else {})})
             data = json.loads(urllib.request.urlopen(req, timeout=30).read())
         except Exception as ex: print("github fail", topic, ex, file=sys.stderr); continue
         for r in data.get("items", []):
             fn = r["full_name"]
-            if JUNK.search(fn + " " + (r.get("description") or "")) or r.get("fork"): continue
+            own = r["owner"]["login"].lower()
+            if JUNK.search(fn + " " + (r.get("description") or "")) or r.get("fork") or GHBAD.search(fn) or r.get("forks_count", 0) < 8 or own in owners: continue
+            owners.add(own)
             add({"id": "gh:" + fn, "k": "프로그램", "t": r["name"], "s": (r.get("description") or "")[:160], "u": r["html_url"],
                  "img": f"https://opengraph.githubassets.com/1/{fn}", "src": "GitHub · " + r["owner"]["login"], "meta": f"별 {r['stargazers_count']:,}",
                  "pub": r["created_at"][:10], "seen": TODAY.isoformat(), "score": r["stargazers_count"]})

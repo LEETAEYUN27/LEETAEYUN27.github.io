@@ -26,19 +26,6 @@
 "score": 1259
 },
 {
-"id": "gh:O2eg/prompt-and-agent-engineering",
-"k": "프로그램",
-"t": "prompt-and-agent-engineering",
-"s": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instr",
-"u": "https://github.com/O2eg/prompt-and-agent-engineering",
-"img": "https://opengraph.githubassets.com/1/O2eg/prompt-and-agent-engineering",
-"src": "GitHub · O2eg",
-"meta": "별 553",
-"pub": "2026-12-10",
-"seen": "2026-12-14",
-"score": 553
-},
-{
 "id": "gh:ThinkOffApp/tensorfold-iphone",
 "k": "프로그램",
 "t": "tensorfold-iphone",
@@ -143,19 +130,6 @@
 "score": 180
 },
 {
-"id": "gh:priyankavergadia/fde-cookbook",
-"k": "프로그램",
-"t": "fde-cookbook",
-"s": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't",
-"u": "https://github.com/priyankavergadia/fde-cookbook",
-"img": "https://opengraph.githubassets.com/1/priyankavergadia/fde-cookbook",
-"src": "GitHub · priyankavergadia",
-"meta": "별 156",
-"pub": "2026-12-11",
-"seen": "2026-12-14",
-"score": 156
-},
-{
 "id": "gh:future-agi/omega",
 "k": "프로그램",
 "t": "omega",
@@ -167,175 +141,6 @@
 "pub": "2026-12-10",
 "seen": "2026-12-14",
 "score": 156
-},
-{
-"id": "gh:ThinkOffApp/tensorfold-android",
-"k": "프로그램",
-"t": "tensorfold-android",
-"s": "Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.",
-"u": "https://github.com/ThinkOffApp/tensorfold-android",
-"img": "https://opengraph.githubassets.com/1/ThinkOffApp/tensorfold-android",
-"src": "GitHub · ThinkOffApp",
-"meta": "별 145",
-"pub": "2026-12-08",
-"seen": "2026-12-14",
-"score": 145
-},
-{
-"id": "gh:QuarkLocksmithDetect/AI-Engineering-Lab",
-"k": "프로그램",
-"t": "AI-Engineering-Lab",
-"s": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
-"u": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
-"img": "https://opengraph.githubassets.com/1/QuarkLocksmithDetect/AI-Engineering-Lab",
-"src": "GitHub · QuarkLocksmithDetect",
-"meta": "별 121",
-"pub": "2026-12-09",
-"seen": "2026-12-14",
-"score": 121
-},
-{
-"id": "gh:PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
-"k": "프로그램",
-"t": "GPT-Crawler-Site-Knowledge",
-"s": "GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or assistant.",
-"u": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
-"img": "https://opengraph.githubassets.com/1/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
-"src": "GitHub · PolygonSwordsmanKink",
-"meta": "별 117",
-"pub": "2026-12-09",
-"seen": "2026-12-14",
-"score": 117
-},
-{
-"id": "gh:Manevoappraise/TanStack-AI-SDK",
-"k": "프로그램",
-"t": "TanStack-AI-SDK",
-"s": "TanStack AI is a type-safe TypeScript SDK for building provider-agnostic streaming chat, agents, and multimodal applications.",
-"u": "https://github.com/Manevoappraise/TanStack-AI-SDK",
-"img": "https://opengraph.githubassets.com/1/Manevoappraise/TanStack-AI-SDK",
-"src": "GitHub · Manevoappraise",
-"meta": "별 116",
-"pub": "2026-12-09",
-"seen": "2026-12-14",
-"score": 116
-},
-{
-"id": "gh:MayorBurst81/TanStack-AI-Toolkit",
-"k": "프로그램",
-"t": "TanStack-AI-Toolkit",
-"s": "TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.",
-"u": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
-"img": "https://opengraph.githubassets.com/1/MayorBurst81/TanStack-AI-Toolkit",
-"src": "GitHub · MayorBurst81",
-"meta": "별 116",
-"pub": "2026-12-09",
-"seen": "2026-12-14",
-"score": 116
-},
-{
-"id": "gh:raingracklegive/AI-Engineering-Workshop",
-"k": "프로그램",
-"t": "AI-Engineering-Workshop",
-"s": "AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents.",
-"u": "https://github.com/raingracklegive/AI-Engineering-Workshop",
-"img": "https://opengraph.githubassets.com/1/raingracklegive/AI-Engineering-Workshop",
-"src": "GitHub · raingracklegive",
-"meta": "별 116",
-"pub": "2026-12-09",
-"seen": "2026-12-14",
-"score": 116
-},
-{
-"id": "gh:PentagonHunterSpike/GPT-Crawler-Knowledge",
-"k": "프로그램",
-"t": "GPT-Crawler-Knowledge",
-"s": "GPT Crawler turns website content from one or more URLs into knowledge files for custom GPTs and assistants.",
-"u": "https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge",
-"img": "https://opengraph.githubassets.com/1/PentagonHunterSpike/GPT-Crawler-Knowledge",
-"src": "GitHub · PentagonHunterSpike",
-"meta": "별 116",
-"pub": "2026-12-09",
-"seen": "2026-12-14",
-"score": 116
-},
-{
-"id": "gh:NavyAccountant/AI-SDK-TypeScript-Toolkit",
-"k": "프로그램",
-"t": "AI-SDK-TypeScript-Toolkit",
-"s": "AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents.",
-"u": "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit",
-"img": "https://opengraph.githubassets.com/1/NavyAccountant/AI-SDK-TypeScript-Toolkit",
-"src": "GitHub · NavyAccountant",
-"meta": "별 116",
-"pub": "2026-12-09",
-"seen": "2026-12-14",
-"score": 116
-},
-{
-"id": "gh:PatrolNinjaVelocity/AI-SDK-App-Toolkit",
-"k": "프로그램",
-"t": "AI-SDK-App-Toolkit",
-"s": "AI SDK helps TypeScript developers build provider-agnostic AI applications, generative interfaces, and agents.",
-"u": "https://github.com/PatrolNinjaVelocity/AI-SDK-App-Toolkit",
-"img": "https://opengraph.githubassets.com/1/PatrolNinjaVelocity/AI-SDK-App-Toolkit",
-"src": "GitHub · PatrolNinjaVelocity",
-"meta": "별 116",
-"pub": "2026-12-09",
-"seen": "2026-12-14",
-"score": 116
-},
-{
-"id": "gh:springwall/mini-game-video-skill",
-"k": "프로그램",
-"t": "mini-game-video-skill",
-"s": "为小游戏制作实机宣传视频的 Skill，适用于 Claude Code、Codex、Muse、Google Antigravity。",
-"u": "https://github.com/springwall/mini-game-video-skill",
-"img": "https://opengraph.githubassets.com/1/springwall/mini-game-video-skill",
-"src": "GitHub · springwall",
-"meta": "별 110",
-"pub": "2026-12-10",
-"seen": "2026-12-14",
-"score": 110
-},
-{
-"id": "gh:OwariKunai/ai-clipping-generator",
-"k": "프로그램",
-"t": "ai-clipping-generator",
-"s": "AI Clipping Generator scans YouTube videos for highlights and renders vertical shorts.",
-"u": "https://github.com/OwariKunai/ai-clipping-generator",
-"img": "https://opengraph.githubassets.com/1/OwariKunai/ai-clipping-generator",
-"src": "GitHub · OwariKunai",
-"meta": "별 110",
-"pub": "2026-12-09",
-"seen": "2026-12-14",
-"score": 110
-},
-{
-"id": "gh:AgriciDaniel/prompting-master-brain",
-"k": "프로그램",
-"t": "prompting-master-brain",
-"s": "Free prompt engineering brain for Claude, Gemini & ChatGPT/Codex. Source-cited playbooks, prompt templates, migration checklists, debugging fixes & eval rubric.",
-"u": "https://github.com/AgriciDaniel/prompting-master-brain",
-"img": "https://opengraph.githubassets.com/1/AgriciDaniel/prompting-master-brain",
-"src": "GitHub · AgriciDaniel",
-"meta": "별 107",
-"pub": "2026-12-10",
-"seen": "2026-12-14",
-"score": 107
-},
-{
-"id": "gh:browser-use/ui-harness",
-"k": "프로그램",
-"t": "ui-harness",
-"s": "Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.",
-"u": "https://github.com/browser-use/ui-harness",
-"img": "https://opengraph.githubassets.com/1/browser-use/ui-harness",
-"src": "GitHub · browser-use",
-"meta": "별 102",
-"pub": "2026-12-08",
-"seen": "2026-12-14",
-"score": 102
 },
 {
 "id": "itch:https://megadriverob.itch.io/bosconian-md",
@@ -634,32 +439,6 @@
 "img_tried": true
 },
 {
-"id": "gh:Harsh0704H/unsloth-windows-local-ai-dalelor",
-"k": "프로그램",
-"t": "unsloth-windows-local-ai-dalelor",
-"s": "Unsloth Windows Local Ai Dalelor: local AI environment setup and operation for Windows.",
-"u": "https://github.com/Harsh0704H/unsloth-windows-local-ai-dalelor",
-"img": "https://opengraph.githubassets.com/1/Harsh0704H/unsloth-windows-local-ai-dalelor",
-"src": "GitHub · Harsh0704H",
-"meta": "별 80",
-"pub": "2026-12-08",
-"seen": "2026-12-14",
-"score": 80
-},
-{
-"id": "gh:mehmoodmughal0019-gif/pinokio-local-ai",
-"k": "프로그램",
-"t": "pinokio-local-ai",
-"s": "A Pinokio-centered catalog of local AI tools and projects.",
-"u": "https://github.com/mehmoodmughal0019-gif/pinokio-local-ai",
-"img": "https://opengraph.githubassets.com/1/mehmoodmughal0019-gif/pinokio-local-ai",
-"src": "GitHub · mehmoodmughal0019-gif",
-"meta": "별 80",
-"pub": "2026-12-08",
-"seen": "2026-12-14",
-"score": 80
-},
-{
 "id": "itch:https://instant-horror.itch.io/midnight-cat",
 "k": "게임",
 "t": "Midnight Cat",
@@ -758,32 +537,6 @@
 "score": 74
 },
 {
-"id": "gh:awilakeface294-maker/coregold-usdt-vcc-nvidia-microsoft-openai-agent-interoperability-alliance-guide",
-"k": "프로그램",
-"t": "coregold-usdt-vcc-nvidia-microsoft-openai-agent-interoperability-alliance-guide",
-"s": "据路透社报道，英伟达、微软与 OpenAI 联合组建跨平台 AI 智能体数据互通联盟，Notion 率先加入——深度拆解在多平台智能体跨软件自动调用、同步上下文时，开发者与团队怎么用 CoreGold 虚拟卡 做好多账号分卡隔离与支出封顶。",
-"u": "https://github.com/awilakeface294-maker/coregold-usdt-vcc-nvidia-microsoft-openai-agent-interoperability-alliance-guide",
-"img": "https://opengraph.githubassets.com/1/awilakeface294-maker/coregold-usdt-vcc-nvidia-microsoft-openai-agent-interoperability-alliance-guide",
-"src": "GitHub · awilakeface294-maker",
-"meta": "별 73",
-"pub": "2026-12-08",
-"seen": "2026-12-14",
-"score": 73
-},
-{
-"id": "gh:SophieCecil7793/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide",
-"k": "프로그램",
-"t": "coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide",
-"s": "Oxford's Our World in Data urged leading AI labs on December 7, 2026, to disclose model training compute metrics—learn how independent builders and ML engineers",
-"u": "https://github.com/SophieCecil7793/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide",
-"img": "https://opengraph.githubassets.com/1/SophieCecil7793/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide",
-"src": "GitHub · SophieCecil7793",
-"meta": "별 73",
-"pub": "2026-12-08",
-"seen": "2026-12-14",
-"score": 73
-},
-{
 "id": "itch:https://levieuxgildas.itch.io/egalite-des-chances",
 "k": "게임",
 "t": "L’Égalité des chances",
@@ -796,19 +549,6 @@
 "pub": "2026-12-13",
 "seen": "2026-12-14",
 "score": 73
-},
-{
-"id": "gh:ObiGeorgette0043/coregold-usdt-vcc-ai-compute-embodied-robotics-supply-chain-procurement-guide",
-"k": "프로그램",
-"t": "coregold-usdt-vcc-ai-compute-embodied-robotics-supply-chain-procurement-guide",
-"s": "Across December 6–7, 2026, booming AI servers and embodied robotics drove surging demand for memory, optical transceivers, and precision components—discover how",
-"u": "https://github.com/ObiGeorgette0043/coregold-usdt-vcc-ai-compute-embodied-robotics-supply-chain-procurement-guide",
-"img": "https://opengraph.githubassets.com/1/ObiGeorgette0043/coregold-usdt-vcc-ai-compute-embodied-robotics-supply-chain-procurement-guide",
-"src": "GitHub · ObiGeorgette0043",
-"meta": "별 72",
-"pub": "2026-12-08",
-"seen": "2026-12-14",
-"score": 72
 },
 {
 "id": "itch:https://balasarius.itch.io/signal-from-mu",
@@ -839,32 +579,6 @@
 "score": 71
 },
 {
-"id": "gh:lashbrookauda-design/coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide",
-"k": "프로그램",
-"t": "coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide",
-"s": "第 6 届《财富》Brainstorm AI 峰会在旧金山举行，多位科技 CEO 预测下一购物季绝大多数消费者将使用 AI 智能体比价下单——深度解析跨境电商卖家与数字营销团队怎么用 CoreGold 虚拟卡 抢占智能体流量与海外投流先机。",
-"u": "https://github.com/lashbrookauda-design/coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide",
-"img": "https://opengraph.githubassets.com/1/lashbrookauda-design/coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide",
-"src": "GitHub · lashbrookauda-design",
-"meta": "별 70",
-"pub": "2026-12-08",
-"seen": "2026-12-14",
-"score": 70
-},
-{
-"id": "gh:MarceloBear8052/coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide",
-"k": "프로그램",
-"t": "coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide",
-"s": "On December 7, 2026, the People's Bank of China and the IMF convened a high-level conference on AI, productivity, and global financial stability—see how global ",
-"u": "https://github.com/MarceloBear8052/coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide",
-"img": "https://opengraph.githubassets.com/1/MarceloBear8052/coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide",
-"src": "GitHub · MarceloBear8052",
-"meta": "별 70",
-"pub": "2026-12-08",
-"seen": "2026-12-14",
-"score": 70
-},
-{
 "id": "itch:https://irvantesting.itch.io/night-swarm",
 "k": "게임",
 "t": "Night Swarm: Malam Pertama",
@@ -893,32 +607,6 @@
 "score": 69
 },
 {
-"id": "gh:bortburrito-cyber/coregold-usdt-vcc-ai-sci-fi-short-drama-video-rendering-studio-billing-guide",
-"k": "프로그램",
-"t": "coregold-usdt-vcc-ai-sci-fi-short-drama-video-rendering-studio-billing-guide",
-"s": "2026 年 12 月 7 日 – 8 日，原汁原味 AI 科幻短剧《昆仑神机局——月衍行动》亮相中国航展引发热议——深度解析 AI 短剧团队、漫剧工作室与数字视觉创作者在调用海外视频渲染与音效引擎时，怎么用 CoreGold 虚拟卡 做好单集预算封顶与多引擎分卡。",
-"u": "https://github.com/bortburrito-cyber/coregold-usdt-vcc-ai-sci-fi-short-drama-video-rendering-studio-billing-guide",
-"img": "https://opengraph.githubassets.com/1/bortburrito-cyber/coregold-usdt-vcc-ai-sci-fi-short-drama-video-rendering-studio-billing-guide",
-"src": "GitHub · bortburrito-cyber",
-"meta": "별 68",
-"pub": "2026-12-08",
-"seen": "2026-12-14",
-"score": 68
-},
-{
-"id": "gh:MakiLoop/hello-agent-memory",
-"k": "프로그램",
-"t": "hello-agent-memory",
-"s": "《AI 如何拥有记忆？Agent Memory：从认知原理到系统设计》—— 开源电子书：正文、手绘风格配图、PDF、在线阅读与配套实验",
-"u": "https://github.com/MakiLoop/hello-agent-memory",
-"img": "https://opengraph.githubassets.com/1/MakiLoop/hello-agent-memory",
-"src": "GitHub · MakiLoop",
-"meta": "별 68",
-"pub": "2026-12-08",
-"seen": "2026-12-14",
-"score": 68
-},
-{
 "id": "itch:https://bigmacs3.itch.io/claudeballrun",
 "k": "게임",
 "t": "Claudeballrun",
@@ -931,19 +619,6 @@
 "pub": "2026-12-13",
 "seen": "2026-12-14",
 "score": 68
-},
-{
-"id": "gh:bassignanaluca7002-rgb/coregold-usdt-vcc-who-gi-ai4h-global-health-ai-research-saas-billing-guide",
-"k": "프로그램",
-"t": "coregold-usdt-vcc-who-gi-ai4h-global-health-ai-research-saas-billing-guide",
-"s": "The WHO-backed Global Initiative on AI for Health (GI-AI4H) brought together 700+ experts from 41 countries on December 7, 2026—see how cross-border medical res",
-"u": "https://github.com/bassignanaluca7002-rgb/coregold-usdt-vcc-who-gi-ai4h-global-health-ai-research-saas-billing-guide",
-"img": "https://opengraph.githubassets.com/1/bassignanaluca7002-rgb/coregold-usdt-vcc-who-gi-ai4h-global-health-ai-research-saas-billing-guide",
-"src": "GitHub · bassignanaluca7002-rgb",
-"meta": "별 67",
-"pub": "2026-12-08",
-"seen": "2026-12-14",
-"score": 67
 },
 {
 "id": "itch:https://hallow821.itch.io/the-library-of-genres",
@@ -960,32 +635,6 @@
 "score": 67
 },
 {
-"id": "gh:erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-workday-founder-enterprise-software-agent-workflow-billing-guide",
-"k": "프로그램",
-"t": "coregold-usdt-vcc-workday-founder-enterprise-software-agent-workflow-billing-guide",
-"s": "Workday 联合创始人 Aneel Bhusri 在 Fortune Brainstorm AI 现场指出，本轮 AI 正在直接参与认知与决策，重塑企业软件工作流——深度解析现代化软件团队与出海企业在引入新一代 AI SaaS 时，怎么用 CoreGold 虚拟卡 实现敏捷采购与成本闭环。",
-"u": "https://github.com/erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-workday-founder-enterprise-software-agent-workflow-billing-guide",
-"img": "https://opengraph.githubassets.com/1/erickluna015kmparaviaje374-crypto/coregold-usdt-vcc-workday-founder-enterprise-software-agent-workflow-billing-guide",
-"src": "GitHub · erickluna015kmparaviaje374-crypto",
-"meta": "별 66",
-"pub": "2026-12-08",
-"seen": "2026-12-14",
-"score": 66
-},
-{
-"id": "gh:jemimahimaikop/coregold-usdt-vcc-global-ai-data-center-capex-cloud-compute-finops-guide",
-"k": "프로그램",
-"t": "coregold-usdt-vcc-global-ai-data-center-capex-cloud-compute-finops-guide",
-"s": "As global leaders across December 7–8, 2026 highlight surging AI data center CapEx and compute demand, independent builders and cloud teams keep infrastructure ",
-"u": "https://github.com/jemimahimaikop/coregold-usdt-vcc-global-ai-data-center-capex-cloud-compute-finops-guide",
-"img": "https://opengraph.githubassets.com/1/jemimahimaikop/coregold-usdt-vcc-global-ai-data-center-capex-cloud-compute-finops-guide",
-"src": "GitHub · jemimahimaikop",
-"meta": "별 66",
-"pub": "2026-12-08",
-"seen": "2026-12-14",
-"score": 66
-},
-{
 "id": "itch:https://hoshikuzumeno.itch.io/snowfall",
 "k": "게임",
 "t": "Snowfall",
@@ -998,19 +647,6 @@
 "pub": "2026-12-12",
 "seen": "2026-12-14",
 "score": 66
-},
-{
-"id": "gh:liuhongran626/F2AX",
-"k": "프로그램",
-"t": "F2AX",
-"s": "An agent skill that turns Figma designs into editable Android XML layouts, with optional LLM matching to reuse components from your Android project.",
-"u": "https://github.com/liuhongran626/F2AX",
-"img": "https://opengraph.githubassets.com/1/liuhongran626/F2AX",
-"src": "GitHub · liuhongran626",
-"meta": "별 65",
-"pub": "2026-12-09",
-"seen": "2026-12-14",
-"score": 65
 },
 {
 "id": "itch:https://platinoshare.itch.io/el-otro-lado",
