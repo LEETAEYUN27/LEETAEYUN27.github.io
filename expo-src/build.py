@@ -161,35 +161,38 @@ def build_events():
 def fmt_range(ev):
     s = dt.date.fromisoformat(ev["s"]); e = dt.date.fromisoformat(ev["e"])
     if ev["approx"]:
-        return f"{s.month}월 중", "날짜 미정"
-    a = f"{s.month}. {s.day}.({WD[s.weekday()]})"
+        return f"{s.month}월", "날짜 미정"
+    big = f"{s.month}.{s.day}"
     if e == s:
-        return a, ""
-    b = f"{e.day}.({WD[e.weekday()]})" if e.month == s.month else f"{e.month}. {e.day}.({WD[e.weekday()]})"
-    return a, b
+        return big, WD[s.weekday()]
+    tail = f"{e.day}" if e.month == s.month else f"{e.month}.{e.day}"
+    return big, f"{WD[s.weekday()]} - {tail} {WD[e.weekday()]}"
+
+
+STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.5 5.3 5.8.7-4.3 4 1.1 5.7L12 16.5l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg>'
 
 
 def row_html(ev, i):
-    a, b = fmt_range(ev)
+    big, small = fmt_range(ev)
     new = ev["added"] >= str(TODAY - dt.timedelta(days=7))
     where = ev["venue"] if ev["scope"] == "국내" else " · ".join(x for x in [ev["place"], ev.get("city"), ev["venue"]] if x)
     link = ev["url"] or ev["detail"]
-    meta = [esc(where), esc(CATS[ev["cat"]])]
+    meta = [f'<span class="sc">{ev["scope"]}</span>', esc(where), f'<span class="ct">{esc(CATS[ev["cat"]])}</span>']
     if ev["org"]:
         meta.append("주최 " + esc(ev["org"]))
     if ev.get("cycle"):
         meta.append(esc(ev["cycle"]) + " 개최")
-    link_label = "공식 홈페이지" if ev["scope"] == "국내" and ev["url"] else ("상세 정보" if ev["scope"] == "국내" else "공식 홈페이지 찾기")
-    date_html = f'<span class="d1">{a}</span>' + (f'<span class="d2">- {b}</span>' if b and not ev["approx"] else (f'<span class="d2 dim">{b}</span>' if b else ""))
-    return (f'<li class="ev" data-i="{i}" data-scope="{ev["scope"]}" data-cat="{ev["cat"]}" data-place="{esc(ev["place"])}" '
-            f'data-s="{ev["s"]}" data-e="{ev["e"]}" data-new="{1 if new else 0}">'
-            f'<div class="date">{date_html}</div>'
+    link_label = "공식 홈페이지" if ev["scope"] == "국내" and ev["url"] else ("상세 정보" if ev["scope"] == "국내" else "홈페이지 찾기")
+    return (f'<li class="ev" id="e{i}" data-i="{i}" data-scope="{ev["scope"]}" data-cat="{ev["cat"]}" data-place="{esc(ev["place"])}" '
+            f'data-s="{ev["s"]}" data-e="{ev["e"]}" data-new="{1 if new else 0}" data-a="{1 if ev["approx"] else 0}">'
+            f'<div class="date"><b>{big}</b><small>{small}</small><span class="dd"></span></div>'
             f'<div class="body"><h3><a href="{esc(link)}" target="_blank" rel="noopener">{esc(ev["name"])}</a>'
             + ('<em class="new">새로 등록</em>' if new else "") + "</h3>"
             + (f'<p class="en">{esc(ev["en"])}</p>' if ev["en"] and ev["en"] != ev["name"] else "")
-            + f'<p class="meta">{" <span>|</span> ".join(meta)}</p></div>'
-            f'<div class="act"><a href="{esc(link)}" target="_blank" rel="noopener">{link_label}</a>'
-            f'<button type="button" class="ics" data-i="{i}">내 일정에 추가</button></div></li>')
+            + f'<p class="meta">{"<i></i>".join(meta)}</p></div>'
+            f'<div class="act"><button type="button" class="star" data-i="{i}" aria-pressed="false" title="관심 전시에 담기">{STAR}<span>관심</span></button>'
+            f'<a href="{esc(link)}" target="_blank" rel="noopener">{link_label}</a>'
+            f'<button type="button" class="ics" data-i="{i}">일정 추가</button></div></li>')
 
 
 def build():
@@ -212,8 +215,9 @@ def build():
     from collections import Counter
     pc = Counter(e["place"] for e in ovs)
     places_ovs = [p for p, _ in pc.most_common()]
-    slim = [{"n": e["name"], "s": e["s"], "e": e["e"], "v": (e["venue"] if e["scope"] == "국내" else ", ".join(x for x in [e["venue"], e.get("city"), e["place"]] if x)),
-             "u": e["url"] or e["detail"], "a": e["approx"]} for e in events]
+    slim = [{"n": e["name"], "en": e["en"], "s": e["s"], "e": e["e"], "v": (e["venue"] if e["scope"] == "국내" else ", ".join(x for x in [e["venue"], e.get("city"), e["place"]] if x)),
+             "u": e["url"] or e["detail"], "a": e["approx"], "c": e["cat"], "d": 1 if e["scope"] == "국내" else 0,
+             "o": e["org"], "k": e["k"]} for e in events]
     tpl = (SRC / "template.html").read_text(encoding="utf-8")
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": TITLE,
           "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {
@@ -228,6 +232,7 @@ def build():
         "{{N_ALL}}": f"{len(events):,}", "{{N_DOM}}": f"{len(dom):,}", "{{N_OVS}}": f"{len(ovs):,}",
         "{{N_NEW}}": str(sum(1 for e in events if e["added"] >= str(TODAY - dt.timedelta(days=7)))),
         "{{CAT_OPTS}}": "".join(f'<option value="{i}">{c}</option>' for i, c in enumerate(CATS)),
+        "{{CATS_JSON}}": json.dumps(CATS, ensure_ascii=False),
         "{{PLACE_DOM}}": "".join(f'<option value="{esc(p)}">{esc(p)}</option>' for p in places_dom),
         "{{PLACE_OVS}}": "".join(f'<option value="{esc(p)}">{esc(p)} ({pc[p]})</option>' for p in places_ovs),
         "{{ROWS}}": "\n".join(rows),

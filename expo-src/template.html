@@ -13,128 +13,259 @@
 <meta property="og:url" content="{{SITE}}">
 <meta property="og:locale" content="ko_KR">
 <meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1a3fd0">
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <script type="application/ld+json">{{LDJSON}}</script>
 <style>
-:root{--ink:#16181d;--sub:#5b616e;--dim:#9aa0ab;--line:#e6e8ec;--bg:#fff;--accent:#1d4ed8;--new:#c2410c}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:16px;line-height:1.6;word-break:keep-all;overflow-wrap:break-word}
+:root{--ink:#14161b;--sub:#5a606c;--dim:#979dab;--line:#e7e9ee;--soft:#f5f6f9;--bg:#fff;--blue:#1a3fd0;--hot:#d9480f;--star:#f2a900}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:130px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:16px;line-height:1.6;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
 a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-header.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(6px);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;gap:32px;height:60px}
-.logo{font-weight:800;font-size:19px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
-nav.menu{display:flex;gap:26px;font-size:15px;overflow-x:auto;scrollbar-width:none}
+button{font:inherit;color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+header.top{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:36px;height:62px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:19px;letter-spacing:-.03em;text-decoration:none;white-space:nowrap}
+.logo svg{width:24px;height:24px;flex:none}
+nav.menu{display:flex;gap:28px;font-size:15px;overflow-x:auto;scrollbar-width:none;flex:1}
 nav.menu::-webkit-scrollbar{display:none}
-nav.menu a{text-decoration:none;color:var(--sub);padding:18px 0 17px;border-bottom:2px solid transparent;white-space:nowrap}
+nav.menu a{text-decoration:none;color:var(--sub);padding:19px 0 18px;border-bottom:2px solid transparent;white-space:nowrap}
 nav.menu a:hover{color:var(--ink)}
-nav.menu a.on{color:var(--ink);font-weight:700;border-bottom-color:var(--ink)}
-.intro{padding:44px 0 8px}
-.intro h1{font-size:32px;line-height:1.3;letter-spacing:-.03em;margin:0 0 10px;font-weight:800}
-.intro p{margin:0;color:var(--sub)}
-.intro .stat{margin-top:14px;font-size:14px;color:var(--sub)}
-.intro .stat b{color:var(--ink);font-weight:700}
-.filters{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding:22px 0 14px;border-bottom:1px solid var(--ink);margin-top:18px}
-.filters label{font-size:14px;color:var(--sub);display:flex;align-items:center;gap:8px}
-.filters select,.filters input{font:inherit;font-size:15px;color:var(--ink);border:0;border-bottom:1px solid var(--line);background:transparent;padding:6px 2px;border-radius:0;outline:none}
-.filters select{padding-right:4px;cursor:pointer}
-.filters select:focus,.filters input:focus{border-bottom-color:var(--ink)}
-.filters .q{flex:1;min-width:200px}
-.filters .q input{width:100%}
-.filters .reset{font:inherit;font-size:14px;color:var(--sub);background:none;border:0;text-decoration:underline;cursor:pointer;padding:0}
-.count{font-size:14px;color:var(--sub);padding:12px 0 0}
-.month h2{font-size:15px;font-weight:700;margin:34px 0 0;padding-bottom:10px;border-bottom:1px solid var(--line);letter-spacing:-.01em}
+nav.menu a.on{color:var(--ink);font-weight:700;border-bottom-color:var(--blue)}
+nav.menu a .n{font-size:12px;color:var(--blue);font-weight:700;margin-left:3px}
+.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-160px;width:560px;height:560px;border-radius:50%;border:90px solid rgba(255,255,255,.06);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;padding-top:58px;padding-bottom:46px;align-items:end}
+.hero h1{font-size:46px;line-height:1.16;letter-spacing:-.045em;margin:0 0 16px;font-weight:800}
+.hero p.lead{margin:0 0 28px;color:rgba(255,255,255,.82);font-size:17px}
+.search{display:flex;align-items:center;background:#fff;border-radius:12px;padding:0 8px 0 18px;height:58px;box-shadow:0 10px 30px rgba(5,20,90,.28)}
+.search svg{width:20px;height:20px;flex:none;stroke:var(--sub)}
+.search input{flex:1;border:0;outline:0;font:inherit;font-size:17px;color:var(--ink);padding:0 12px;background:transparent;height:100%}
+.search kbd{font:inherit;font-size:12px;color:var(--dim);border:1px solid var(--line);border-radius:5px;padding:1px 7px;margin-right:8px}
+.hero .stat{display:flex;gap:28px;margin-top:22px;font-size:14px;color:rgba(255,255,255,.78)}
+.hero .stat b{display:block;font-size:26px;color:#fff;font-weight:800;letter-spacing:-.02em;line-height:1.2;font-variant-numeric:tabular-nums}
+.bars-h{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:rgba(255,255,255,.8);margin-bottom:12px}
+.bars-h button{background:none;border:0;color:#fff;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:13px;padding:0}
+.bars{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;align-items:end;height:190px}
+.bar{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;background:none;border:0;padding:0;cursor:pointer;color:#fff;gap:6px}
+.bar i{display:block;width:100%;border-radius:4px 4px 0 0;background:rgba(255,255,255,.28);transition:background .15s}
+.bar .c{font-size:11px;color:rgba(255,255,255,.75);font-variant-numeric:tabular-nums}
+.bar .m{font-size:12px;color:rgba(255,255,255,.9);white-space:nowrap}
+.bar:hover i{background:rgba(255,255,255,.55)}
+.bar.on i{background:#fff}
+.bar.on .m{font-weight:700}
+.bar:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.cats{padding:34px 0 8px}
+.cats h2{font-size:15px;margin:0 0 12px;color:var(--sub);font-weight:600}
+.cats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px 22px}
+.cats button{width:100%;display:flex;justify-content:space-between;gap:8px;background:none;border:0;border-bottom:1px solid var(--line);padding:10px 0;cursor:pointer;text-align:left;font-size:14px;color:var(--ink)}
+.cats button span{color:var(--dim);font-variant-numeric:tabular-nums;font-size:13px}
+.cats button:hover{color:var(--blue)}
+.cats button.on{color:var(--blue);font-weight:700;border-bottom-color:var(--blue)}
+.filters{position:sticky;top:62px;z-index:20;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid var(--ink);margin-top:22px}
+.filters .row{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding:14px 0}
+.filters label{font-size:13px;color:var(--sub);display:flex;align-items:center;gap:8px}
+.filters select{font:inherit;font-size:15px;color:var(--ink);border:0;border-bottom:1px solid var(--line);background:transparent;padding:6px 2px;border-radius:0;outline:none;cursor:pointer;max-width:190px}
+.filters select:focus-visible{border-bottom-color:var(--blue)}
+.filters .sp{flex:1}
+.tool{background:none;border:0;padding:4px 0;font-size:14px;color:var(--sub);cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.tool:hover{color:var(--ink)}
+.tool svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8}
+.viewsw{display:inline-flex;gap:14px}
+.viewsw button{background:none;border:0;padding:4px 0;font-size:14px;color:var(--sub);cursor:pointer;border-bottom:2px solid transparent}
+.viewsw button.on{color:var(--ink);font-weight:700;border-bottom-color:var(--ink)}
+.summary{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:14px 0 0;font-size:14px;color:var(--sub)}
+.summary b{color:var(--ink)}
+.active-f{display:flex;flex-wrap:wrap;gap:6px 14px}
+.active-f button{background:none;border:0;padding:0;font-size:14px;color:var(--blue);cursor:pointer}
+.active-f button::after{content:" ×";color:var(--dim)}
+.month h2{display:flex;align-items:baseline;gap:10px;font-size:22px;font-weight:800;letter-spacing:-.03em;margin:44px 0 0;padding-bottom:12px;border-bottom:2px solid var(--ink)}
 .month ol{list-style:none;margin:0;padding:0}
-.ev{display:grid;grid-template-columns:150px 1fr auto;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
-.ev .date{font-size:15px;font-variant-numeric:tabular-nums;line-height:1.5}
-.ev .date span{display:block}
-.ev .d2{color:var(--sub)}
-.ev .dim{color:var(--dim);font-size:13px}
-.ev h3{font-size:17px;font-weight:700;margin:0;letter-spacing:-.01em;line-height:1.45}
+.ev{display:grid;grid-template-columns:118px minmax(0,1fr) auto;gap:24px;padding:20px 0;border-bottom:1px solid var(--line);transition:background .15s}
+.ev:hover{background:linear-gradient(90deg,transparent,var(--soft) 12%,var(--soft) 88%,transparent)}
+.ev .date{display:flex;flex-direction:column;line-height:1.25}
+.ev .date b{font-size:26px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.ev .date small{font-size:13px;color:var(--sub);margin-top:4px}
+.ev[data-a="1"] .date b{font-size:20px;color:var(--sub)}
+.ev .dd{font-size:12px;font-weight:700;margin-top:8px;color:var(--blue)}
+.ev .dd.live{color:var(--hot)}
+.ev h3{font-size:18px;font-weight:700;margin:0;letter-spacing:-.02em;line-height:1.45}
 .ev h3 a{text-decoration:none}
-.ev h3 a:hover{text-decoration:underline;text-underline-offset:3px}
-.ev .new{font-style:normal;font-size:12px;font-weight:700;color:var(--new);margin-left:8px;white-space:nowrap}
+.ev h3 a:hover{color:var(--blue)}
+.ev .new{font-style:normal;font-size:12px;font-weight:700;color:var(--hot);margin-left:8px;white-space:nowrap;vertical-align:2px}
 .ev .en{margin:2px 0 0;font-size:13px;color:var(--dim)}
-.ev .meta{margin:6px 0 0;font-size:14px;color:var(--sub)}
-.ev .meta span{color:var(--line);margin:0 4px}
-.ev .act{display:flex;flex-direction:column;align-items:flex-end;gap:6px;font-size:13px;white-space:nowrap;padding-top:2px}
-.ev .act a{color:var(--accent);text-decoration:none}
+.ev .meta{margin:8px 0 0;font-size:14px;color:var(--sub)}
+.ev .meta i{display:inline-block;width:3px;height:3px;border-radius:50%;background:var(--dim);margin:0 9px;vertical-align:3px}
+.ev .meta .sc{font-weight:700;color:var(--ink)}
+.ev .meta .ct{color:var(--blue)}
+.ev .act{display:flex;flex-direction:column;align-items:flex-end;gap:8px;font-size:13px;white-space:nowrap;padding-top:3px}
+.ev .act a{color:var(--blue);text-decoration:none;font-weight:600}
 .ev .act a:hover{text-decoration:underline}
-.ev .act button{font:inherit;font-size:13px;background:none;border:0;padding:0;color:var(--sub);cursor:pointer}
-.ev .act button:hover{color:var(--ink);text-decoration:underline}
-.empty{padding:60px 0;text-align:center;color:var(--sub)}
-.guide{padding:40px 0 10px}
-.guide h2{font-size:22px;margin:0 0 14px;letter-spacing:-.02em}
-.guide h3{font-size:16px;margin:26px 0 6px}
+.ev .act button{background:none;border:0;padding:0;color:var(--sub);cursor:pointer;font-size:13px}
+.ev .act button:hover{color:var(--ink)}
+.star{display:inline-flex;align-items:center;gap:4px}
+.star svg{width:17px;height:17px;fill:none;stroke:var(--dim);stroke-width:1.6;transition:transform .15s}
+.star[aria-pressed="true"]{color:var(--ink)!important;font-weight:700}
+.star[aria-pressed="true"] svg{fill:var(--star);stroke:var(--star);transform:scale(1.12)}
+.empty{padding:80px 0;text-align:center;color:var(--sub)}
+.empty b{display:block;color:var(--ink);font-size:18px;margin-bottom:6px}
+.more{display:block;margin:28px auto 0;background:none;border:1px solid var(--ink);border-radius:999px;padding:12px 34px;font-size:15px;cursor:pointer}
+.more:hover{background:var(--ink);color:#fff}
+.cal{margin-top:26px}
+.cal-h{display:flex;align-items:center;gap:18px;margin-bottom:12px}
+.cal-h h2{font-size:24px;margin:0;letter-spacing:-.03em;min-width:150px}
+.cal-h button{background:none;border:1px solid var(--line);border-radius:8px;width:38px;height:38px;cursor:pointer;font-size:18px;color:var(--sub)}
+.cal-h button:hover{border-color:var(--ink);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:2px solid var(--ink);border-left:1px solid var(--line)}
+.grid .wd{font-size:13px;color:var(--sub);padding:8px 10px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid .wd:first-child,.grid .day:nth-child(7n+1) .num{color:var(--hot)}
+.grid .day{min-height:122px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px 8px;font-size:12px;line-height:1.35}
+.grid .day.out{background:var(--soft)}
+.grid .day.out .num{color:var(--dim)!important}
+.grid .day.today .num{background:var(--blue);color:#fff!important;border-radius:999px;padding:0 7px}
+.grid .num{font-weight:700;font-size:13px;display:inline-block;margin-bottom:4px}
+.grid .day a{display:block;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:2px 0 2px 7px;border-left:2px solid var(--blue);margin-bottom:3px}
+.grid .day a.o{border-left-color:var(--dim)}
+.grid .day a:hover{color:var(--blue)}
+.grid .day .plus{color:var(--sub);background:none;border:0;padding:0;cursor:pointer;font-size:12px}
+.cal-note{font-size:13px;color:var(--dim);margin-top:10px}
+.cal-note i{display:inline-block;width:10px;height:2px;background:var(--blue);vertical-align:3px;margin:0 4px 0 10px}
+.cal-note i.o{background:var(--dim)}
+.guide{padding:46px 0 10px;max-width:760px}
+.guide h2{font-size:28px;margin:0 0 14px;letter-spacing:-.03em}
+.guide h3{font-size:17px;margin:30px 0 8px}
 .guide p,.guide li{color:var(--sub);font-size:15px}
 .guide ul{padding-left:18px;margin:6px 0}
-footer{margin-top:60px;border-top:1px solid var(--line);padding:28px 0 50px;font-size:13px;color:var(--dim)}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:50}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+footer{margin-top:70px;background:var(--soft);padding:34px 0 50px;font-size:13px;color:var(--sub)}
+footer b{color:var(--ink)}
 footer a{color:var(--sub)}
 [hidden]{display:none!important}
-@media (max-width:760px){
-  .wrap{padding:0 18px}
-  header.top .wrap{gap:20px}
-  .logo{font-size:17px}
-  nav.menu{gap:18px;font-size:14px}
-  .intro{padding:30px 0 4px}
-  .intro h1{font-size:25px}
-  .ev{grid-template-columns:1fr;gap:6px;padding:16px 0}
-  .ev .date span{display:inline;margin-right:6px}
-  .ev .act{flex-direction:row;justify-content:flex-start;gap:16px}
-  .filters{gap:8px 14px}
-  .filters .q{flex-basis:100%}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:1fr;gap:34px}
+  .cats ul{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
+@media (max-width:680px){
+  html{scroll-padding-top:110px}
+  .wrap{padding:0 18px}
+  header.top .wrap{gap:16px;height:56px}
+  .logo{font-size:0;gap:0}
+  .logo svg{width:26px;height:26px}
+  nav.menu{gap:18px;font-size:14px}
+  nav.menu a{padding:16px 0 15px}
+  .hero .wrap{padding-top:34px;padding-bottom:30px}
+  .hero h1{font-size:30px}
+  .hero p.lead{font-size:15px;margin-bottom:20px}
+  .search{height:52px}.search kbd{display:none}
+  .hero .stat{gap:20px}.hero .stat b{font-size:21px}
+  .bars{height:130px;gap:4px}.bar .c{display:none}.bar .m{font-size:10px}
+  .cats ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .filters{top:56px}
+  .filters .row{gap:8px 14px;padding:10px 0}
+  .filters label{font-size:0;gap:0}
+  .filters select{font-size:14px;max-width:44vw}
+  .filters .sp{display:none}
+  .ev{grid-template-columns:76px minmax(0,1fr);gap:4px 14px}
+  .ev .date b{font-size:20px}
+  .ev .act{grid-column:2;flex-direction:row;justify-content:flex-start;gap:18px;padding-top:6px}
+  .ev h3{font-size:16px}
+  .grid .day{min-height:74px;padding:4px}
+  .grid .day a{font-size:0;border-left-width:0;height:5px;background:var(--blue);padding:0;border-radius:2px}
+  .grid .day a.o{background:var(--dim)}
+  .grid .wd{padding:6px 4px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="logo" href="./">{{TITLE}}</a>
+  <a class="logo" href="./" aria-label="{{TITLE}} 처음으로"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="17" rx="3" fill="#1a3fd0"/><rect x="6" y="2" width="2.4" height="5" rx="1.2" fill="#14161b"/><rect x="15.6" y="2" width="2.4" height="5" rx="1.2" fill="#14161b"/><path d="M7 12.5h10M7 16.5h6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>{{TITLE}}</a>
   <nav class="menu" aria-label="주 메뉴">
     <a href="#all" data-view="all" class="on">전체</a>
     <a href="#domestic" data-view="domestic">국내 전시</a>
     <a href="#overseas" data-view="overseas">해외 전시</a>
-    <a href="#new" data-view="new">새로 등록</a>
+    <a href="#new" data-view="new">새로 등록<span class="n">{{N_NEW}}</span></a>
+    <a href="#saved" data-view="saved">관심 전시<span class="n" id="savedN"></span></a>
     <a href="#guide" data-view="guide">이용 안내</a>
   </nav>
 </div></header>
 
-<main class="wrap">
-  <div id="listView">
-    <section class="intro">
-      <h1>가 볼 만한 전시회,<br>여기 한곳에서 찾으세요</h1>
-      <p>주최사마다 흩어져 있는 국내·해외 전시회 일정을 분야별로 모았습니다. 매일 아침 새 일정을 반영합니다.</p>
-      <p class="stat">국내 <b>{{N_DOM}}</b>건 · 해외 <b>{{N_OVS}}</b>건 · 최근 7일 새로 등록 <b>{{N_NEW}}</b>건 · {{UPDATED}} 갱신</p>
-    </section>
-
-    <form class="filters" onsubmit="return false" aria-label="전시회 찾기">
-      <label>분야 <select id="fCat"><option value="">전체 분야</option>{{CAT_OPTS}}</select></label>
-      <label>시기 <select id="fWhen">
-        <option value="">전체 기간</option>
-        <option value="m0">이번 달</option>
-        <option value="m1">다음 달</option>
-        <option value="d90">앞으로 3개월</option>
-        <option value="d180">앞으로 6개월</option>
-      </select></label>
-      <label>지역 <select id="fPlace"><option value="">전체 지역</option>
-        <optgroup label="국내" id="pDom">{{PLACE_DOM}}</optgroup>
-        <optgroup label="해외 (국가)" id="pOvs">{{PLACE_OVS}}</optgroup>
-      </select></label>
-      <label class="q"><input id="fQ" type="search" placeholder="전시회 이름, 품목, 주최, 장소로 찾기" autocomplete="off"></label>
-      <button type="button" class="reset" id="fReset">조건 지우기</button>
-    </form>
-    <p class="count" id="count" aria-live="polite"></p>
-
-    <div id="list">
-{{ROWS}}
+<div id="listView">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>흩어진 전시회 일정,<br>여기서 한 번에</h1>
+      <p class="lead">국내 전시장과 해외 박람회 일정을 분야별로 모았습니다. 매일 아침 새 일정을 반영합니다.</p>
+      <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/></svg>
+        <input id="fQ" type="search" placeholder="전시회 이름, 품목, 주최, 장소, 나라" autocomplete="off" aria-label="전시회 찾기"><kbd>/</kbd></label>
+      <div class="stat"><div><b>{{N_DOM}}</b>국내 전시</div><div><b>{{N_OVS}}</b>해외 전시</div><div><b>{{UPDATED}}</b>마지막 갱신</div></div>
     </div>
-    <p class="empty" id="empty" hidden>조건에 맞는 전시회가 없습니다. 조건을 바꿔 보세요.</p>
+    <div>
+      <div class="bars-h"><span>앞으로 12개월, 달마다 열리는 전시</span><button type="button" id="barsAll" hidden>모든 달 보기</button></div>
+      <div class="bars" id="bars" role="group" aria-label="달별 전시 수"></div>
+    </div>
   </div>
+</section>
 
-  <section class="guide" id="guideView" hidden>
+<main class="wrap">
+  <section class="cats" aria-label="분야 바로가기">
+    <h2>분야로 바로 보기</h2>
+    <ul id="catList"></ul>
+  </section>
+
+  <div class="filters"><form class="row" onsubmit="return false" aria-label="조건">
+    <label>분야 <select id="fCat"><option value="">전체 분야</option>{{CAT_OPTS}}</select></label>
+    <label>시기 <select id="fWhen">
+      <option value="">전체 기간</option>
+      <option value="w">이번 주</option>
+      <option value="m0">이번 달</option>
+      <option value="m1">다음 달</option>
+      <option value="d90">앞으로 3개월</option>
+      <option value="d180">앞으로 6개월</option>
+      <optgroup label="달 고르기" id="monthOpts"></optgroup>
+    </select></label>
+    <label>지역 <select id="fPlace"><option value="">전체 지역</option>
+      <optgroup label="국내" id="pDom">{{PLACE_DOM}}</optgroup>
+      <optgroup label="해외 (나라)" id="pOvs">{{PLACE_OVS}}</optgroup>
+    </select></label>
+    <span class="sp"></span>
+    <span class="viewsw" role="group" aria-label="보기 방식"><button type="button" data-mode="list" class="on">목록</button><button type="button" data-mode="cal">달력</button></span>
+    <button type="button" class="tool" id="share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>조건 링크 복사</button>
+    <button type="button" class="tool" id="csv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>엑셀로 받기</button>
+  </form></div>
+  <div class="summary"><span id="count" aria-live="polite"></span><span class="active-f" id="activeF"></span></div>
+
+  <div id="list">
+{{ROWS}}
+  </div>
+  <button type="button" class="more" id="more" hidden>더 보기</button>
+  <div class="empty" id="empty" hidden><b>조건에 맞는 전시회가 없습니다</b>분야나 시기를 넓혀 보세요.</div>
+
+  <section class="cal" id="cal" hidden>
+    <div class="cal-h"><button type="button" id="calPrev" aria-label="이전 달">‹</button><h2 id="calTitle"></h2><button type="button" id="calNext" aria-label="다음 달">›</button></div>
+    <div class="grid" id="calGrid"></div>
+    <p class="cal-note">시작일에 표시합니다.<i></i>국내<i class="o"></i>해외 · 위의 분야·지역·검색 조건이 그대로 적용됩니다.</p>
+  </section>
+</main>
+</div>
+
+<main class="wrap" id="guideView" hidden>
+  <section class="guide">
     <h2>이용 안내</h2>
-    <p>{{TITLE}}은 전시회를 참관하려는 누구나 쓸 수 있도록 만든 무료 일정 모음입니다. 회원 가입이나 광고가 없습니다.</p>
+    <p>{{TITLE}}은 전시회를 참관하려는 누구나 쓸 수 있는 무료 일정 모음입니다. 회원 가입도, 광고도 없습니다.</p>
+    <h3>이렇게 쓰세요</h3>
+    <ul>
+      <li>분야·시기·지역을 고르거나 검색하면 바로 걸러집니다. 머리 영역의 막대를 누르면 그 달만 봅니다.</li>
+      <li>별표 「관심」을 누르면 이 브라우저에 담아 두고, 위 메뉴 「관심 전시」에서 모아 볼 수 있습니다.</li>
+      <li>「조건 링크 복사」로 지금 보는 조건 그대로 동료에게 보낼 수 있습니다.</li>
+      <li>「엑셀로 받기」는 지금 걸러진 목록을 엑셀에서 열리는 파일(.csv)로 내려받습니다.</li>
+      <li>「일정 추가」는 휴대폰·아웃룩·구글 캘린더에 넣을 수 있는 일정 파일(.ics)을 내려받습니다.</li>
+      <li>검색창은 키보드 <b>/</b> 키로 바로 열립니다.</li>
+    </ul>
     <h3>어디서 가져오나요</h3>
     <ul>
       <li>국내 전시: <a href="https://www.akei.or.kr/bbs/board.php?bo_table=schedule" target="_blank" rel="noopener">한국전시산업진흥회 국내전시 통합일정</a>을 매일 아침 확인합니다. 앞으로 18개월 일정을 모읍니다.</li>
@@ -143,76 +274,158 @@ footer a{color:var(--sub)}
     <h3>알아 두실 점</h3>
     <ul>
       <li>일정과 장소는 주최 측 사정으로 바뀔 수 있습니다. 방문 전 꼭 공식 홈페이지를 확인하세요.</li>
-      <li>해외 전시의 분야는 전시회 이름을 보고 자동으로 나눈 것이라 일부 맞지 않을 수 있습니다. 날짜가 "○월 중"으로 나오는 전시는 출처에 정확한 날짜가 아직 없는 경우입니다.</li>
-      <li>"내 일정에 추가"를 누르면 휴대폰·아웃룩·구글 캘린더에 넣을 수 있는 일정 파일(.ics)이 내려받아집니다.</li>
-      <li>마지막으로 고른 분야·지역은 이 브라우저에 기억해 두어 다음에 열면 바로 보입니다.</li>
+      <li>해외 전시의 분야는 전시회 이름을 보고 자동으로 나눈 것이라 일부 맞지 않을 수 있습니다. 날짜가 「○월 · 날짜 미정」인 전시는 출처에 정확한 날짜가 아직 없는 경우입니다.</li>
       <li>새로 등록된 전시는 <a href="rss.xml">RSS</a>로도 받아 보실 수 있습니다.</li>
     </ul>
   </section>
 </main>
 
 <footer><div class="wrap">
-  자료 출처: 한국전시산업진흥회, 대한무역투자진흥공사(공공데이터포털). 각 전시회 정보의 권리는 주최 측에 있습니다. · 마지막 갱신 {{UPDATED}}
+  <b>{{TITLE}}</b> · 자료 출처: 한국전시산업진흥회, 대한무역투자진흥공사(공공데이터포털). 각 전시회 정보의 권리는 주최 측에 있습니다. · 마지막 갱신 {{UPDATED}} · <a href="#guide">이용 안내</a>
 </div></footer>
+<div class="toast" id="toast" role="status"></div>
 
 <script>
+{
 const DATA={{DATA}};
-const $=s=>document.querySelector(s);
-const rows=[...document.querySelectorAll('.ev')];
-rows.forEach(r=>{r._t=r.textContent.toLowerCase()});
-const months=[...document.querySelectorAll('.month')];
-let view='all';
-const today=new Date();today.setHours(0,0,0,0);
-const iso=d=>d.toISOString().slice(0,10);
-function addDays(n){const d=new Date(today);d.setDate(d.getDate()+n);return iso(d)}
-function monthRange(off){const a=new Date(today.getFullYear(),today.getMonth()+off,1),b=new Date(today.getFullYear(),today.getMonth()+off+1,0);return[a,b].map(x=>`${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`)}
-function apply(){
-  const cat=$('#fCat').value,when=$('#fWhen').value,place=$('#fPlace').value,q=$('#fQ').value.trim().toLowerCase();
-  let lo='',hi='9999';
-  if(when==='m0')[lo,hi]=monthRange(0);else if(when==='m1')[lo,hi]=monthRange(1);
-  else if(when.startsWith('d')){lo=iso(today);hi=addDays(+when.slice(1))}
-  const terms=q.split(/\s+/).filter(Boolean);
-  let n=0;
-  for(const r of rows){
-    const d=r.dataset;
-    let ok=(view==='all'||view==='new'||(view==='domestic'?d.scope==='국내':d.scope==='해외'))
-      &&(view!=='new'||d.new==='1')&&(!cat||d.cat===cat)&&(!place||d.place===place)
-      &&(!lo||(d.e>=lo&&d.s<=hi))&&terms.every(t=>r._t.includes(t));
-    r.hidden=!ok;if(ok)n++;
-  }
-  months.forEach(m=>m.hidden=!m.querySelector('.ev:not([hidden])'));
-  $('#empty').hidden=n>0;
-  $('#count').textContent=`${n.toLocaleString()}건`+(view==='new'?' (최근 7일 새로 등록)':'');
+const CATS={{CATS_JSON}};
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const rows=$$('.ev'), months=$$('.month');
+rows.forEach(r=>{r._t=(r.textContent+' '+(DATA[+r.dataset.i].o||'')).toLowerCase()});
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const T=new Date();T.setHours(0,0,0,0);const TODAY=ymd(T);
+const plus=n=>{const d=new Date(T);d.setDate(d.getDate()+n);return ymd(d)};
+const monthRange=(y,m)=>[ymd(new Date(y,m,1)),ymd(new Date(y,m+1,0))];
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),2200)};
+let saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('expo-saved')||'[]'))}catch(e){}
+const saveSaved=()=>{try{localStorage.setItem('expo-saved',JSON.stringify([...saved]))}catch(e){}};
+let view='all',mode='list',limit=150,calY=T.getFullYear(),calM=T.getMonth(),shown=[];
+
+for(const r of rows){const d=r.dataset,dd=r.querySelector('.dd');
+  if(d.a==='1')continue;
+  if(d.s<=TODAY&&d.e>=TODAY){dd.textContent='진행 중';dd.classList.add('live')}
+  else{const n=Math.round((new Date(d.s+'T00:00:00')-T)/864e5);dd.textContent=n===1?'내일 시작':`D-${n}`}}
+
+const counts={};DATA.forEach(x=>{const k=x.s.slice(0,7);counts[k]=(counts[k]||0)+1});
+const ms=[];for(let i=0;i<12;i++){const d=new Date(T.getFullYear(),T.getMonth()+i,1);ms.push(`${d.getFullYear()}-${pad(d.getMonth()+1)}`)}
+const mx=Math.max(1,...ms.map(k=>counts[k]||0));
+$('#bars').innerHTML=ms.map(k=>`<button type="button" class="bar" data-ym="${k}" aria-label="${+k.slice(5)}월 ${counts[k]||0}건"><span class="c">${counts[k]||0}</span><i style="height:${Math.max(3,(counts[k]||0)/mx*78)}%"></i><span class="m">${+k.slice(5)}월</span></button>`).join('');
+$('#monthOpts').innerHTML=Object.keys(counts).sort().filter(k=>k>=ms[0]).map(k=>`<option value="ym:${k}">${k.slice(0,4)}년 ${+k.slice(5)}월 (${counts[k]})</option>`).join('');
+
+const cc={};DATA.forEach(x=>cc[x.c]=(cc[x.c]||0)+1);
+$('#catList').innerHTML=CATS.map((c,i)=>cc[i]?`<li><button type="button" data-cat="${i}">${c}<span>${cc[i]}</span></button></li>`:'').join('');
+
+function range(){const w=$('#fWhen').value;
+  if(w==='w'){const d=(T.getDay()+6)%7;return[plus(-d),plus(6-d)]}
+  if(w==='m0')return monthRange(T.getFullYear(),T.getMonth());
+  if(w==='m1')return monthRange(T.getFullYear(),T.getMonth()+1);
+  if(w.startsWith('d'))return[TODAY,plus(+w.slice(1))];
+  if(w.startsWith('ym:')){const[y,m]=w.slice(3).split('-');return monthRange(+y,+m-1)}
+  return['','9999'];}
+function match(r,lo,hi,cat,place,terms){const d=r.dataset;
+  return (view==='all'||view==='new'||view==='saved'||(view==='domestic'?d.scope==='국내':d.scope==='해외'))
+   &&(view!=='new'||d.new==='1')&&(view!=='saved'||saved.has(DATA[+d.i].k))
+   &&(!cat||d.cat===cat)&&(!place||d.place===place)&&(!lo||(d.e>=lo&&d.s<=hi))&&terms.every(t=>r._t.includes(t));}
+function apply(keep){
+  if(!keep)limit=150;
+  const[lo,hi]=range(),cat=$('#fCat').value,place=$('#fPlace').value,terms=$('#fQ').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  shown=rows.filter(r=>match(r,lo,hi,cat,place,terms));const vis=new Set(shown.slice(0,limit));
+  for(const r of rows)r.hidden=!vis.has(r);
+  months.forEach(m=>{m.hidden=!m.querySelector('.ev:not([hidden])')});
+  $('#more').hidden=mode!=='list'||shown.length<=limit;
+  $('#more').textContent=`더 보기 (${(shown.length-limit).toLocaleString()}건 남음)`;
+  $('#empty').hidden=shown.length>0||mode!=='list';
+  $('#list').hidden=mode!=='list';$('#cal').hidden=mode!=='cal';
+  const label={all:'전체',domestic:'국내 전시',overseas:'해외 전시',new:'최근 7일 새로 등록',saved:'관심 전시'}[view];
+  $('#count').innerHTML=`${label} <b>${shown.length.toLocaleString()}</b>건`;
+  const af=[],sel=id=>$(id).selectedOptions[0].textContent.replace(/ \(\d+\)$/,'');
+  if(cat)af.push(['fCat',sel('#fCat')]);if($('#fWhen').value)af.push(['fWhen',sel('#fWhen')]);
+  if(place)af.push(['fPlace',sel('#fPlace')]);if($('#fQ').value.trim())af.push(['fQ',`"${$('#fQ').value.trim()}"`]);
+  $('#activeF').innerHTML=af.map(([id,t])=>`<button type="button" data-clear="${id}">${t.replace(/[<>&]/g,'')}</button>`).join('');
+  $$('.cats button').forEach(b=>b.classList.toggle('on',b.dataset.cat===cat));
+  const ym=$('#fWhen').value.startsWith('ym:')?$('#fWhen').value.slice(3):'';
+  $$('.bar').forEach(b=>b.classList.toggle('on',b.dataset.ym===ym));$('#barsAll').hidden=!ym;
+  if(mode==='cal')drawCal();
   try{localStorage.setItem('expo-f',JSON.stringify({cat,place}))}catch(e){}
+  syncURL();
 }
+function syncURL(){try{const p=new URLSearchParams();
+  [['cat','#fCat'],['when','#fWhen'],['place','#fPlace'],['q','#fQ']].forEach(([k,s])=>{const v=$(s).value.trim();if(v)p.set(k,v)});
+  if(mode==='cal')p.set('mode','cal');
+  history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:'')+(view!=='all'?'#'+view:''))}catch(e){}}
+
+function drawCal(){
+  const first=new Date(calY,calM,1),start=new Date(first);start.setDate(1-first.getDay());
+  $('#calTitle').textContent=`${calY}년 ${calM+1}월`;
+  const by={};for(const r of shown){const x=DATA[+r.dataset.i];if(x.a)continue;(by[x.s]=by[x.s]||[]).push(+r.dataset.i)}
+  let h='일월화수목금토'.split('').map(w=>`<div class="wd">${w}</div>`).join('');
+  for(let i=0;i<42;i++){const d=new Date(start);d.setDate(start.getDate()+i);const k=ymd(d),list=by[k]||[];
+    if(i>=35&&d.getMonth()!==calM)break;
+    h+=`<div class="day${d.getMonth()!==calM?' out':''}${k===TODAY?' today':''}"><span class="num">${d.getDate()}</span>`+
+      list.slice(0,4).map(j=>`<a href="#e${j}" data-go="${j}" class="${DATA[j].d?'':'o'}" title="${DATA[j].n.replace(/"/g,'&quot;')}">${DATA[j].n.replace(/[<>&]/g,'')}</a>`).join('')+
+      (list.length>4?`<button type="button" class="plus" data-day="${k}">+${list.length-4}건</button>`:'')+'</div>'}
+  $('#calGrid').innerHTML=h;}
+$('#calPrev').onclick=()=>{calM--;if(calM<0){calM=11;calY--}drawCal()};
+$('#calNext').onclick=()=>{calM++;if(calM>11){calM=0;calY++}drawCal()};
+$('#calGrid').addEventListener('click',e=>{
+  const a=e.target.closest('[data-go]'),p=e.target.closest('[data-day]');
+  if(a){e.preventDefault();mode='list';paintMode();limit=1e5;apply(true);$('#e'+a.dataset.go).scrollIntoView({block:'center'})}
+  if(p){mode='list';paintMode();limit=1e5;apply(true);const r=rows.find(x=>x.dataset.s===p.dataset.day&&!x.hidden);if(r)r.scrollIntoView({block:'start'})}
+});
+const paintMode=()=>$$('.viewsw button').forEach(b=>b.classList.toggle('on',b.dataset.mode===mode));
+$$('.viewsw button').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;paintMode();
+  const w=$('#fWhen').value;if(mode==='cal'&&w.startsWith('ym:')){calY=+w.slice(3,7);calM=+w.slice(8)-1}apply(true)});
+
 function setView(v){
   view=v||'all';
-  document.querySelectorAll('nav.menu a').forEach(a=>a.classList.toggle('on',a.dataset.view===view));
+  $$('nav.menu a').forEach(a=>a.classList.toggle('on',a.dataset.view===view));
   $('#guideView').hidden=view!=='guide';$('#listView').hidden=view==='guide';
   $('#pDom').hidden=view==='overseas';$('#pOvs').hidden=view==='domestic';
-  const p=$('#fPlace');if(p.selectedOptions[0]&&p.selectedOptions[0].parentNode.hidden)p.value='';
-  if(view!=='guide')apply();
-  window.scrollTo({top:0});
+  const p=$('#fPlace');if(p.value&&p.selectedOptions[0].parentNode.hidden)p.value='';
+  if(view!=='guide')apply();window.scrollTo({top:0});
 }
-const map={'#all':'all','#domestic':'domestic','#overseas':'overseas','#new':'new','#guide':'guide'};
-window.addEventListener('hashchange',()=>setView(map[location.hash]));
-document.querySelectorAll('nav.menu a').forEach(a=>a.addEventListener('click',e=>{if(location.hash===a.getAttribute('href')){e.preventDefault();setView(a.dataset.view)}}));
-['#fCat','#fWhen','#fPlace'].forEach(s=>$(s).addEventListener('change',apply));
-let tm;$('#fQ').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(apply,120)});
-$('#fReset').addEventListener('click',()=>{$('#fCat').value='';$('#fWhen').value='';$('#fPlace').value='';$('#fQ').value='';apply()});
-try{const f=JSON.parse(localStorage.getItem('expo-f')||'{}');if(f.cat)$('#fCat').value=f.cat;if(f.place)$('#fPlace').value=f.place}catch(e){}
-// .ics 내보내기
+const VIEWS=['all','domestic','overseas','new','saved','guide'];
+const fromHash=()=>VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'all';
+window.addEventListener('hashchange',()=>setView(fromHash()));
+$$('nav.menu a, footer a[href="#guide"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const v=a.dataset.view||'guide';try{history.pushState(null,'',location.pathname+location.search+'#'+v)}catch(x){}setView(v)}));
+['#fCat','#fWhen','#fPlace'].forEach(s=>$(s).addEventListener('change',()=>apply()));
+let tm;$('#fQ').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(()=>apply(),180)});
+$('#fQ').addEventListener('keydown',e=>{if(e.key==='Enter'){apply();$('.filters').scrollIntoView({behavior:'smooth'})}});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();window.scrollTo({top:0});$('#fQ').focus()}});
+$('#bars').addEventListener('click',e=>{const b=e.target.closest('.bar');if(!b)return;const v='ym:'+b.dataset.ym;$('#fWhen').value=$('#fWhen').value===v?'':v;
+  calY=+b.dataset.ym.slice(0,4);calM=+b.dataset.ym.slice(5)-1;apply();$('.filters').scrollIntoView({behavior:'smooth'})});
+$('#barsAll').onclick=()=>{$('#fWhen').value='';apply()};
+$('#catList').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('#fCat').value=$('#fCat').value===b.dataset.cat?'':b.dataset.cat;apply();$('.filters').scrollIntoView({behavior:'smooth'})});
+$('#activeF').addEventListener('click',e=>{const b=e.target.closest('[data-clear]');if(b){$('#'+b.dataset.clear).value='';apply()}});
+$('#more').onclick=()=>{limit+=300;apply(true)};
+
+const paintStars=()=>{$$('.star').forEach(b=>b.setAttribute('aria-pressed',saved.has(DATA[+b.dataset.i].k)));$('#savedN').textContent=saved.size||''};
 document.addEventListener('click',e=>{
-  const b=e.target.closest('button.ics');if(!b)return;
-  const x=DATA[+b.dataset.i];const nx=new Date(x.e+'T00:00:00');nx.setDate(nx.getDate()+1);
-  const f=s=>s.replace(/-/g,'');const t=s=>String(s).replace(/([,;\\])/g,'\\$1');
-  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//expo//KO','BEGIN:VEVENT','UID:'+f(x.s)+'-'+b.dataset.i+'@expo',
-    'DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z','DTSTART;VALUE=DATE:'+f(x.s),
-    'DTEND;VALUE=DATE:'+iso(new Date(nx.getTime()-nx.getTimezoneOffset()*6e4)).replace(/-/g,''),
-    'SUMMARY:'+t(x.n),'LOCATION:'+t(x.v),'URL:'+x.u,'DESCRIPTION:'+t((x.a?'(날짜 미정, 공식 홈페이지 확인) ':'')+x.u),'END:VEVENT','END:VCALENDAR'].join('\r\n');
-  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download=x.n.slice(0,40)+'.ics';a.click();
+  const s=e.target.closest('button.star');
+  if(s){const k=DATA[+s.dataset.i].k;if(saved.has(k)){saved.delete(k);toast('관심 전시에서 뺐습니다')}else{saved.add(k);toast('관심 전시에 담았습니다')}saveSaved();paintStars();if(view==='saved')apply(true);return}
+  const b=e.target.closest('button.ics');if(b)ics(DATA[+b.dataset.i],+b.dataset.i);
 });
-setView(map[location.hash]||'all');
+
+function dl(name,blob){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
+function ics(x,i){const nx=new Date(x.e+'T00:00:00');nx.setDate(nx.getDate()+1);
+  const f=s=>s.replace(/-/g,''),t=s=>String(s||'').replace(/([,;\\])/g,'\\$1');
+  const body=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//expo//KO','BEGIN:VEVENT','UID:'+f(x.s)+'-'+i+'@expo',
+   'DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z','DTSTART;VALUE=DATE:'+f(x.s),'DTEND;VALUE=DATE:'+f(ymd(nx)),
+   'SUMMARY:'+t(x.n),'LOCATION:'+t(x.v),'URL:'+x.u,'DESCRIPTION:'+t((x.a?'(날짜 미정, 공식 홈페이지 확인) ':'')+x.u),'END:VEVENT','END:VCALENDAR'].join('\r\n');
+  dl(x.n.slice(0,40)+'.ics',new Blob([body],{type:'text/calendar'}));toast('일정 파일을 내려받았습니다')}
+$('#csv').onclick=()=>{const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';
+  const lines=[['구분','시작일','종료일','날짜 미정','전시회명','영문명','분야','장소','주최','링크'].map(q).join(',')]
+   .concat(shown.map(r=>{const x=DATA[+r.dataset.i];return[x.d?'국내':'해외',x.s,x.e,x.a?'예':'',x.n,x.en,CATS[x.c],x.v,x.o,x.u].map(q).join(',')}));
+  dl(`전시회_${TODAY}.csv`,new Blob(['﻿'+lines.join('\r\n')],{type:'text/csv'}));toast(`${shown.length.toLocaleString()}건을 내려받았습니다`)};
+$('#share').onclick=async()=>{syncURL();try{await navigator.clipboard.writeText(location.href);toast('지금 조건의 링크를 복사했습니다')}catch(e){toast('주소창의 링크를 복사해 주세요')}};
+
+const P=new URLSearchParams(location.search);
+const setSel=(s,v)=>{if(v&&[...$(s).options].some(o=>o.value===v))$(s).value=v};
+if([...P.keys()].length){setSel('#fCat',P.get('cat'));setSel('#fWhen',P.get('when'));setSel('#fPlace',P.get('place'));$('#fQ').value=P.get('q')||'';if(P.get('mode')==='cal')mode='cal'}
+else{try{const f=JSON.parse(localStorage.getItem('expo-f')||'{}');setSel('#fCat',f.cat);setSel('#fPlace',f.place)}catch(e){}}
+paintMode();paintStars();setView(fromHash());
+}
 </script>
 </body>
 </html>
