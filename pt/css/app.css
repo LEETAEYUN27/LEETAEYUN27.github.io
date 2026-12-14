@@ -1,0 +1,130 @@
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic",Pretendard,"Noto Sans KR",sans-serif;color:#17191e;background:#fbfbf9;line-height:1.6;word-break:keep-all;overflow-wrap:break-word;-webkit-text-size-adjust:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:root{--line:#e3e2dc;--sub:#5d626c;--mute:#8b9099;--acc:#d9481c;--ink:#17191e}
+
+/* 상단 */
+.top{position:sticky;top:0;z-index:20;background:rgba(251,251,249,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:880px;margin:0 auto;padding:0 18px;display:flex;align-items:center;gap:22px;height:54px}
+.brand{font-weight:800;font-size:18px;letter-spacing:-.4px;text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none;flex:1}
+nav::-webkit-scrollbar{display:none}
+nav a{text-decoration:none;color:var(--sub);font-size:15px;white-space:nowrap;padding:15px 0 13px;border-bottom:2px solid transparent}
+nav a.on{color:var(--ink);font-weight:700;border-bottom-color:var(--ink)}
+
+main{max-width:880px;margin:0 auto;padding:28px 18px 40px;min-height:70vh}
+h1{font-size:27px;letter-spacing:-.6px;line-height:1.3;margin:0 0 8px}
+h2{font-size:20px;letter-spacing:-.3px;margin:36px 0 10px}
+h3{font-size:16px;margin:22px 0 6px}
+p{margin:0 0 12px}
+.lead{color:var(--sub);font-size:16px;margin-bottom:20px}
+.sub{color:var(--sub)}
+.mute{color:var(--mute);font-size:14px}
+.num{font-variant-numeric:tabular-nums}
+hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+
+/* 버튼 */
+.btn{display:inline-block;border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:6px;padding:11px 18px;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none;text-align:center}
+.btn.line{background:transparent;color:var(--ink)}
+.btn.acc{background:var(--acc);border-color:var(--acc)}
+.btn.small{padding:7px 12px;font-size:14px}
+.btn:disabled{opacity:.4;cursor:default}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.link{background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer;color:var(--sub)}
+
+/* 입력 폼 */
+form .f{padding:16px 0;border-top:1px solid var(--line)}
+form .f:last-of-type{border-bottom:1px solid var(--line)}
+form label.t{display:block;font-weight:700;margin-bottom:8px}
+form .hint{color:var(--mute);font-size:13px;margin-top:4px}
+.opts{display:flex;flex-wrap:wrap;gap:6px 18px}
+.opts label{display:flex;align-items:center;gap:6px;cursor:pointer;padding:3px 0}
+.opts input{accent-color:var(--ink);width:17px;height:17px}
+.nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}
+.nums label{display:block;font-size:14px;color:var(--sub)}
+input[type=number],input[type=text],input[type=search],select{width:100%;border:1px solid #cfcec7;border-radius:6px;padding:10px 12px;background:#fff;font-size:16px}
+input:focus,select:focus{outline:2px solid var(--ink);outline-offset:-1px}
+
+/* 목록 */
+.list{border-top:1px solid var(--line)}
+.item{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.item img{width:84px;height:56px;object-fit:cover;border-radius:4px;background:#eee;flex:none}
+.item .tx{flex:1;min-width:0}
+.item b{display:block;font-size:16px}
+.item small{color:var(--sub);font-size:14px}
+.item .go{color:var(--mute);font-size:14px;white-space:nowrap}
+
+/* 오늘 운동 */
+.ex{padding:18px 0;border-bottom:1px solid var(--line)}
+.ex-h{display:flex;gap:14px;align-items:flex-start}
+.ex-h img{width:96px;height:64px;object-fit:cover;border-radius:4px;flex:none;background:#eee}
+.ex-h .tx{flex:1}
+.ex-h b{font-size:17px}
+.sets{display:grid;grid-template-columns:auto 1fr 1fr auto;gap:6px 10px;align-items:center;margin-top:12px;font-size:15px}
+.sets .h{color:var(--mute);font-size:13px}
+.sets input{padding:7px 8px;font-size:15px}
+.chk{width:36px;height:36px;border:1.5px solid #b9b8b1;border-radius:6px;background:#fff;cursor:pointer;font-weight:800}
+.chk.done{background:var(--ink);border-color:var(--ink);color:#fff}
+.done-day{opacity:.55}
+.weekline{display:grid;grid-template-columns:repeat(7,1fr);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:14px 0 6px}
+.weekline div{padding:8px 4px;text-align:center;font-size:13px;border-left:1px solid var(--line)}
+.weekline div:first-child{border-left:0}
+.weekline .wk{font-weight:700;display:block;font-size:14px}
+.weekline .today{background:#17191e;color:#fff}
+.weekline .on .wk{color:var(--acc)}
+.weekline .today.on .wk{color:#ffb79c}
+
+/* 표 */
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.r,th.r{text-align:right}
+.big{font-size:34px;font-weight:800;letter-spacing:-1px;line-height:1.1}
+.stats{display:flex;flex-wrap:wrap;gap:8px 34px;margin:14px 0}
+.stats div span{display:block;color:var(--mute);font-size:13px}
+.stats div b{font-size:22px}
+
+/* 운동 상세 */
+.demo{position:relative;aspect-ratio:3/2;max-width:560px;background:#eee;border-radius:6px;overflow:hidden}
+.demo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.demo img.b{animation:flip 2.4s steps(1) infinite}
+@keyframes flip{0%{opacity:0}50%{opacity:1}}
+.demo .cap{position:absolute;left:10px;bottom:8px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;padding:2px 8px;border-radius:3px}
+ol.pts{padding-left:22px;margin:6px 0}
+ol.pts li{margin:6px 0}
+ul.bad{padding-left:20px;margin:6px 0;color:#7a2a12}
+.tabs{display:flex;gap:18px;overflow-x:auto;border-bottom:1px solid var(--line);margin:10px 0 0;scrollbar-width:none}
+.tabs button{background:none;border:0;padding:10px 0;color:var(--sub);cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap;font-size:15px}
+.tabs button.on{color:var(--ink);font-weight:700;border-bottom-color:var(--ink)}
+
+/* 카메라 */
+.stage{position:relative;background:#111;border-radius:6px;overflow:hidden;aspect-ratio:16/9;max-height:72vh}
+.stage video,.stage canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.stage video.mirror{transform:scaleX(-1)}
+.stage .hud{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:flex-start;padding:12px 14px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6);pointer-events:none}
+.stage .reps{font-size:64px;font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+.stage .reps small{display:block;font-size:13px;font-weight:600;opacity:.85}
+.stage .score{font-size:15px;text-align:right}
+.stage .msg{position:absolute;left:12px;right:12px;bottom:12px;color:#fff;font-size:18px;font-weight:700;text-shadow:0 1px 4px rgba(0,0,0,.8)}
+.stage .idle{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#ccc;text-align:center;padding:20px}
+@media (max-width:640px){.stage{aspect-ratio:3/4}.stage .reps{font-size:54px}}
+.feed{max-height:180px;overflow:auto;border-top:1px solid var(--line);margin-top:10px;font-size:14px}
+.feed div{padding:6px 0;border-bottom:1px solid #efeee9}
+.feed .ok{color:#1f6a3a}
+.feed .warn{color:#8a3412}
+
+/* 휴식 타이머 */
+#timer[hidden]{display:none}
+#timer{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#17191e;color:#fff;padding:12px 18px calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:16px;justify-content:center}
+#timer b{font-size:26px;font-variant-numeric:tabular-nums}
+#timer button{background:none;border:1px solid #fff;color:#fff;border-radius:6px;padding:6px 12px;cursor:pointer}
+
+.note{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;margin:16px 0;color:var(--sub);font-size:15px}
+.note p{margin:4px 0}
+.warn-t{color:#8a3412}
+.foot{max-width:880px;margin:0 auto;padding:22px 18px 90px;color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
+.foot p{margin:4px 0}
+.hide{display:none!important}
+.tag{display:block;color:var(--mute);font-size:12px}
