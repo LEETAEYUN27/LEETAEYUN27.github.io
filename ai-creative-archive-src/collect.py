@@ -195,6 +195,17 @@ def og_image(url):
     return ""
 AIX = re.compile(r"\bAI\b|\bLLM|GPT|Claude|Gemini|agent|에이전트|인공지능|생성형|vibe.?cod|Copilot|diffusion|neural", re.I)
 JUNK = re.compile(r"crack|keygen|free api|unlimited|jailbreak|uncensor|nsfw|porn|casino|betting|signal|airdrop|awesome[- ]", re.I)
+def ko(texts):
+    """무료 구글 번역(키 없음)으로 한글 요약. 줄바꿈으로 여러 건을 한 번에 보냄."""
+    q = "\n".join(t.replace("\n", " ")[:300] for t in texts)
+    req = urllib.request.Request("https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=ko&dt=t",
+                                 data=urllib.parse.urlencode({"q": q}).encode(), headers={"User-Agent": BOT_UA})
+    data = json.loads(urllib.request.urlopen(req, timeout=30).read())
+    out = "".join(x[0] for x in data[0] if x and x[0]).split("\n")
+    if len(out) != len(texts): raise ValueError(f"줄 수 불일치 {len(out)}/{len(texts)}")
+    return [o.strip() for o in out]
+
+
 def made():
     old = {m["id"]: m for m in load("made.json", [])}
     got = {"게임": 0, "앱·서비스": 0, "프로그램": 0}
@@ -265,6 +276,19 @@ def made():
                  "img": f"https://opengraph.githubassets.com/1/{fn}", "src": "GitHub · " + r["owner"]["login"], "meta": f"별 {r['stargazers_count']:,}",
                  "pub": r["created_at"][:10], "seen": TODAY.isoformat(), "score": r["stargazers_count"]})
         time.sleep(2)
+    # 한글 요약 (20건씩 묶어 번역, 실패하면 다음 수집 때 다시)
+    todo = []
+    for m in old.values():
+        if m.get("ko") is not None: continue
+        src = m.get("s") or ("" if m["k"] == "프로그램" else m["t"])
+        if not src or re.search(r"[가-힣]", src): m["ko"] = ""; continue
+        todo.append((m, src))
+    for i in range(0, min(len(todo), 200), 20):
+        part = todo[i:i + 20]
+        try:
+            for (m, _), k in zip(part, ko([t for _, t in part])): m["ko"] = k
+        except Exception as ex: print("ko fail", ex, file=sys.stderr); break
+        time.sleep(3)
     # 대표 이미지 없는 앱은 원문 페이지의 og:image (하루 최대 40곳)
     n = 0
     for m in old.values():

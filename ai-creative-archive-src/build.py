@@ -277,7 +277,7 @@ for m in MADE:
         media = f'<a class="th" href="{e(m["u"])}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">{thumb}</a>'
     extra = f' · <a href="{e(m["hn"])}" target="_blank" rel="noopener">토론</a>' if m.get("hn") else ""
     mrows.append(f'<li class="mk" data-k="{e(m["k"])}" data-f="">{media}<div class="vm"><span class="vc">{e(m["k"])}</span><h3><a href="{e(m["u"])}" target="_blank" rel="noopener">{e(m["t"])}</a></h3>'
-                 f'{("<p class=ds>" + e(m["s"]) + "</p>") if m.get("s") else ""}<p>{e(m.get("src",""))} · {e(m.get("meta",""))}{extra}</p></div></li>')
+                 f'{("<p class=ds>" + e(m.get("ko") or m["s"]) + "</p>") if (m.get("ko") or m.get("s")) else ""}<p>{e(m.get("src",""))} · {e(m.get("meta",""))}{extra}</p></div></li>')
 mcount = {k: sum(1 for m in MADE if m["k"] == k) for k in MKINDS}
 msub = f'<button class="on" data-v="">전체<b>{len(MADE)}</b></button>' + "".join(f'<button data-v="{k}">{k}<b>{mcount[k]}</b></button>' for k in MKINDS if mcount[k])
 vid_css = '''
