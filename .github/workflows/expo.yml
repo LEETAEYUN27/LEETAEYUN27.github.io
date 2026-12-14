@@ -10,6 +10,7 @@ on:
       - "expo-src/collect.py"
       - "expo-src/build.py"
       - "expo-src/template.html"
+      - "expo-src/urls.json"
       - ".github/workflows/expo.yml"
 
 permissions:
@@ -40,6 +41,12 @@ jobs:
         run: |
           if [ "$(TZ=Asia/Seoul date +%u)" = "1" ] || [ "${{ github.event_name }}" != "schedule" ] || [ ! -f expo-src/raw/overseas.json ]; then
             python expo-src/collect.py overseas || echo "  [warn] 해외 실패 - 직전 데이터 유지"
+          fi
+
+      - name: 공식 홈페이지 목록 (위키데이터, 월요일·수동·소스 변경 때만)
+        run: |
+          if [ "$(TZ=Asia/Seoul date +%u)" = "1" ] || [ "${{ github.event_name }}" != "schedule" ] || [ ! -f expo-src/raw/wikidata_sites.json ]; then
+            python expo-src/collect.py wikidata || echo "  [warn] 위키데이터 실패 - 직전 데이터 유지"
           fi
 
       - name: 페이지 생성

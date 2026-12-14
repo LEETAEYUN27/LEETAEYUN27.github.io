@@ -107,8 +107,41 @@ def load(name):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
 
 
+def nkey(t):
+    t = re.sub(r"\b(19|20)\d\d\b|\b\d+(st|nd|rd|th)\b", "", (t or "").lower())
+    return re.sub(r"[\W_]+", "", t)
+
+
+def load_sites():
+    """수동 확인 목록(urls.json, 전시회 이름 → 주소) + 위키데이터(이름 정규화 → 주소)"""
+    manual = json.loads((SRC / "urls.json").read_text(encoding="utf-8")) if (SRC / "urls.json").exists() else {}
+    wd = {}
+    for label, site in load_dict("wikidata_sites").items():
+        k = nkey(label)
+        if len(k) >= 4:
+            wd.setdefault(k, site)
+    return manual, wd
+
+
+def load_dict(name):
+    p = SRC / "raw" / f"{name}.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+
+
+def find_site(name, name_en, manual, wd):
+    if name in manual and manual[name]:
+        return manual[name]
+    cands = [name_en] + re.split(r"\s*[/(),]\s*", name_en or "")
+    for c in cands:
+        k = nkey(c)
+        if len(k) >= 4 and k in wd:
+            return wd[k]
+    return ""
+
+
 def build_events():
     events, keys = [], {}
+    manual, wd = load_sites()
     for e in load("domestic"):
         k = norm_key(e["name"], e["start"])
         if k in keys:  # 중복 등록: 홈페이지가 있는 쪽을 남김
@@ -129,10 +162,12 @@ def build_events():
         s, en = e["start"], e["end"]
         approx = s.endswith("-01") and en[:7] == s[:7] and en[-2:] in ("28", "29", "30", "31")
         q = f"{e.get('name_en') or e['name']} {s[:4]} official"
-        ev = {"k": k, "scope": "해외", "name": re.sub(r"^20\d\d\s+", "", e["name"]), "en": e.get("name_en", ""),
+        dname = re.sub(r"^20\d\d\s+", "", e["name"])
+        site = find_site(dname, e.get("name_en", ""), manual, wd)
+        ev = {"k": k, "scope": "해외", "name": dname, "en": e.get("name_en", ""), "official": bool(site),
               "s": s, "e": en, "approx": approx, "venue": e.get("venue", ""), "place": e.get("country") or "기타",
               "city": e.get("city", ""), "org": "", "cat": classify_overseas(e), "cycle": e.get("cycle", ""),
-              "url": "https://www.google.com/search?q=" + quote(q), "detail": "", "src": "KOTRA"}
+              "url": site or ("https://www.google.com/search?q=" + quote(q)), "detail": "", "src": "KOTRA"}
         keys[k] = ev
         events.append(ev)
     # 지난 전시 제외(종료일 기준)
@@ -182,7 +217,10 @@ def row_html(ev, i):
         meta.append("주최 " + esc(ev["org"]))
     if ev.get("cycle"):
         meta.append(esc(ev["cycle"]) + " 개최")
-    link_label = "공식 홈페이지" if ev["scope"] == "국내" and ev["url"] else ("상세 정보" if ev["scope"] == "국내" else "홈페이지 찾기")
+    if ev["scope"] == "국내":
+        link_label = "공식 홈페이지" if ev["url"] else "상세 정보"
+    else:
+        link_label = "공식 홈페이지" if ev.get("official") else "홈페이지 찾기"
     return (f'<li class="ev" id="e{i}" data-i="{i}" data-scope="{ev["scope"]}" data-cat="{ev["cat"]}" data-place="{esc(ev["place"])}" '
             f'data-s="{ev["s"]}" data-e="{ev["e"]}" data-new="{1 if new else 0}" data-a="{1 if ev["approx"] else 0}">'
             f'<div class="date"><b>{big}</b><small>{small}</small><span class="dd"></span></div>'
@@ -256,7 +294,7 @@ def build():
     (OUT / "rss.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{TITLE} - 새로 등록된 전시</title>'
         f"<link>{SITE}</link><description>{esc(DESC)}</description>{items}</channel></rss>\n", encoding="utf-8")
-    print(f"전체 {len(events)} (국내 {len(dom)}, 해외 {len(ovs)})")
+    print(f"전체 {len(events)} (국내 {len(dom)}, 해외 {len(ovs)}, 해외 공식 주소 {sum(1 for e in ovs if e.get('official'))})")
     from collections import Counter as C
     print("분야:", C(CATS[e['cat']] for e in ovs).most_common())
 

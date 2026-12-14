@@ -152,5 +152,27 @@ def collect_overseas():
     prev.write_text(json.dumps(meta, ensure_ascii=False))
 
 
+# ---------------------------------------------------------------- 공식 홈페이지 (위키데이터, CC0)
+WD_Q = """
+SELECT ?item ?site ?label WHERE {
+  ?item wdt:P31/wdt:P279* wd:Q57305 ; wdt:P856 ?site .
+  { ?item rdfs:label ?label } UNION { ?item skos:altLabel ?label }
+  FILTER(LANG(?label) IN ("en","ko","de","fr","es","it"))
+}"""
+
+
+def collect_wikidata():
+    r = requests.get("https://query.wikidata.org/sparql", params={"query": WD_Q, "format": "json"},
+                     headers={**UA, "Accept": "application/sparql-results+json"}, timeout=120)
+    r.raise_for_status()
+    out = {}
+    for b in r.json()["results"]["bindings"]:
+        out.setdefault(b["label"]["value"], b["site"]["value"])
+    if len(out) < 200:
+        raise RuntimeError(f"위키데이터 결과가 너무 적음({len(out)})")
+    (RAW / "wikidata_sites.json").write_text(json.dumps(out, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+    print(f"  wikidata: 이름 {len(out)}개")
+
+
 if __name__ == "__main__":
-    {"domestic": collect_domestic, "overseas": collect_overseas}[sys.argv[1]]()
+    {"domestic": collect_domestic, "overseas": collect_overseas, "wikidata": collect_wikidata}[sys.argv[1]]()
