@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.leetaeyun27.oneulpt",
+    "sha256_cert_fingerprints": ["4A:1F:45:E9:8E:C9:D0:B3:45:2D:56:25:43:74:4F:12:09:4F:43:13:85:08:D3:61:0E:D8:13:E5:29:47:E4:A8"]
+  }
+}]
