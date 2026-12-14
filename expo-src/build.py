@@ -136,7 +136,15 @@ def build_events():
         keys[k] = ev
         events.append(ev)
     # 지난 전시 제외(종료일 기준)
-    events = [ev for ev in events if ev["e"] >= str(TODAY)]
+    # 지난 전시 제외(종료일 기준) + 출처 오류(시작이 너무 이르거나 기간이 비정상적으로 긴 것) 제외
+    lim = str(TODAY - dt.timedelta(days=45))
+    def ok(ev):
+        try:
+            span = (dt.date.fromisoformat(ev["e"]) - dt.date.fromisoformat(ev["s"])).days
+        except ValueError:
+            return False
+        return ev["e"] >= str(TODAY) and ev["s"] >= lim and 0 <= span <= 45
+    events = [ev for ev in events if ok(ev)]
     events.sort(key=lambda x: (x["s"], x["scope"], x["name"]))
     # 처음 본 날짜 기록 → '새로 올라온 전시'
     seen_p = SRC / "raw" / "seen.json"
