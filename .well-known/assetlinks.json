@@ -1,8 +1,15 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.leetaeyun27.oneulpt",
-    "sha256_cert_fingerprints": ["4A:1F:45:E9:8E:C9:D0:B3:45:2D:56:25:43:74:4F:12:09:4F:43:13:85:08:D3:61:0E:D8:13:E5:29:47:E4:A8"]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.leetaeyun27.oneulpt",
+      "sha256_cert_fingerprints": [
+        "1B:7F:8A:D6:CC:AA:C5:C2:5D:EE:30:48:A8:E4:20:DF:E2:75:69:62:9B:51:39:E2:56:C6:39:F5:6F:D3:84:33",
+        "4A:1F:45:E9:8E:C9:D0:B3:45:2D:56:25:43:74:4F:12:09:4F:43:13:85:08:D3:61:0E:D8:13:E5:29:47:E4:A8"
+      ]
+    }
   }
-}]
+]
