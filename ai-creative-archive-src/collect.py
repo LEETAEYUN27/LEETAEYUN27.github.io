@@ -182,7 +182,94 @@ def contests():
         save("contests.json", keep)
         print(f"contests +{got}, open {len(keep)}")
 
+# ---------------- AI로 만든 앱·게임·프로그램 ----------------
+def og_image(url):
+    try:
+        page = get(url)[:200000]
+        m = re.search(r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\']([^"\']+)', page, re.I) or \
+            re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)', page, re.I)
+        if m:
+            u = html.unescape(m.group(1))
+            return urllib.parse.urljoin(url, u) if u.startswith(("http", "/")) else ""
+    except Exception: pass
+    return ""
+AIX = re.compile(r"\bAI\b|\bLLM|GPT|Claude|Gemini|agent|에이전트|인공지능|생성형|vibe.?cod|Copilot|diffusion|neural", re.I)
+JUNK = re.compile(r"crack|keygen|free api|unlimited|jailbreak|uncensor|nsfw|porn|casino|betting|signal|airdrop|awesome[- ]", re.I)
+def made():
+    old = {m["id"]: m for m in load("made.json", [])}
+    got = {"게임": 0, "앱·서비스": 0, "프로그램": 0}
+    def add(it):
+        if it["id"] in old:
+            old[it["id"]]["score"] = it.get("score", 0); return
+        old[it["id"]] = it; got[it["k"]] += 1
+    # 1) itch.io - AI Assisted 태그 새로 뜬 게임
+    for feedurl in ("https://itch.io/games/new-and-popular/tag-ai-generated.xml", "https://itch.io/games/new-and-popular/tag-ai.xml"):
+        try: root = ET.fromstring(get(feedurl, ua=BOT_UA))
+        except Exception as ex: print("itch fail", ex, file=sys.stderr); continue
+        for i, it in enumerate(root.iter("item")):
+            link = (it.findtext("link") or "").strip()
+            if not link: continue
+            desc = html.unescape(re.sub(r"<[^>]+>", " ", it.findtext("description") or "")).strip()
+            try: pub = parsedate_to_datetime(it.findtext("pubDate")).astimezone(KST).date().isoformat()
+            except Exception: pub = TODAY.isoformat()
+            tags = re.findall(r"\[([^\]]+)\]", it.findtext("title") or "")
+            add({"id": "itch:" + link, "k": "게임", "t": (it.findtext("plainTitle") or "").strip(), "s": re.sub(r"\s+", " ", desc)[:160],
+                 "u": link, "img": (it.findtext("imageurl") or "").strip(), "src": "itch.io", "meta": " · ".join(t for t in tags if t not in ("Free",))[:40] or "게임",
+                 "free": "Free" in tags, "pub": pub, "seen": TODAY.isoformat(), "score": 100 - i})
+        time.sleep(1)
+    # 2) Hacker News - Show HN (AI로 만든 앱·서비스)
+    since = int(time.time()) - 7 * 86400
+    for q in ("AI", "LLM", "agent", "Claude", "GPT"):
+        try: data = json.loads(get("https://hn.algolia.com/api/v1/search?" + urllib.parse.urlencode({"tags": "show_hn", "query": q, "numericFilters": f"created_at_i>{since},points>40", "hitsPerPage": 40}), ua=BOT_UA))
+        except Exception as ex: print("hn fail", ex, file=sys.stderr); continue
+        for h in data.get("hits", []):
+            t = re.sub(r"^Show HN:\s*", "", h.get("title") or "")
+            u = h.get("url") or f"https://news.ycombinator.com/item?id={h['objectID']}"
+            if not AIX.search(t) or JUNK.search(t): continue
+            k = "프로그램" if "github.com" in u else "앱·서비스"
+            add({"id": "hn:" + h["objectID"], "k": k, "t": t, "s": "", "u": u, "img": "", "src": "Hacker News", "meta": f"추천 {h.get('points',0)}",
+                 "hn": f"https://news.ycombinator.com/item?id={h['objectID']}", "pub": h.get("created_at", "")[:10], "seen": TODAY.isoformat(), "score": h.get("points", 0)})
+        time.sleep(1)
+    # 3) Product Hunt - 오늘의 신제품 (AI 관련만)
+    try:
+        root = ET.fromstring(get("https://www.producthunt.com/feed", ua=BOT_UA))
+        ns = {"a": "http://www.w3.org/2005/Atom"}
+        for en in root.findall("a:entry", ns):
+            t = (en.findtext("a:title", "", ns) or "").strip()
+            body = html.unescape(re.sub(r"<[^>]+>", " ", en.findtext("a:content", "", ns) or "")).strip()
+            body = re.sub(r"\s+", " ", re.sub(r"Discussion\s*\|\s*Link", "", body)).strip()
+            if not AIX.search(t + " " + body) or JUNK.search(t): continue
+            ln = en.find("a:link", ns); u = ln.get("href") if ln is not None else ""
+            add({"id": "ph:" + u, "k": "앱·서비스", "t": t, "s": body[:160], "u": u, "img": "", "src": "Product Hunt", "meta": "오늘의 신제품",
+                 "pub": (en.findtext("a:published", "", ns) or TODAY.isoformat())[:10], "seen": TODAY.isoformat(), "score": 50})
+    except Exception as ex: print("producthunt fail", ex, file=sys.stderr)
+    # 4) GitHub - 최근 1주일 새로 만든 AI 저장소 중 별이 빨리 는 것
+    d7 = (TODAY - datetime.timedelta(days=7)).isoformat()
+    tok = os.environ.get("GITHUB_TOKEN", "")
+    for topic in ("ai", "llm", "ai-agents", "generative-ai", "agent"):
+        url = "https://api.github.com/search/repositories?" + urllib.parse.urlencode({"q": f"topic:{topic} created:>{d7} stars:>60", "sort": "stars", "order": "desc", "per_page": 20})
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": BOT_UA, "Accept": "application/vnd.github+json", **({"Authorization": "Bearer " + tok} if tok else {})})
+            data = json.loads(urllib.request.urlopen(req, timeout=30).read())
+        except Exception as ex: print("github fail", topic, ex, file=sys.stderr); continue
+        for r in data.get("items", []):
+            fn = r["full_name"]
+            if JUNK.search(fn + " " + (r.get("description") or "")) or r.get("fork"): continue
+            add({"id": "gh:" + fn, "k": "프로그램", "t": r["name"], "s": (r.get("description") or "")[:160], "u": r["html_url"],
+                 "img": f"https://opengraph.githubassets.com/1/{fn}", "src": "GitHub · " + r["owner"]["login"], "meta": f"별 {r['stargazers_count']:,}",
+                 "pub": r["created_at"][:10], "seen": TODAY.isoformat(), "score": r["stargazers_count"]})
+        time.sleep(2)
+    # 대표 이미지 없는 앱은 원문 페이지의 og:image (하루 최대 40곳)
+    n = 0
+    for m in old.values():
+        if not m.get("img") and not m.get("img_tried") and n < 40:
+            m["img"] = og_image(m["u"]); m["img_tried"] = True; n += 1
+    keep = [m for m in old.values() if (TODAY - datetime.date.fromisoformat((m.get("pub") or m["seen"])[:10])).days <= 45]
+    keep.sort(key=lambda m: (m["seen"], m.get("score", 0)), reverse=True)
+    save("made.json", keep[:400])
+    print(f"made +{got}, total {len(keep[:400])}")
+
 if __name__ == "__main__":
-    for fn in (news, videos, contests):
+    for fn in (news, videos, contests, made):
         try: fn()
         except Exception as ex: print(fn.__name__, "error", ex, file=sys.stderr)

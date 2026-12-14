@@ -28,7 +28,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: 수집 (기사·영상·공모전)
+      - name: 수집 (기사·영상·공모전·앱·게임·프로그램)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python ai-creative-archive-src/collect.py || echo "  [warn] 수집 일부 실패 - 직전 데이터 유지"
       - name: 페이지 생성
         run: python ai-creative-archive-src/build.py

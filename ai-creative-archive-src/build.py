@@ -79,6 +79,22 @@ for v in sorted(videos, key=lambda v: (v.get("pub") or v.get("seen") or "", v.ge
     if v["id"] in vseen: continue
     vseen.add(v["id"]); V.append(v)
 VCATS = ["단편영화", "숏드라마", "뮤직비디오", "애니메이션", "광고"]
+def views_txt(n):
+    n = int(n or 0)
+    return f"조회수 {n/1e8:.1f}억회" if n >= 1e8 else f"조회수 {n/1e4:.0f}만회" if n >= 1e4 else f"조회수 {n:,}회"
+MADE = []
+for m in load("made.json", []) + load("made_manual.json", []):
+    if m.get("t") and m.get("u"): MADE.append(dict(m, vid=""))
+for v in V:
+    MADE.append({"id": "yt:" + v["id"], "k": "영상", "t": v["t"], "s": "", "u": "https://www.youtube.com/watch?v=" + v["id"], "img": f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg",
+                 "src": v.get("ch", ""), "meta": v.get("c", "영상") + " · " + views_txt(v.get("views")), "pub": v.get("pub") or v.get("seen", ""), "seen": v.get("seen", ""), "vid": v["id"], "len": v.get("len", "")})
+# 종류별로 번갈아 섞어 최신순 (한 종류가 위를 다 차지하지 않게)
+MKINDS = ["앱·서비스", "게임", "프로그램", "영상"]
+_by = {k: sorted([m for m in MADE if m["k"] == k], key=lambda m: (m.get("seen", ""), m.get("pub", ""), m.get("score", 0)), reverse=True) for k in MKINDS}
+MADE = []
+while any(_by.values()):
+    for k in MKINDS:
+        if _by[k]: MADE.append(_by[k].pop(0))
 news = load("news.json", [])
 contests = load("contests.json", []) + load("contests_manual.json", [])
 cseen = set(); CT = []
@@ -89,7 +105,7 @@ for c in contests:
 CT.sort(key=lambda c: c.get("dl") or "9999")
 
 # ============ 공통 틀 ============
-PAGES = [("index.html", "사례"), ("video.html", "AI 영상"), ("news.html", "AI 기사"), ("contest.html", "공모전")]
+PAGES = [("index.html", "사례"), ("made.html", "AI로 만든 것"), ("news.html", "AI 기사"), ("contest.html", "공모전")]
 vf = os.path.join(HERE, "verify.html")
 verify = open(vf, encoding="utf8").read().strip() if os.path.exists(vf) else ""
 CSS = '''
@@ -180,7 +196,7 @@ def page(fn, title, desc, body, css="", js="", ld=None):
 </div></header>
 {body}
 <footer><div class="wrap"><ul>
-<li>사례는 매일 아침 7시 40분, 영상·기사·공모전은 하루 두 번(오전 7시, 오후 7시) 자동으로 새로 모읍니다.</li>
+<li>사례는 매일 아침 7시 40분, AI로 만든 것·기사·공모전은 하루 두 번(오전 7시, 오후 7시) 자동으로 새로 모읍니다.</li>
 <li>모든 항목은 원문이 있는 공개 자료로, 원문 링크를 달았습니다. 영상은 YouTube 공식 플레이어로 재생되며 저작권은 각 제작자에게 있습니다.</li>
 <li>공모전 일정은 주최 측 공고를 꼭 다시 확인해 주세요. <a href="rss.xml">RSS</a></li>
 </ul></div></footer>
@@ -235,7 +251,7 @@ idx_body = f'''<section class="hero">
   <p>해커톤 수상작, GitHub에서 뜨는 AI 프로젝트, AI로 만든 사업까지. 매일 아침 새 사례를 모아 짧게 정리합니다.</p>
   <div class="stats"><span>사례<b>{len(items)}</b>건</span><span>최근 추가<b>{new_n}</b>건</span><span>업데이트<b>{e(fmt_d(latest))}</b></span></div></div>
 </section>
-<nav class="jump" aria-label="바로가기"><a href="video.html"><b>AI로 만든 영상</b><span>{len(V)}편 →</span></a><a href="news.html"><b>오늘의 AI 기사</b><span>{len(news)}건 →</span></a><a href="contest.html"><b>지금 접수 중인 AI 공모전</b><span>{len(CT)}건 →</span></a></nav>
+<nav class="jump" aria-label="바로가기"><a href="made.html"><b>AI로 만든 앱·게임·영상</b><span>{len(MADE)}개 →</span></a><a href="news.html"><b>오늘의 AI 기사</b><span>{len(news)}건 →</span></a><a href="contest.html"><b>지금 접수 중인 AI 공모전</b><span>{len(CT)}건 →</span></a></nav>
 <main><div class="wrap">
   <div class="sub" role="tablist" aria-label="유형">{sub}</div>
   <div class="tool" id="list"><span id="count"></span><select id="field" aria-label="분야">{fsel}</select></div>
@@ -250,49 +266,55 @@ page("index.html", "AI로 무엇을 만들었을까 - 해커톤 수상작·GitHu
      f"AI 해커톤 수상작, GitHub에서 뜨는 AI 프로젝트, AI로 만든 사업과 서비스 사례 {len(items)}건을 해커톤·수상작·GitHub·분야별로 정리했습니다. AI로 만든 영상, AI 기사, AI 공모전도 매일 모읍니다.",
      idx_body, idx_css, 'listCtl(".case",{step:30});', ld_idx)
 
-# ---- 영상 ----
-def views_txt(n):
-    n = int(n or 0)
-    return f"조회수 {n/1e8:.1f}억회" if n >= 1e8 else f"조회수 {n/1e4:.0f}만회" if n >= 1e4 else f"조회수 {n:,}회"
-vrows = []
-for v in V:
-    vrows.append(f'<li class="vid" data-k="{e(v.get("c","실험"))}" data-f=""><button class="play" data-id="{e(v["id"])}" aria-label="{e(v["t"])} 재생">'
-                 f'<img loading="lazy" src="https://i.ytimg.com/vi/{e(v["id"])}/hqdefault.jpg" alt=""><span class="len">{e(v.get("len",""))}</span></button>'
-                 f'<div class="vm"><span class="vc">{e(v.get("c",""))}</span><h3><a href="https://www.youtube.com/watch?v={e(v["id"])}" target="_blank" rel="noopener">{e(v["t"])}</a></h3>'
-                 f'<p>{e(v.get("ch",""))} · {views_txt(v.get("views"))} · {e(fmt_d(v.get("pub") or v.get("seen","")))}</p></div></li>')
-vcount = {c: sum(1 for v in V if v.get("c") == c) for c in VCATS}
-vsub = f'<button class="on" data-v="">전체<b>{len(V)}</b></button>' + "".join(f'<button data-v="{c}">{c}<b>{vcount[c]}</b></button>' for c in VCATS if vcount[c])
+# ---- AI로 만든 것 ----
+mrows = []
+for m in MADE:
+    img = m.get("img") or ""
+    thumb = (f'<img loading="lazy" src="{e(img)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">' if img else "") + f'<span class="ph-t">{e(m["t"][:28])}</span>'
+    if m.get("vid"):
+        media = f'<button class="play th" data-id="{e(m["vid"])}" aria-label="{e(m["t"])} 재생">{thumb}<span class="len">{e(m.get("len",""))}</span></button>'
+    else:
+        media = f'<a class="th" href="{e(m["u"])}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">{thumb}</a>'
+    extra = f' · <a href="{e(m["hn"])}" target="_blank" rel="noopener">토론</a>' if m.get("hn") else ""
+    mrows.append(f'<li class="mk" data-k="{e(m["k"])}" data-f="">{media}<div class="vm"><span class="vc">{e(m["k"])}</span><h3><a href="{e(m["u"])}" target="_blank" rel="noopener">{e(m["t"])}</a></h3>'
+                 f'{("<p class=ds>" + e(m["s"]) + "</p>") if m.get("s") else ""}<p>{e(m.get("src",""))} · {e(m.get("meta",""))}{extra}</p></div></li>')
+mcount = {k: sum(1 for m in MADE if m["k"] == k) for k in MKINDS}
+msub = f'<button class="on" data-v="">전체<b>{len(MADE)}</b></button>' + "".join(f'<button data-v="{k}">{k}<b>{mcount[k]}</b></button>' for k in MKINDS if mcount[k])
 vid_css = '''
-ul.vgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:26px 18px}
-.play{position:relative;display:block;width:100%;padding:0;border:0;background:#000;aspect-ratio:16/9;overflow:hidden;border-radius:4px}
-.play img{width:100%;height:100%;object-fit:cover;transition:transform .4s,opacity .3s}.play:hover img{transform:scale(1.04);opacity:.85}
-.play::after{content:"";position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:rgba(229,67,42,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l8 5-8 5z' fill='white'/%3E%3C/svg%3E") center/26px no-repeat;opacity:0;transition:opacity .25s}
+ul.vgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:28px 18px}
+.th{position:relative;display:block;width:100%;padding:0;border:0;aspect-ratio:16/9;overflow:hidden;border-radius:4px;background:linear-gradient(135deg,#1d3f93,#0e2358);text-decoration:none}
+.th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s,opacity .3s;z-index:1}.th:hover img{transform:scale(1.04);opacity:.88}
+.ph-t{position:absolute;inset:0;display:grid;place-items:center;padding:14px;color:#fff;font-weight:900;font-size:1.1rem;text-align:center;line-height:1.3}
+.play::after{content:"";position:absolute;z-index:2;left:50%;top:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:rgba(229,67,42,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l8 5-8 5z' fill='white'/%3E%3C/svg%3E") center/26px no-repeat;opacity:0;transition:opacity .25s}
 .play:hover::after,.play:focus-visible::after{opacity:1}
-.len{position:absolute;right:6px;bottom:6px;background:rgba(0,0,0,.78);color:#fff;font-size:.74rem;padding:1px 5px;border-radius:3px;font-family:var(--fn)}
+.len{position:absolute;z-index:2;right:6px;bottom:6px;background:rgba(0,0,0,.78);color:#fff;font-size:.74rem;padding:1px 5px;border-radius:3px;font-family:var(--fn)}.len:empty{display:none}
 .vm{padding-top:10px}.vc{font-size:.78rem;font-weight:700;color:var(--verm)}
-.vm h3{margin:2px 0 0;font-size:.98rem;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.vm h3 a{text-decoration:none}
-.vm p{margin:4px 0 0;color:var(--ink-3);font-size:.82rem}
+.vm h3{margin:2px 0 0;font-size:.98rem;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.vm h3 a{text-decoration:none}.vm h3 a:hover{text-decoration:underline}
+.vm p{margin:4px 0 0;color:var(--ink-3);font-size:.82rem}.vm p.ds{color:var(--ink-2);font-size:.86rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vm p a{color:var(--ink-2)}
 .modal{position:fixed;inset:0;z-index:50;background:rgba(5,8,20,.86);display:grid;place-items:center;padding:16px}
 .modal .box{width:min(1000px,100%)}.modal iframe{width:100%;aspect-ratio:16/9;border:0;background:#000}
 .modal .bar{display:flex;justify-content:space-between;gap:12px;color:#fff;padding:10px 0;font-size:.92rem}.modal button{background:none;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:4px;padding:4px 12px}
 '''
 vid_body = f'''<main><div class="wrap">
-  <div class="ph"><h1>AI로 만든 영상</h1><p>사람들이 AI로 만들어 YouTube에 올린 단편영화, 숏드라마, 뮤직비디오, 애니메이션, 광고를 모았습니다. 만드는 법 강의나 도구 리뷰는 빼고 작품만 골랐습니다. 최근 한 달 안에 올라온 영상을 하루 두 번 새로 찾습니다.</p></div>
-  <div class="sub" role="tablist" aria-label="분류">{vsub}</div>
-  <div class="tool"><span id="count"></span><span>썸네일을 누르면 바로 재생됩니다</span></div>
+  <div class="ph"><h1>AI로 만든 것</h1><p>사람들이 AI로 만들어 공개한 앱·서비스, 게임, 프로그램, 영상을 한곳에 모았습니다. Product Hunt·Hacker News(앱), itch.io(게임), GitHub(프로그램), YouTube(영상)에서 하루 두 번 새로 찾습니다.</p></div>
+  <div class="sub" role="tablist" aria-label="종류">{msub}</div>
+  <div class="tool"><span id="count"></span><span>영상은 썸네일을 누르면 바로 재생됩니다</span></div>
   <ul class="vgrid">
-{chr(10).join(vrows)}
+{chr(10).join(mrows)}
   </ul>
-  <p class="empty" id="empty" hidden>아직 모은 영상이 없습니다.</p><div class="more"><button id="more" hidden>더 보기</button></div>
+  <p class="empty" id="empty" hidden>아직 모은 항목이 없습니다.</p><div class="more"><button id="more" hidden>더 보기</button></div>
 </div></main>
 <div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-label="영상 재생"><div class="box"><div class="bar"><span id="mt"></span><button id="mx">닫기</button></div><iframe id="mf" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="YouTube 영상"></iframe></div></div>'''
-vid_js = '''listCtl(".vid",{step:24});
+vid_js = '''listCtl(".mk",{step:24});
 const md=$("#modal"),mf=$("#mf");function close(){md.hidden=true;mf.src="about:blank"}
 $$(".play").forEach(b=>b.onclick=()=>{mf.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";$("#mt").textContent=b.getAttribute("aria-label").replace(/ 재생$/,"");md.hidden=false;$("#mx").focus()});
-$("#mx").onclick=close;md.onclick=ev=>{if(ev.target===md)close()};addEventListener("keydown",ev=>{if(ev.key==="Escape"&&!md.hidden)close()});'''
-page("video.html", "AI로 만든 영상 모음 - AI 단편영화·뮤직비디오·애니메이션 | AI로 무엇을 만들었을까",
-     "Sora, Veo, Kling, Runway 등 AI로 만든 단편영화, 뮤직비디오, 애니메이션, 광고 영상을 YouTube에서 모아 바로 볼 수 있게 정리했습니다. 하루 두 번 새 영상을 추가합니다.",
-     vid_body, vid_css, vid_js, {"@context": "https://schema.org", "@type": "CollectionPage", "url": URL + "video.html", "name": "AI로 만든 영상", "inLanguage": "ko-KR"})
+$("#mx").onclick=close;md.onclick=ev=>{if(ev.target===md)close()};addEventListener("keydown",ev=>{if(ev.key==="Escape"&&!md.hidden)close()});
+if(location.hash==="#video"){const b=document.querySelector('.sub button[data-v="영상"]');if(b)b.click()}'''
+page("made.html", "AI로 만든 것 - AI로 만든 앱·게임·프로그램·영상 모음 | AI로 무엇을 만들었을까",
+     "사람들이 AI로 만든 앱과 서비스, 게임, 오픈소스 프로그램, AI 영상을 Product Hunt, Hacker News, itch.io, GitHub, YouTube에서 하루 두 번 모아 종류별로 보여 드립니다.",
+     vid_body, vid_css, vid_js, {"@context": "https://schema.org", "@type": "CollectionPage", "url": URL + "made.html", "name": "AI로 만든 것", "inLanguage": "ko-KR"})
+open(os.path.join(OUT, "video.html"), "w", encoding="utf8").write(f'<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>AI로 만든 것</title><link rel="canonical" href="{URL}made.html"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=made.html#video"></head><body><a href="made.html#video">AI로 만든 것으로 이동</a></body></html>')
 
 # ---- 기사 ----
 groups = {}
@@ -375,4 +397,4 @@ rss_items = "".join(
     for it in live[:60])
 open(os.path.join(OUT, "rss.xml"), "w", encoding="utf8").write(
     f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>AI로 무엇을 만들었을까</title><link>{URL}</link><atom:link href="{URL}rss.xml" rel="self" type="application/rss+xml"/><description>매일 아침 모으는 AI 해커톤 수상작·GitHub 프로젝트·AI 사업 사례</description><language>ko</language><lastBuildDate>{format_datetime(datetime.datetime.now(datetime.timezone.utc))}</lastBuildDate>{rss_items}</channel></rss>\n')
-print(f"built: cases {len(items)} (live {len(live)}), videos {len(V)}, news {len(news)}, contests {len(CT)}")
+print(f"built: cases {len(items)} (live {len(live)}), made {len(MADE)} (videos {len(V)}), news {len(news)}, contests {len(CT)}")
