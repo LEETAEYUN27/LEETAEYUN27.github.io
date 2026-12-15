@@ -1,5 +1,901 @@
 [
 {
+"t": "LG이노텍, AI 반도체 기판에 3조 투자… 국내와 베트남에 신규 생산 시설 구축",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOGtJQy0wRW5neWt0N3JkOHBnakVyM1Q3blcwWmZ2d1Q4N25Qc1VCczBWTTRBX1hXYk85bjh3dDg5Qk42MUhuUUdYald6a25TcFcxemF0QUpQZnNESGU4eUZXQ2xhUVliNF9DOHlaSDJ4MmthZ25DbDFTRWQ1elJqbXFGMA?oc=5",
+"src": "조선일보",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-16T00:34+09:00"
+},
+{
+"t": "AI 반도체 기업 리벨리온, 공공부문 공략 첫 행사",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5eGh1N0llU2pyZ1pqblVKcF9wbmQwaDM4MjlvR3VwcTQtVi1tcnlyTU91WURXMDJ3ZkZ0S193NmNvdVRtRU5oajA4RzB2c1pPYlh4TmVsaVRnX0RGbm5PY1ZDQXJRUmlUcDA5aExCRDNicEZPeVHSAWZBVV95cUxOdXNaaThOeEV4aUhJQjk3YkNEbGdLR3NNRGtlYTR0aG9DbWxOem90aFhDbVQ2bXBpbnVycXBaN3NiM1BVMjk4N2dWUVRkWEJsYU0tR0hkMmRRTUZOazVndHpJdTRyZ3c?oc=5",
+"src": "동아일보",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-16T00:30+09:00"
+},
+{
+"t": "[심층분석] '모두의 AI' 주도권 경쟁 본격화…SKT·KT·카카오, 국민 일상 속 AI 플랫폼 선점 승부",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GdktkUHlQWGRGb3RzajhvSHp6b1RIWEhGalhZdmRTalVCU2lXTEY1UDc2TFZQT3NTM0g4ZDdtS1lFLThQRmhiaGNjR19HdmE4eDVoWWJZQks5czVQaDdYVGc4R1ZHTE9SeEE?oc=5",
+"src": "뉴스밸류",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2026-12-16T00:25+09:00"
+},
+{
+"t": "챗GPT 대신 '모두의 AI' 써볼까…\"차별성 부족\" vs \"국산 AI 육성 기대\"",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wNGZWUDV1bjcwVUFWRldNOWNucUFrSzVZMFJ6cy13S3Y4YW5LaVZVdko1cU92UzdZcEV3Vy12ZmVGREVqUTRrMFFKcUsxM1JYV1JZRUJNZEQ5ZXZnQi0wZNIBeEFVX3lxTFBYeFV0aDFwUjJ5eFR2YnNlQVBYSzNfVGpHRlRHNUhsRFlOZnByWFdlZVZnaEM0ekFCbTBiOUU5djY1YkNRVWFwc2VrODc4MEJadWxQdWNUaEZ6MFFwMzRCQmkzdE16QXVXb2hma050TGMyQWVkejNndw?oc=5",
+"src": "뉴시스",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2026-12-16T00:20+09:00"
+},
+{
+"t": "[사설] 바야흐로 AI에이전트 전성시대",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBROWVKZlJsWTMzSmhBdTR6S3J6QU80ZWJsQ3lGUk90WTFENGFoNlpNVDk1cVNkbTJDUWRpUDA1eW5QaGxNc0VIRUNQc0M1RUE4d1BqWUtGam1lZWhHc2JGbkFqaVNNbkQyd0Y4MQ?oc=5",
+"src": "전국시민의소리",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2026-12-16T00:15+09:00"
+},
+{
+"t": "Google's Gemini agent follows years of Bard changes since 2023",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONlhMS2FtQWhCb0dOS1BwamZlSE5hMFFPSTRONi1RcEZXZm5IdW41dGN5VE9wMUN1aXVic2hBdjlNLXdFV0FMUUctQnJZVkJzdHZMMnVOdXloaThyandwaEJiUk1TaUNrY0ZycDB1MXdhdFF5NUZZUkVibk1lT1JNNHVDNGNTY3J6SWh1ODF2UTVWMDgt?oc=5",
+"src": "qz.com",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-16T00:08+09:00"
+},
+{
+"t": "실제와 복제 넘나드는 AI시대 배우의 생존법",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wUE9GcHFjQzFFc0JOTzJackN2TkFaVXRUazQwRE5oaWI5X1lWbXM1eGt6OVBXUlE5UUs2NnQzTzU4UGFQYzc2SjNSVGhHQ1F2aXBiSEl0aTVtSF9MOE5iYkFn?oc=5",
+"src": "미주중앙일보",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2026-12-16T00:02+09:00"
+},
+{
+"t": "Google’s Free Gemini Agent Brings Daily Briefings and Background Tasks to One Chat",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcmt2bmlrWGtfOFNDT0RwMS1KY0xuS21TTEhyVmRNaEgtTTdSaWZkRzAybzVJYjR3Z3REbkpMYW9iWG9TOUZiTV9oSFdpdFJUR3NaVnhtUkdrNnRaeFY1ck9wRUpWd25hSmFBQkxkU05wZ1FJSFU0RHZKT0RLMDFzUFdNWndqbHJyVFE?oc=5",
+"src": "AndroidGuys",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-16T00:02+09:00"
+},
+{
+"t": "AI 에이전트 자율권 확대, 기업 통제력은 한계...2027년 AI 거버넌스 재설계 시급",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56a1RzWU9XY3NYUDJveXB1cDVfR3RUcDJRWEdQeVZ2blh5UmIzQWxPTUtzV3lyQ0tCWkxRNHBMR1dEYUVuTy03WHFCZ0k1UU9EWHI3dlVfbmc3eUctbnpnSFFlaG55VWFJN2c?oc=5",
+"src": "지티티코리아",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2026-12-16T00:00+09:00"
+},
+{
+"t": "[김대호 진단] 반도체 담보대츨 306조... AI 거품붕괴 신호탄?",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObl9EMGlIdnVseVVFTUEtd1ZaRjR1U2pYTVdYRG9ITTBYdXotZ09mQi1HemtkZUJuQnRGdF9NVlZoQm5kYmEyMTg0S0ROTzBWeE1ROGRmTlRzTXM2aFhUTzJseV9qdDlwei11MS05V3BvLWlIRTNFQlhVVjNGekh4ZFpNVXY?oc=5",
+"src": "글로벌이코노믹",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-16T00:00+09:00"
+},
+{
+"t": "Halter, 시리즈 F에서 US$2억 5,500만 조달 후 투자 후 기업가치 US$53억 평가",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTmVScktmVUZlUm5FMjJuSnYtMXpQbjhIRVEzN3ZTU2RwUUF2b0VOVVQ3MDRtS1ZpektSRHdNT3pqZkdsQ2lWaHhCYWI5U0Q0R3lld0pKaE41RzBVU0ZsdWhhT1VOeEVXR204al9BUDVpRUNiVkttN01FOVFUdVppX19Eel9VZkZ1eFI2MkxxNEd1dXB6bnVr?oc=5",
+"src": "Unite.AI",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2026-12-15T23:35+09:00"
+},
+{
+"t": "Google's Free Gemini Agent Handles All Your Tasks in One Continuous Chat",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOemFUZ0N6LVY3MU1HQkRIN1N6bGFUV1ZMcW8wbzhjUkZpT25vT1ViQlVrMWNicmo1OExSNzV3V0RMZnFodm5UVElZbmZZWFBSd3dRdnNCWkk2QVZ3YVZOcUVUYU8tbHY4NU5yYnFpWlFTRHhDb3IwZ0tmeDRhV2ZrR0pRclNvby13MkJUNmNaVUZfbjd5c0xsa1N5a21fWlE?oc=5",
+"src": "PCMag",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T23:32+09:00"
+},
+{
+"t": "Google Gemini Gets a Free AI Agent on iPhone That Shops and Makes Calls",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd001OUhGY0JBZ282RV93blFYTFlyWHlEVzNvc1VvdEgzSWlTZU5MeENRYUg4NVJJeVBPV3VIdmNkaUV1OWpDbVk2Z1R0NEdXc0MySFlRVk5sSjl3RmVJZ0x2ejMyRHdQVVZ2LXVNa3NERkZOX0ZKNFdZTHFBakd2OWVlN2tFdmQ5LUIwRWlxOW9PZHdIUHZKUmYyd3lWODA1N0t5V1V1Y2k?oc=5",
+"src": "The Mac Observer",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T23:25+09:00"
+},
+{
+"t": "BC카드, 금융데이터 활용 확대 공로로 장관 표창",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iNHpRRXlkdURNclZ6cXJVRHZleF9hUVdaMl9tVFlsUlMzZkZ3Zl81a2tCLTZrRGFCWEtvUEtNWGhsbEdxREJ3N0NINUR2WXVXMURCWllYNXoxSHlXOWRIeXJPT1pQMVh1aEFFeUhCR3o?oc=5",
+"src": "코리아리포트",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2026-12-15T23:24+09:00"
+},
+{
+"t": "humanizetech.ai Raises ₹25 Crore in First Institutional Funding Round Led by IAN Alpha Fund",
+"u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLVNwRXowMWRRU3pVazlpSC1LOVNCYnlIQTM5U21xeW9iSnRxeXBWVmRKZEQ3T0V2RWEtaV9GaW0xS05tUkd4OTBtVTY2SFpaQTJ2WDQ3c3ZWWXRJbFVyRFVYLXVjZ3VNOWVnVjczY0U1YTFlUElsTE1Bekx1aS1fZG1rcmh0TEFJUkFWV1lOM3k5ZUE1Yk1sTmVycktrYk1RNlRjZkRMOVF3eXNRWmdDVlZzcGNyS2VybkVySlZYVVNkZlo0dE9relMyZXlqZTk2Sy02LXhBbw?oc=5",
+"src": "Indian Startup Times",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2026-12-15T23:20+09:00"
+},
+{
+"t": "OpenAI's 'Skydive' • Google's Gemini Agent",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GVlFZWDV2YXBwVXl5ZU1IQUp0S2lVdGI3SDVEcFBvcU9QN0tzTmpJQWlQR3otOEhtU1JPLUxuNVg2MkxMazRFckJQc0Zuak5fNDUzMVBSeHlSNnFEMHdoS25lVl9yX3VNcGotWmxlc0FyQzFhOHFpXzJB?oc=5",
+"src": "Spyglass",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T23:13+09:00"
+},
+{
+"t": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...오라클 호실적에 반도체주 반등",
+"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBITEFXd0lZbHBjTkNQbzNwUTVPanlfVkRnUTZJWjRjVnNkWklTOWlSZ2ExTXRkNGRfNGYxS2ZzaDdfQ19WWkdUcjIxNHVYQUxjYzFYRHBqQlNFTFFh?oc=5",
+"src": "뉴스핌",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T23:09+09:00"
+},
+{
+"t": "Freebuff Raises $13.3 Million in Series A Funding Round",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZNzdvbjJxUlZTRGxqc081TXg5X3M1OVA4OEJZYkNOaWhlcW9pMkx4TGlVZGdJNDl2NlFMRnVXbFp4T3dfcURHR05tX2xmbHlNMzBGRHR4eHg?oc=5",
+"src": "www.tokenpost.com",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2026-12-15T23:05+09:00"
+},
+{
+"t": "Israeli startup Irregular raises $200 million at a valuation of $1.5 billion",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95Z2Y0dFhUZXRvY0phNmJldTZ6Uk5LV2lqeWtBUnk3aXFzaXAyc0R0V004RVFJYVZuOWI5T05MVjdYcWNlbUtaN3VydVlkQi1ZNWNzVFJmZzZiSGo3YXpjT21n?oc=5",
+"src": "Ynetnews",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2026-12-15T23:01+09:00"
+},
+{
+"t": "Kyndryl, Anthropic의 Claude Mythos 기반 AI 보안 서비스 출시 By Investing.com",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QUGx0WThIWElfVUZsZG81N0tiYW5vaE16T0FKYmRNTlBsa3YyQ2pmd3NVMlhpQ3FRWXJjeHVmanYxcEpWSkMyYU5SRlNhZnU0Tm1XYmI3TXlrancyX1ZzWGExajZ4OVhZNlNTSVFMaU4?oc=5",
+"src": "Investing.com 한국어",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2026-12-15T23:00+09:00"
+},
+{
+"t": "Israeli AI security startup Irregular raises $200 million at $1.5 billion valuation",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rX2RXdjZQT0piOUYyR0ZiTXNCdmtmdUY5eU1aVEljMGJyU3pESkY2X29CTkRWMEZXQkY3SUJLcGdBNWFXODVhR1U2cVhOZElIbXFEM1lWTnRVZ0VyZ042cFVQMlZmTHc?oc=5",
+"src": "CTech",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2026-12-15T22:52+09:00"
+},
+{
+"t": "Sibill, AI 회계 플랫폼 확장 위해 시리즈 B에서 2,560만 € 유로 조달",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN3hxVVBqOVBtMkdLM1hkVE5PWlBwS0xqemF4NHRrZkZsZG9UaHJVM0pvVGdmSXpkTngyU2ZRVGs0Vlh0alhZTkZodUxORDlIQ3Y3czltVHFscldtOUpQaG5UMWZXTmJMd0FpQlREVF9OMHlwajVfUGg4al9GcnRja1JtYjBKMXd6a3dqbmZfbw?oc=5",
+"src": "Unite.AI",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2026-12-15T22:51+09:00"
+},
+{
+"t": "Sibill Raises €25.6M Series B to Expand AI Accounting Platform",
+"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGMyOGFVTkU0U0p6MGx3Rktjc0lHTmRUaDAtbUN0aVpKWVFnLTlNejY4cF9ZZXE2UEd1SURUdEY4eWljQ0hoR3JmYVRqM1FzTjJhZEhUaXJxVnZOZ2tDcmdwXzVkYjlLRTE3aGRkNVZqNk1BZ1Q5bndJZXc2SjlCMjFGUVBWTW83bUI4?oc=5",
+"src": "Unite.AI",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2026-12-15T22:51+09:00"
+},
+{
+"t": "Google adds a personal agent to Gemini for iPhone",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wbndpOXhsWXNyOHZUcVR1U2VYa01fVENPNkpWWm1fNm43N0Y1SUo4Vmx2alpUYUxTRDExZ1RWWmF2WlZSX0NBdC1qSTB3U09FZ0d3Y2xneGt6ZGFQSUdvdWFZWmZ6cVl4RktpN3BhbXpNdnhQWWh6Mw?oc=5",
+"src": "Online Tech Tips",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T22:51+09:00"
+},
+{
+"t": "Google's new Gemini agent can call businesses, sign in to websites and shop for you; India gets the Gemin",
+"u": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPa1pPTFlnbDJOeE1odnNoTk1ZM09JSDJrUG1MU1dZR2JUZDdZaElpYkQza01zWmY5eS1hY3RNTHNERi1mM2FkUnBvWmVGMWNOTzllOEFPUmhOMXhYNDZjUHpzTzRFTVNaZWtsQXF6YzZ4MGRLOXVZZXgzVERNRUNTWWNzMjdZUFFFbjU5R3JmWkF3ckVRc1RGMExkUzN2cDQzX1N6TlVDUTM4TmtmV3BkTEYtWUJVWUdtaGtlTUFZeWlhOUlZYlJmek9xWUpUZEhOTlJoVkhzTVE1bUMtSm1scVhyLXBTdTFGQ0pubUlpSnFTQ0ttcXp1ZVc1ME9SbkMwSFQ3TnF5NEZQU3ZfclNic1NMQXQzbllMYm5MTHFYZEx6cDdFckFoMXJIMFc1R0gy0gG2AkFVX3lxTE9ZUlN1MEJQdTNFV29jOUdoWHdHenJ4TXV6eTJBQmJQMGdpWlphcV9YTW1zamNxbWt6SVZJN1N0ZW1FV1VzV25YZGJOdzVxdVJuVnJsLTRiRFBvMS14ODRuQ1BsLWVkeE1DalNCeGNBbUJkb3VzaHFHUEd6VkdvbDVXZlg3X3Zab1BQNV9fSlIxU0ZzMzlxaG9yS2JocUZsRTlrM0xPSzRIRmtVQWRBaDlLOVl4bFBYSUc2ZC02bW4wemVQalJObUNfZ1huaEJMcmZ6LWtFMVFPekpCVG9VaEpRUnZ4SFYyZXkyVjhtaVh3MUU3QjNwZFlLQmR6ZktrUFp3U0YtOUtrWUo5TzhlTE1IMXN3VmFJUGdTRFc1c1ZWYWZJclh6UDlueDVwd296T2VKblA3Q1E?oc=5",
+"src": "The Times of India",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T22:48+09:00"
+},
+{
+"t": "청주대, 반도체·AI 앞세워 미래교육 혁신··· 지역과 함께 100년 대학 도약",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBESU5PdnpCUGx3aW5uZVJIS1pqNWRoVFByVmtyMHJlVV9tTlc0Z1MzTDRaYkt2Ym5TUVJsNjJOZE5XbnVVWmJ0RGlCZEtFUkxMWER1RXFyQUI0ZFZHVHJwNmlTMHVNSlU2NjhnWA?oc=5",
+"src": "공뉴스",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T22:45+09:00"
+},
+{
+"t": "Google Launches the Free Gemini Agent That Runs Errands in Gmail, Calendar and the Web",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSHhQeXF6bGszVUFMMXN4cmhSUmpPMTZnQmFUclAxeUs0R0dyYWdXVlFNVmVsOF9wWnc0UDhIcUlzN2liOVdPSmlWM3hKY1RSU0Z2MDZfMEhNcEtRSDA0TVB5WVJVMDlyRU1Ta0Y2QklkN1Njd01vbzczZEhlbjh4V2dfelZCZktZZGE0NDJNNFhpbFdST2JPNkFROTh0eHZHWnk4NEkxVnl4OWxwNVhhZUVHWFVZclplQkQzXw?oc=5",
+"src": "gHacks",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T22:41+09:00"
+},
+{
+"t": "Wipfli, 미국 Sage Intacct 사용자에게 건설업용 AI 에이전트 제공",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQnRQMGdfVzNDTmRmd0tpaEJMVmttUzhaQ2dGR0ZNcmRBNjlBNFJnM0JVclVRcWpQeXdWdzFJUjkxd00wNEh6cW9BUE90NGRKQjJ5RHJPelhCMHJXOWNJT1RVVVRmcTRqdG5kRkQ4RzJHY2hURE5mQWxJdzJONDFxcU1CTlY0UXFfZHJDaUljWQ?oc=5",
+"src": "Unite.AI",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2026-12-15T22:39+09:00"
+},
+{
+"t": "[심층분석] LG이노텍, 반도체 기판에 3조원 승부수…AI 서버용 FC-BGA 시장 선점 나선다",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VVUtKTG0tc3ZPcHRlNFkxOGJpbHJqUV83M2oyZG9VeWFBNDlXLWhFbENuVXZ4ZmRfWER0c0hCNGJJaHh5dU5rbXNvVDBEbTZoT1pYMHJldlJZMldXMWZnSGNRaDNaWmpST0E?oc=5",
+"src": "뉴스밸류",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T22:37+09:00"
+},
+{
+"t": "英 경쟁 당국 \"메타 왓츠앱에 타사 AI 에이전트 허용하라\"",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11VnBPeEN0OFhhUDdLdUhuQk1UMWR5d3lMSkZIWVVCOWwtRG5aS2lEUi1GMzh1VVpja3lTWUpDNkhrdU56cEdKLWh5enhhTlR3bko5ZEt0QUp6d2pCeWxucm43OG1CODFqYVU0RjBrX1BaUEk?oc=5",
+"src": "디지털투데이",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2026-12-15T22:35+09:00"
+},
+{
+"t": "Spyro: A Realm Beyond was developed without generative AI",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ISGdNQ2s3dGFrSEs5a2pleVAyeHFKQnR3NDJmYTUwa2dIVk1wV1laOFRmdHg0dDVVU2ZGbWJqRlJKM3VnckJRbVBLQ1BHaUpQY0Q5MU96MHowWmU5cXEwQ0RBcUlraGJ0eXltZQ?oc=5",
+"src": "games.gg",
+"g": "해외",
+"q": "generative AI launch",
+"at": "2026-12-15T22:32+09:00"
+},
+{
+"t": "ChatGPT AI Traffic Share Falls as Google, Meta Push Agents - Meta Platforms (NASDAQ:META), Alphabet (NASD",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUmYtd3pMYkhQMklWaTBNREgxRVlfYjNKeHZVZWhjWGNhTWlFRnpGNHpnd1hoakJpamNGZmR0dUhka0c4djVybHI0R1hLREV2YkRpYjZqYWd4WllsWS1yV1FVTk5ZdXNQa2JJN3FQdG5QNllNcnl0ZG9VUXhSWENITHRKZGZKLUU4WHZoZ255RVJ1Z1FjTXdjM1lYYw?oc=5",
+"src": "Benzinga",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T22:32+09:00"
+},
+{
+"t": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yd0tDd2VUVERKd0VOYVpqNTlfZjFUS0xIbTRHTnhxU2szQnRNU01NV3hRS3dWc2VqdlFsald4VUdocUlCeFdrdU42cHVjQUFtV1FhRWRYNkZETS0weE1BcHVaWkRZdnEzRGhTU184Nl_SAXZBVV95cUxNQjNYcnJMS01NLXZsVEgxT295QlpyY3o5Y2I4cllZZmFja3VoSVUyTWs0ZHpqd0lHcm1CSW5qOW9xbzBia3dvSzNvS0ozYUVsQldEajZUMU9QY2M0WklhUkZyNFVhZGdjdzhlR09STUNZRUJhUlF3?oc=5",
+"src": "CNBC",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2026-12-15T22:30+09:00"
+},
+{
+"t": "Gemini agent is free now: 4 settings to check first",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MUXFPM2ZhV3c3aUdPZWY5Wm9qWVlQN05FdDVqcWI3cS1kcHk5RWluZ0pFWHlFSXo0WUhtblkzcHV2NmVkUWtaVjFtelVXVEhFd0JPN2lkazBhdk9mdkxFc3pJUlZxRkkyQTlfaGp6LVM?oc=5",
+"src": "www.techcityng.com",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T22:30+09:00"
+},
+{
+"t": "부평구, 생성형 AI 실습으로 행정 업무 역량 높인다",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCNmd5UXQwVUgycmFJZXNXdkhEalljQjN4N2NVSE5pLUg5cTZ5aExkNzB6ZmxqaWtLQ3dTQUIzNVluM3V4ckZFbUYzQjNpV0paN2c0QVZMUWtnN180MDdxeHVoMi0xdlFqOTdWbGJn?oc=5",
+"src": "뉴스타운",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2026-12-15T22:28+09:00"
+},
+{
+"t": "메타, AI 에이전트 ‘뮤즈’에 카카오페이 연동…상품 추천부터 결제까지",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YakZ6MTVzMzRaWW5pUmtLV1JCRzBMWDM3TVBGZldRckw3SHBHaEUtRDR3RVlreEcyWEdKbGU2VDNzZ0F0aUFUWHNlTHZrNEJ6ZEZkdzhxdFJaWW8yTlhCTGV4OGs?oc=5",
+"src": "매일일보",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2026-12-15T22:26+09:00"
+},
+{
+"t": "한국서 먹히면 세계서 통한다...AI 에이전트 총집결 격전",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OTm1hZFkybG85NW1mRFFaQXpyRTVHMW9KeFU3SUYzUzFiNUlqMXRGUlVYdHJNVE5ZaWxjaUtrUWtyUmpMaURFOGFZTkJsRGNPTzlhbDlMQWVwVkRKVjlZZEp0cWs?oc=5",
+"src": "포쓰저널",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2026-12-15T22:24+09:00"
+},
+{
+"t": "AI Ultimatum or Giving Schools Authority? Gemini AI's Policy Deadlock with American School Districts",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTEdQdkpfMFFmRmd3ZWNZWXJDOUZXZWNwYlRPd1JJRXNIdUFfR2tXY01xanVnazU2Z2lHMVRKR0ptX1RmdjhuRGlRY1o0Y3NXWnZmYTJHMDJ2RXhRWU1VVXdKTHhmMGdSUk9FQVF2SlVoZ3RGUHRUOUFBM2dPTC1XNWJuQUZMU1BWeHY3Qmp3UGFRVTB0d0xrSk9sM2ZiYTUyZTUtQUN3dktQLTVWNTRlbm11YVFvdDlObEdEc282NGoxaE5j?oc=5",
+"src": "OpGov.News",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T22:21+09:00"
+},
+{
+"t": "Google Cloud, Salesforce launch Geminiforce to integrate AI across business apps",
+"u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaURRRVF3TGNjaXpvakVDbVdTcVhkOTBrWkNFdVFRcUxpaE5GamtXT3dJTXJxRFoxbF9ORUdRVEh4b3VVZlVsSUNTN1RlTmdrbGtQZ25MeXI0VDdnbDZxeTZ2aTdTTnhPM0dTMDhBYUJ1Y0p0WDdPTTVVVGZMSEtKNkN1YktyLUg0SWZDYjI4U2U5ZGw2YUdJdmtzWmxYaDNVaVEtMDktcng5T1hzdGlhbGcwU1lDNDRvTHV2SGtQdjJSS1A0cmt4X1U5bXlDQTk0ZmQ0NWx6ZHJ0Z3hnbU1YTThST3E4dk9t0gHuAUFVX3lxTE9BOFF5YlI2bGdNVUhIVHJOSEthX0FuTWRlNjBzZUtKRnRJQWhINC1PQXhBemlRc3QzQmFMRDQ0OS1jNFlTX3J2S0NfX25McHhpakNCOGFBeF9uUGJCREtzSGFhV2ozb3ZERmx1Q1JGQUgwRE9BRGM0ZmQ2enJ5alFHcHR4QXZYeHppWm9UWVdaQVRtV0xBaTV1akZhdHNISFJWRllZTG5TdmNqNkExZHRoa1oyR3Q5TGFRdUhYNUhSQnBqS1dzNDQ2eXVBMHd2bXF5Zm12c2trZm40NHRRR0s5eTcxTXdBSnppTjZRYmc?oc=5",
+"src": "ET Enterprise AI",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T22:21+09:00"
+},
+{
+"t": "Google gives Gemini a personal agent that can keep working after a call",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94LWpPN083Mm1fdFo5NXdnZWF3ejdENndGVXV5UkZwTlJkdnhhWkFtdHJPY0VSM0xDbElkSkZma0JqUFBVcFpud1RMTS10U1V5QXA5QUpfWXpsQV9ibnJVR25EZWwzdjJFOWZvV0pYMXZ5ZEtsRWYw?oc=5",
+"src": "PRESS Insider",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T22:20+09:00"
+},
+{
+"t": "Oversight, 지출 감사 AI 에이전트 정식 출시",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNlMxOEtrejJOWnlPRDkwejNuVXJtMnRLMVF6b0dMMTZCVU1OeG9HZnNBT1V2VTRQVWZsRTNqcGFfNEhqMWpMRGwwcEtSUU9lckIyTUJ5RUJNSEx1ZG5xS1Zrci1FYWRuSGRMdFJkLUlBaWR0ZktVbHprU05MVUxZTkxadmVUam8tenc?oc=5",
+"src": "Unite.AI",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2026-12-15T22:15+09:00"
+},
+{
+"t": "SenseTime launches SenseNova 6.9 Flash with 3D creation and code-generated video",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUEw5ZkdHYWVxZWdvS2J6QXBlSXJKMS1FcnpOTWdTUks3Z3ROVXFYOVItREtzaEVBbDdWWmJEM0RYUUV6TVg0UEwyTUNIVFpmNkRrT0VfNWUtY3lRdTAxalNjTVQzRkp2RzM1aUVoSzVLRDdzc05JRWJfb2NyZWtVeWp4bmltYk1Fb1dod2VZYWxaM3JDNGVrOXJDaTZQUWMxbjQwMDdMbw?oc=5",
+"src": "Tech Edition",
+"g": "해외",
+"q": "generative AI launch",
+"at": "2026-12-15T22:04+09:00"
+},
+{
+"t": "12 Days of Agentic Shopping: How Global Retailers Use Google Cloud's Gemini for Customer Experience to Reinvent the Holiday Customer Journey",
+"u": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPZXFqOFVnYVo5cmNCR3l6WGthQng3SFJJOGxZckZLcDVoZ3VEeVVVejhfTmhoaEM4MzF1VlpubVVFaWppNXg5X19oTkQ5S1F4VzdLem1OYmQ3eWZMZU9IRkNHVWZiS20wS05UQkpzbVVnNnFYQTFMRVItSVhTcFVCVWh6RU5XTXlpYUdRSV81U0NCX2loSVc4N3RxbHZvZHNmSmg0a2JTMTNXLWh2TG5wNUQtVnp4bGVmRlp5cWlTWF9jb0tLdmJIeVZZTWl5U0tqMUhfMFh4WXV4SGVSNlJJUG5ESk9rbXdZcE50SmhZQWtRd0xpTjdzeW9hQURkNklScXRBc21MMUhUX3FZTVdHNVM1eDBDa1l0MnpRWlFzVQ?oc=5",
+"src": "PR Newswire",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T22:00+09:00"
+},
+{
+"t": "Google Cloud, Salesforce launch Geminiforce for enterprise AI workflows",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMWJxclJlcEhGR2xpV0JpUFVKSHpNdUgya3JaZWZvY2dNQTJJWjd0b3pmRlZKTzROZ3JkRnJMVnN2ZDlmMnBueDk2V1VULTBwMy1ZLTVGcGxzUVlnYmFxVWNhVlNTRE5MREthQmFGajhWRDA5VU9FUndWR2EtUFh1RGtrZmhySnRxSWRMZFdnaEl3amMyZlZsdXV4dnUyQmlpanEtS2VneFRQNmZk?oc=5",
+"src": "ET Edge Insights",
+"g": "해외",
+"q": "generative AI launch",
+"at": "2026-12-15T21:45+09:00"
+},
+{
+"t": "Google’s new free Gemini AI agent wants to take over your life admin — from making phone calls to shopping online",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONHY5SDBxd3dIaWg5eWZTUWxuVlI5V2Y2X1o0UjRuLVBPRGlUX21OMjlqbFhGS1g5c3N3YmNPWXZmRU5wNmxBdFVGQTU5X3YwYndZS3dkOGxObVcyQlFEazdSSllkbC1DM1FPS2Qxak5KaVllM2p5WGRkMWM5dGZBWVA2T2NMOEZhN3I0YQ?oc=5",
+"src": "Yahoo Tech",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T21:44+09:00"
+},
+{
+"t": "골드만삭스 설문: 헤지펀드 99%가 AI 사용",
+"u": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPUDlrTTAxaFlaa091Q2RyLVQ2SWVpQ1hLd0xWWWlZWG43S0FGR1RqY0xNd0FocVBVanlxd01HTjJKQk1RMzRxTzkyNmZGeUxWb2pCamFSdjZKdnpWWDlQZzVETktpOHBzYTUwaWFTc29KV01qdjdxVEJrU1RtMlE0dzIwMVpHM0swTzRpWjN6M0xYbVIySTFfNktkTVVKbkZaWUdvQmNlemtCTmcwbUgxa0ZvUEN2ZTd5TkVSTElEcVpicjNtVWFkdGtweVZxaVYxRmpFQmVXcWR5bGVGc005b252ZE11cHFmUzJFWDlZZ0N3clUwYXVLcW05Z0NRVU4yanpySWF3dkFsRFE?oc=5",
+"src": "IDNFinancials",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2026-12-15T21:40+09:00"
+},
+{
+"t": "SEMI, 올해 반도체 장비 시장 35% 성장 전망…D램 장비 65%↑",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ENm9yazNpZDBYUUZSRTlhb0NrRkVDQ2RhWGFvZU1tbGVsVGpibG5GcEJSSnRTeWFqX3p2MlUyOUVlQlN5T1JKNTkwZTdjZFRCWFdkaXM1aW85QUFtNThnLXhfT3lEQQ?oc=5",
+"src": "디일렉",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T21:31+09:00"
+},
+{
+"t": "Neuralwatt, AI 전력 소프트웨어 배포 확대 위해 시드 투자 700만 달러 유치",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR0N5OEwydUF5aTdrQVQyZHV0ZVB5a3lsY3UyUWk5Q2ZCRW9zN3YyRTBiNmxnQndlemkyMXRuUDVid1ZWYjk5dHhyeWNJanRZTjlwUmN2M1ZMSnlSSWJMdDlOMmlLSjN2Q21EdzBPdVBJQzVLTmhwWHVEUzBnWldoOUpNVlJZUVJndU92T0FiNjVNV1U?oc=5",
+"src": "Unite.AI",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2026-12-15T21:30+09:00"
+},
+{
+"t": "Gemini Notebook is preparing Immersive Audio Overviews with background music",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnhrWl9PbmVVVndlM1lSbDhKNno1MXhLQ096RGlzOVkxRDBPYWRzb2lQZHNhNnFteTJOTTVvVjZyUkRJSnkxMkpUY211ZnhYT0xNTVZCa0RDUG5JM3dSMlNOYTRCWFVtdGdqbUhYdk9NVGppN2VVTXM4dElHMzIza2ZOV0NmWll2ajlQcldXNDN5ZlgyNG9PSUZELUNyZzk1ZlBjaXlTQUY?oc=5",
+"src": "Android Authority",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T21:28+09:00"
+},
+{
+"t": "Google's Search Console API now reports AI Mode and AI Overviews traffic: how to pull it",
+"u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWW1kLWxheE5OdUNHdm82VGNzaHZIYl9PcHRJaFM3ZW5saWpCTTVoSXVISlQtQ0J5TVUwOHFLMVVDeW90eGVjS1UyN0NhMjF4VVlib1hHeTQtbU5OWTE2Y2xlREwzNDFXYUg3S1ZvSk42VFlkLXYwM3BDem5hYndNT0dmZzNqRlVZaUtnVnBPUVhGYXl0aHFWY09MOXgtOHIwRXNidFg5UjZGWU9qRmc?oc=5",
+"src": "OpenTools",
+"g": "해외",
+"q": "generative AI launch",
+"at": "2026-12-15T21:26+09:00"
+},
+{
+"t": "[AI·고령화·미래 일자리] 정년 65세 시대, 생성형 AI는 실버세대를 경제성장의 주역으로 만들 수 있는가",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JVzBWcV84dmZ0ZWpxcHh2bVNUaktwd3NfSDNhWHJ1RkNFcDN3NmJHbVpmX28yY3pVblp6MjFfMV9TOU5FM1lyTmxyUGlhWnBTZ3pzcmxSZ1VRa05WZ1Nwand6ZUpOWEx3Y0w5SmhSZU0?oc=5",
+"src": "Korea IT Times",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2026-12-15T21:14+09:00"
+},
+{
+"t": "Google Launches Gemini Agent to Challenge Meta and OpenAI",
+"u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV19LdUR1UHdTdW1BVW14VVc5QU92S3FVMUZDelpCM1BLTUo3cjF5bE5tTERXWHRfZlBhOXJiYVVPbW56XzE2Q2xwZTJIZHFIY2R4T3VHVG92SXltOWRmcXlxWFNyLVJXZXJsMDZWYU50LTRvQklMbVNSNlJFWmNoVy1mSlYwZWM?oc=5",
+"src": "cwibc.co.id",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T21:13+09:00"
+},
+{
+"t": "Google’s new smart glasses go all in on Gemini, and the AI assistant makes these glasses far more useful than Meta’s.\n\n\"Although the glasses have a bunch of built-in components, including a camera, speakers, microphones, and a battery, they remain lightweight at 41 grams and thin enough that you can’t easily tell they’re smart glasses unless you spot the two sensors on the front. I never felt awkward wearing them in front of other people.\"\n\nRead our Wirecutter tester's full review in the comments.",
+"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOWpSOWJpM2hMN2dDalhQbWFvNmIyWkNncDFDdWpIak5ERmwwejFORXJKOUhHLWhOYUNpeEJLQ2hRODRkZzJMcUVlUkVlOGkxd3FTZ2Rna2hValFnMmJRR3lqdjFjUHBqVHBCUmNYNXdBYm5XTk1HeDVSRXBBVXBIcjdvdDQ1cHFzeEh5cjM2SXVfdXJBR0VjT0p0TkhGdXpqM1JUcUlHanllVURWdFhacHFJMDNmRDM2UEkxemhzRkNDQW00T1FVc2FKaWRpam9XS3lqNg?oc=5",
+"src": "Facebook",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T21:10+09:00"
+},
+{
+"t": "InsurTech NY closes $10 mn venture fund to back early-stage startups",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWR3Rzd4WWdTeHNLbi1Wblh2VmZNQ2xiMTVuc3cwZnRsZjlybDNrbjh0eWcyQTlpMWhNUHhxZkxKemtNdGFSQmFka2hjR1RjTmNpVVotTTZLTEhIT1VjaXRoemdLdHIyOVRJZ1VjdUJFQ1hwQ0gyNjdxUUJFcmtpSlFKRDFwc2YwM3U3dDgyWHBsWTF1ODNwcw?oc=5",
+"src": "Beinsure",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2026-12-15T21:07+09:00"
+},
+{
+"t": "Punjab Awards Rs 55 Lakh in Seed Funding to 11 Startups at IMPunjab Demo Day 2026",
+"u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUDd6bnFCc0VQYnJVYl9jb25MRDhlTDkxcU9FWmY5RjlNQm9fM1lQenVrWTFQclA4U21GUlhSSGhGWV9MWTJkREpxbW1uVmhaMUpfMUgyQU5hUGpZR0U0a1Q1UlEzMzFZSEZWUnZsR09pcUVRODBkbWFUZm9UeDhBSTJVZUhKVG43MFRXeWNNMk1UMXYyY3JORTdiZndOT1BDVlhMWDRyeWRCRzA0bFFmRldLWTN6VzJIMXNZVzh2cV9OVEdJcmltb2ZIQlpZOGtZeUh4YWE1bm93d3pGS254Vg?oc=5",
+"src": "SiliconIndia",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2026-12-15T21:02+09:00"
+},
+{
+"t": "Google’s Gemini agent could win because it’s already everywhere",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQWgxeF95eExvbUN6dHVjdWxPdUFrUGJvSElHc1dxdnY5TDk4T3hxSmxfeG5yYTU1RFNBbGdrdVM1by16TkpxMFNXSHFqdGhoSXZrYnV1LUU3Q3JmMFd0RVpDX1RRSzZZX0R6WXFNOG1wVVhnX2xnYzU0WDE1empYVGFUQ0IxMVY2MVlNZThkaERXQkc1bWwwY2lEWQ?oc=5",
+"src": "9to5Google",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T21:00+09:00"
+},
+{
+"t": "Gemini paints my photos for my Samsung Frame, so I skipped the Art Store subscription",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tcGllNlRuTUloam90NEJRd21lS0tCbkJMX1U3S0dwdldfNFFTVXlhUkp2ZS1hNjZqZ0VPTGNKQnpTTlozcWFxQzdndnZSN0c2a2wxelFKOU1PSVM3WnBmWkVKRmEzX2ctckE?oc=5",
+"src": "Android Police",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T21:00+09:00"
+},
+{
+"t": "확장된 ‘데이터안심구역’, 피지컬AI‧자율주행 등 23건 혁신 사례 꽃피웠다",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CMC1VOTJ4V2k3X2Q5bUZzUjFEdUVOUmlVNnBCNWk3NWFNbmxENmR3Mnlpd1JoZ2R3OHlmaWhqbnVyS3ZkYTlWaVd1Szh5bi0wU0swNU9rSXNlNGFYWW5pOG5raU9rTVpfaEHSAWxBVV95cUxNcVNFSGZadlNKaXh6OFVVd3F1cFE2SF80ZjRHQ1RpMWdiQVV0VS1kNlg0dzNzOXZiSC1DSUNuVkNSb3gtdG96VnRLbXBhb25Xd3NFN1pXYlA2TXg3STF6cDVOdHMySFFqRVZiZy0?oc=5",
+"src": "하이테크정보",
+"g": "국내",
+"q": "인공지능 활용 사례",
+"at": "2026-12-15T20:59+09:00"
+},
+{
+"t": "AI 주식이 다시 급락한 이유, 수요가 아니라 자금 조달이었다",
+"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbmVGUFowaTZvU2NLQTl2aW9zT25kcEwzOGhsYVVhN1k1V0xleUtURGhpUXVJVjhPOTRGdmI2bkItWFRjOEVWSTdiYUZvR0RfeTdtWk02T3dRbFRzRXJISzJ0V0xweUFIaHFjb3NSR1FrSG9TT3pJQ3RLclMydTZPWlV2d2xiX1ZIUERJcV9IN3g1dw?oc=5",
+"src": "네이버 프리미엄콘텐츠",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T20:58+09:00"
+},
+{
+"t": "South Korea Introduces Free Native AI Chatbots",
+"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMW9DZU5WUGFIQU9lVHM1bHpRR0gxc2tIOVJ1Rm1yYUxNQ0RoOVFQUUUxenZ2VjJ5TWl5a0sxS2ZxTFFPNHp2SnlrX1hhSkF4Q2U3YVlTejkxQ3FQY3J5MmV2UDhQR0pMbG1DYUYxUmUyNm5Td1lnSFVPQTB1dU9YaWFTUGQ?oc=5",
+"src": "Tempo.co English",
+"g": "해외",
+"q": "generative AI launch",
+"at": "2026-12-15T20:55+09:00"
+},
+{
+"t": "LG이노텍, 반도체 기판에 3조원 투자… AI 반도체 시장 공략",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KQTItVmtyNlJvT0d6eEZpODNIVWpMZDBUVnFjV00tc2FvX01VcmZVVWRYTG52dWRrUkNCdFJRRXlCaFoyeGpZTTluODVmRjlRekR5bjNpdzhUNFEybXJSUF8zc2s4cHdhdGZzcnpn?oc=5",
+"src": "S저널",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T20:48+09:00"
+},
+{
+"t": "Google’s free Gemini agent lets US shoppers preapprove purchases of up to $1,000",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSENqNkNWaHhMMlRNWjQ3ZWhJOTh5ZHVTM0JPUllRSnUyUURRNXQzM3diVHJFS2hwT2FRQ2xCeGdra05IMXROUzQzbmtWRnBNYlBJaXpHTVY2X0xHdnp3RFVjWTdJLTRpbG1Wb2dJbmdNRjZHVkhEV21ZV2pkTGtSZUp1Z3k5aE5CblZhTmJJa21talhNSk9R?oc=5",
+"src": "CTOL Digital Solutions",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T20:46+09:00"
+},
+{
+"t": "중구, 학부모 대상 ‘AI 활용법 특강’… 자녀 학습·진로 지도법 알려준다",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wbWhYRUgycmJEYm9DUlFqemp4cE9PLTNlUmo4QkxnblBFdmxLT2R0ZG1JUU50X09hSDhONFMycS16bTdLbTR6STVFS2ljejV5OUpVYk5sTjZnVWs?oc=5",
+"src": "중구자치신문",
+"g": "국내",
+"q": "인공지능 활용 사례",
+"at": "2026-12-15T20:43+09:00"
+},
+{
+"t": "부평구, 직원 대상 인공지능 활용 역량 강화 교육 진행",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCLTJfSzU3UTR4MG1yZENaTU5xLThOTG9hMDJuRC15YXMxbDREcHZvMEdNcmRDMXNCZk8xbER4SzFpbUN6cGFVc21ORFhrb2p5MTNOVldueHFqSHBSMGN1WmF4WW80Nm9lUUxwUkNoS2d5QQ?oc=5",
+"src": "웹이코노미",
+"g": "국내",
+"q": "인공지능 활용 사례",
+"at": "2026-12-15T20:40+09:00"
+},
+{
+"t": "Data Science and AIML Program: Transform Your Skills, Land Top Jobs!",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHdtY0hDTnVPT3Yzelo2eFJDY1d0QjRmV1dobWs5SkZSdXJaR2pkNkN3R1VKLWhhNUxEdlZQN3ZnTWtWN2hIb21FdUc1WVFtQWFRVjJ5TGdFSEhaMU9zVFFTWk54b2RxUUQ3THZJQi1EVEs2Q19PZ2RIZkc5eXRJdFVhVUYxMkNsbmNwZl8tV1RXMlpMYjBqWVVZbnV5c25JV1dteTFEc0pmV2hmb1k1UGRWR0VxbDQ1RFE?oc=5",
+"src": "Oneindia",
+"g": "해외",
+"q": "generative AI launch",
+"at": "2026-12-15T20:40+09:00"
+},
+{
+"t": "It's Now a 4-Horse Race to Be the AI Agent for Everyday People",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR21mUzBYenNUOFlqalREQ1JPTmlrQThjSDFFUzRmQm51ZzBHYnRPdUk2bmZzdlVMQXRhS1pUczFqM1VEMGR4Wk05WVI2N2l0RC1sTXg1czRPNDZjUUpXYUtFek5uRF9HU1VBRXpoUHBhZWJ1Mks1cHBrM2JaTzVKMUlwdVpiSUQ4LUNUYTFKN0dKbnpOQmFhYlVyazR1anB2RExnN0RB?oc=5",
+"src": "Business Insider",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T20:39+09:00"
+},
+{
+"t": "Cognizant, Ohpen 인수해 유럽에서 AI 기반 모기지 서비스 출시",
+"u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNldyMGRxNEhnNk9JaHBnbmRvOHJjN2ZnSGs2YXFVUTNUTWRXcVRrZXpOQXlpUXN4TUhYeGFQWmNITlY1VUVnVmhZM3FVaXFCYTloUGdMMFl5cmpoUG1yTTN5V0R4c09GYm8yNDdydlFEVEZ4eTluLXYwNm9zNFFmZmlxeTd3cVE1c2FCaGpR?oc=5",
+"src": "Unite.AI",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2026-12-15T20:34+09:00"
+},
+{
+"t": "AI engineer 'faked an internet where humanity died in 2027', gets impressed as 'shocked' Google Gemini go",
+"u": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQTmVZMmM4Vk8wYXdWdVBiTGVTNGxaSUVIY0FGdHcxMGx3ZkttYWtvakYycUtabGIxc0ZWU0cyM210SWQ5eFZpMFhsNFBzblVmU3F6OHNVWm04WUlhQ0N1VFpLR2VwS19hYlRoOFhVQm9PY1N3QjZ0aGQ0YlB4UjFGd2JrTDJFVFQyeFMxSVV1U1VRcUNHUUNFaTdCYklJRGdBU3BzS3lpWGZocllkVHhJQUdQT3lvaTk3UnZ2WDhQRXp6RWJqSEExMlNmNEZRNVVaZ190RzRGcXB1aEFiaENFMmRNRjYxVUNJMnRRYVA2WGhKQldOQ08wdS1wWUVwSkpnQng1WndwN1IyRjMtSUwyR2xMaU1zS29tdjVnRU5vbG44U21nSHBOd29ER3BNX3NQYlVrZEJGSWtMaGdzSUNySWRoNnlKZUNIR0RQem5UTDN4OXpJRGRXM184c3gyYmfSAeQCQVVfeXFMTWwwMHRTYXd5a0t2dTNVUFdFcWg0T2wxclFUbmhfaTkwaURGeTJSZjdBRWhob2l5aEtMRVF0ZjJacEtqNUd5UVotWnhLampHbndjOFZNSHdfM2JBY083Z0t6TVQxeVh6Q082YWZLQkZodkFKalRYcFNpLWhaQnMyMVBhVml5Nm9ZUWxJYkIwMldkVzh6R1pYZ0lLWUIwUzRzMmZESFJ4YTJxb2wtQmtqTlRsRFAyOFRNZWM5aWFfQWM4eXdxT0FFVDNMbG9oWVlpUi02elhGbU5CZlJ0YTU2MWRPMFNWdEhibWRqQUdVbjNxLWpNXy04V2xLMFNnZW9UUVNRSGQ0eWxnT0l0eDdZeUtPZFFQYXJpNm5vZ3dudG53VUk0NmtpM0diNVpLRjBHN0lpZmJsdzd1bWtPN0tmV2xJVjVUZkxLQy16MVV3Wmp3LTU0NHFOOHFpRXNLZXFpRXVsbXM?oc=5",
+"src": "The Times of India",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T20:27+09:00"
+},
+{
+"t": "What we know about Google’s new Muse-like AI agent for Gemini",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOXQzTXNmZFhJcXM1cEVRZ3o1emk4bVUxMWt0MTVUUEJ5RnZZZlRzMkxoZUNQUlZjeUc3SFE2Z1BYRFduZkpTa0ZuUG9zNEZOSFM1NnZ6UjJjbkNzU2NmM3hGUzlVT2l4ZmE0LU00Z3BqX3N3aFpCMTJENm50azdJWDV2TUpnV2ludUwxRC1xZWZBN0wyV3o0?oc=5",
+"src": "The Independent",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T20:26+09:00"
+},
+{
+"t": "세일즈포스·구글 클라우드, ‘제미나이포스’ 공개…영업·협업·데이터 분석 하나의 AI 에이전트로 연결",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUOWJreHl1OHdmTWN1cHNKWTZRV1libmZOVnIybklXVlVtWEZ2RFhtRTRqQUxGdzYyRExZQzFaSUUxNnE2RkJsTkVJSGJxRkpMZ3RjMDI4NFFyMjBrREhSd3BqVXdXNk0?oc=5",
+"src": "인공지능신문",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2026-12-15T20:22+09:00"
+},
+{
+"t": "IAN Alpha Fund Leads Rs 25 Cr Funding Round In humanizetech.ai",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjVPOUVGRVBNQV84WHJLTnhlNm95ZlZjYUNVMHIyOVNXeE9UYkdpQ2tGMlZPTlNFRW5yYmpUX05WcWk1c1BBZ0JnWEZIYmtnZlBMcUlGSi1qNVVJS3RiUlhWblB2aHBubVdJSmVxQ0RnNFhSdmRpLXkyUm5JS2ZkZndBM24yWkwzZFc1Uk8xT2FoTkZKd0luS0FUNG9VSkdqWXJUUWVn?oc=5",
+"src": "BW Disrupt",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2026-12-15T20:21+09:00"
+},
+{
+"t": "직원이 AI에 입력한 기업 기밀…1초 이내 차단하는 보안 기술 개발",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EUkFyR2ZNWV9TUmxidHR1SXgwNlNoZVlaUkhUUU50bFpvYUJ5MlQzRkRnUlgycUIzMVZuVWhwaUtIb29IMF9LSFV4MWRWSmN2cV8xcWpMaDB5T01GdC12TllCWWk5TUFmVVhv?oc=5",
+"src": "산학뉴스",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2026-12-15T20:13+09:00"
+},
+{
+"t": "동서발전, AI·스마트 안전기술 우수사례 경진 7건 선정",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyYkVMSVBLcHN0OFhSUE8zSi1PY1dxYjdkb1lWRGVycTJFN015UEZfRllxa2Zpa3B5cWRiTGF2Q0xQMTctaDNVUkYtVkd5c3hEZjBYXzlmZzFPVFVqNlhuN0k1ZWM1MGhKY1MzWXh30gFyQVVfeXFMT1pDSl9MT1VMQXE5bUZLNnpxX09Ca0VFSHRMbjhTeGVac2JvT2JVVGw4aEl5QzZ0dnJDNUMweThHRDNXZnZpT0FHYTVGaHJ2RTdKQ3FkUENOUUVhSWNJbTBMVWR1OWpBMTdtbU5Bc3NmcC1B?oc=5",
+"src": "울산신문",
+"g": "국내",
+"q": "인공지능 활용 사례",
+"at": "2026-12-15T20:10+09:00"
+},
+{
+"t": "엔비디아, 중국향 AI 칩 출하 중단… 미국 수출통제 압박에 350억 달러 공급 계획 흔들",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zbk1pWkdzbFdaam5NTVBLSXNtY3FIS0hUNnpTdlZWWmZsTDNMX3Mwa3k4SWJpcWkyc1VXZ3owTXA2WmFQWnRpS3Exai0yaWx6WW5MQ0hOS3BReUkwX0ZiOEZNVG52Z2xGbU1tZG9R0gFyQVVfeXFMTjRzNUFaRGhWUVRPeTZfa05HUnFFVzdTUlRFWUp0RzY5bzFQSnFjV1QzNkVrdEZ6aUxRRDBXVjA4QmhiQUdUZDhLa2Z1Q05uMVUwZjgwWE5tNzlxdTBqYmtFd2tqeWdxVG9mbEFMeUxWYUtR?oc=5",
+"src": "테크데일리",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T20:05+09:00"
+},
+{
+"t": "Menlo Ventures launches $2 billion fund five months after raising $3 billion",
+"u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TNVlzZG04c3BoZDY4Q1RCTW1UMnlNZXdha0RxWGUycXlWMnhRc2U5QjNUSE5qZUpuS19kOWxMR1cwbkdNN2Z6ZA?oc=5",
+"src": "NEWS.am TECH",
+"g": "해외",
+"q": "generative AI launch",
+"at": "2026-12-15T20:05+09:00"
+},
+{
+"t": "플리토, AI 에이전트 실무 평가 시장 진출…글로벌 빅테크 공략",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DZU95NnF1MmUyT0pXTHZldU1najVKdFVNZlhtTHpiX1A1Uk40ajduc0lOc2Z0VmhIUXRvWDhlanVfRndhdGh3RFpuUnlMV1VNaTZkVFM0Wk9VdDlWblo2VC1MRXhaTUJjc0lsYWFwTdIBb0FVX3lxTE9DZU95NnF1MmUyT0pXTHZldU1najVKdFVNZlhtTHpiX1A1Uk40ajduc0lOc2Z0VmhIUXRvWDhlanVfRndhdGh3RFpuUnlMV1VNaTZkVFM0Wk9VdDlWblo2VC1MRXhaTUJjc0lsYWFwTQ?oc=5",
+"src": "한스경제",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2026-12-15T20:01+09:00"
+},
+{
+"t": "Google revamps Gemini agent, OpenAI unveils Skydive as AI race heats up",
+"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU0FHSnVMa0pYM2JPNVNCWHNZYUZRdzhaa29VQmZaYkVtSC1wSkVBUVg3RjhpTUEyZU5wZHhEeVoxc0NQMnFmRVdvbGxJVVFvUkhIMnBkVHFrMldhSUFkNE4wWEdsazNleGVFX1JOejE1c3RJaXpqTERqZ0kyQTJnWktQVmZDS1lfZW5zMWpQbVdPY1h5NFo3ZTBGRGJ5OXBHc0U0NDVENGpJdw?oc=5",
+"src": "Invezz",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T19:57+09:00"
+},
+{
+"t": "Enterprise AI Startup humanizetech.ai Raises Rs 25 Crore in First Institutional Round Led by IAN Alpha Fund",
+"u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTFFBMHBsZVdEekctRGNpZFBaVzdiaUVlbkdacFh1eG4xVUVmcHVNMGdseWtTa1RnaFFxbTRYaEZhNEYzRURoc2NzT0JDbUNFZEZEUjdub1VqVEdRTFY0MThKalNpUzQ0ZFNlV0RTRlZtOE01Y1E1MU9rbFhhbFo5eDNSVHFtNURyaWRHYjhYRHB6WU5sOG5YUnhiUm5WV2tOZ2VJOHpOT3liUm5lTWo1YmRYRWhHQk1SdHdRWFF1QVhscFpBbXhLZ2hpMGpaNmRLM0FiLWJuRHZkLWpYWXE1dllsSi1zcG4yWnhaR1B5c0t5anM?oc=5",
+"src": "AiThority",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2026-12-15T19:49+09:00"
+},
+{
+"t": "AMD, TSMC 생산능력 확보에 촉각…엔비디아와 AI 반도체 공급망 경쟁",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BcXpkdzhlQ1AyOXhpMDVhamNNSFBUUXRDMkdlZjJUZkJlZ0tNWTA4RzlWUXFfUkNDekdRSWRIQ2FlcFZJNUM5Tzd4LXh1a0dMOUpDa09yNllhelpmYWdYMXVBUnk5eDQ?oc=5",
+"src": "제민일보",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T19:44+09:00"
+},
+{
+"t": "“문제발생” “사용량 제한” 첫날부터 헤맨 모두의 AI",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZUpnMW15WTJiUmc0Y1Z2cFBtUUxEeXhQelhVN0xBNmpYUW1NNEdqcU00Wkl0T2hDMkVqWFVRTHBQdTJBQ3JuZU91ZnV5NmhYV21fX3ZBRVJqbllOdi1ibF84Z1lBbmxrMkV3N1FIeUdXWTVKdU1xVXN1MUVWX2dCNTA1bkY2UQ?oc=5",
+"src": "국제신문",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2026-12-15T19:43+09:00"
+},
+{
+"t": "Google Introduces Gemini AI Agent For Enhanced Productivity",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNkQtWk1tMzBzNXMtVlcxcElLbnl1dHlPaEdnYTYtUnNNVEM2LWtEM3RxOUZ6ZEdrRTZnQmN1Sk15UURJeXF3ak42TjhMOE15NHlxWnFUQ0ZoR2dhakJobXZRWTBQNHRZbkJXanpHX1hBNlNJekJiNkZDeXRQTEFCd20xc3VleXpDZy1SV0tQNlhySG5JOE16NUpiSW1BcFFLdlVsU2V5Zjc5NEs4?oc=5",
+"src": "New York's Power 105.1 FM",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T19:43+09:00"
+},
+{
+"t": "안전교육, 이제 보는 대신 직접 해본다…현대건설이 손잡은 AI 스타트업",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VS1dmZlRDTGE4c25oLXhkal80N1E0blAwNl9nWnpkNTNPeWdHakZaQUttSERJbHpyUnpkV1Z5eUhpVWtkWDcxT0VQV0RyNWN1WUhYa3pYVG9lMThxWGppdmgxX0hJaVNiNkNJ?oc=5",
+"src": "산학뉴스",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2026-12-15T19:41+09:00"
+},
+{
+"t": "KT, 생활밀착형 AI ‘이음큐브’ 출시… TV·전화로 이용 문턱 낮춘다",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zemFQUDJoRnc4ZThveC1BdXk0M1JWRlpLTkV5cFgwSVBNM0o3ZDNYS05YLUZZOU5ZNVFOLU56RE5oeUJUUF9fSzVxTTlwME1LUDh0b0hFTkRaaXBCOFNHNlFJdEtJMFl1VFVVSkNST08?oc=5",
+"src": "비즈트리뷴",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2026-12-15T19:36+09:00"
+},
+{
+"t": "GraceX, 프라이빗 AI 플랫폼 확장을 위해 프리시드 투자 700만 € 유로 이상 유치",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWkIxU0lmYzFOLTR3Z2hURUl4S3BFMVJ3aWY4dHZhcnZ0MHZkQmpBcnNzWUoyZTdUbkxSN2pzUHJ4Wkk1djgtMFZlSGJkWEpVOGxveG1fdWh1NUFIN2stUHF2NnU2RXMzWE44eXRqR2gyQjE0WG54RnB5MHEtb0NyRVRULUQ2QUdDa0FFSjl0UGhGVlU?oc=5",
+"src": "Unite.AI",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2026-12-15T19:31+09:00"
+},
+{
+"t": "이스트소프트, PC·웹 넘나드는 ‘알비서’ 출시…AI 에이전트 시장 공략",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wNHIzVnpHMDE5a3ZzdmJRamczODNlWWZVYkktWE1SQ3A2NGNNTHpaSGdMR1dnekVmUmRhaHA4NjEwV2hVQXBIMUdtOTNRSUdEWS12MlhiQUpDZFRuR1U4aDFmXy11ZEZtaFE00gFvQVVfeXFMUDAtSjhQRFdDWms3XzdFZlotZzVxcjZabmExNEZvaW00WGhMNE9rS3F5bnI2b25ITG90c0Z1NTQ5aGRvTTFyRlV4MWVGbjl1ZVJjMm9UOEtsaXpRbHEydW1lLW5DYTUxLVhUUTkzLW40?oc=5",
+"src": "한스경제",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2026-12-15T19:30+09:00"
+},
+{
+"t": "Gemini Agent, an AI that handles daily tasks with a single conversation",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02S0NMajR5RldkaXZQMW9ZVVVSMjk2TUhHR0JqcWZRTzlCSmxSeV9Wb3F5Uk85NVRXdUVScEI5Z1FXcERQT2dFeS1Za3RrYkM1TnJqVzhacEpDaW5JelFZRDl0ZzNNODl3cUFkQlJXV1hOMmpkNGpzM0RDaW8?oc=5",
+"src": "디자인 나침반",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T19:30+09:00"
+},
+{
+"t": "Sage-Decision-1.5-27B vs Gemini Decision 1: leverancierstest",
+"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDMVhYV3RqU3JlbmlsNExObEtrQ2dXVnMwcjF2UFBuTFNzNXlyVWRQN0JtWEhPOGJ0ckp3RWlURkEyZWJjd0w1VGVPcWNOVUl2bFB2REhMbjhLVTFSSEJ5NS12bmVtdHJ0MDJadXR0OVVTWlB1R21JWnlhRjc?oc=5",
+"src": "OrcaRouter",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T19:29+09:00"
+},
+{
+"t": "네이버 AI 에이전트 '버드' 16일 출격…피클·메타·오픈AI와 정면대결",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NR240MWVWa0xxaU50T3BwczdueXNKRGJHRF9sRW5ON3lkamZZYS1ldWZNMlA0ZWFqaUxYOS03MGcxcnJtVXg0YUNUaXV1Zw?oc=5",
+"src": "전자신문",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2026-12-15T19:26+09:00"
+},
+{
+"t": "Google unveils its answer to OpenAI’s Dots and Meta’s Muse",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2l4T2lILWw4dkwydC1NcFVyQURuR0k5MXBCVlRUWFpENy1XRFprNHY0NENuS2xXdTBVQlhZMnpBNU5hZXBLZ0VaWDJscHhnUGZSYklqUnJzUFhzbEQ2VVExUGxyaDhNaUQ4WWRSVEJiTkRZT1BodVA4eUVzeEdWbncxSlpaYnVQdnc?oc=5",
+"src": "Yahoo Finance Australia",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T19:24+09:00"
+},
+{
+"t": "Kara, ASTRM Intelligence Labs, Humanizetech.ai raise early-stage funding",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVzYwZnRHMWhEV1hzT0JDNXNaUEozZDA5bHN5Z09QYjcyRmxnYlh2WmVaM2RZUUVudlNfUURVenlmbThfbmo4T1dOTU94cnNPRHA0SXkxQUQwcUNwM2hkczNkMmlFYUUtMS1BeldGb0FscFBVaUNEQlg2T3pjVTlsSlhwYTVhN01VNXB1bVhPcFhhbnIxa0duMVJ30gGiAUFVX3lxTE1YRUNVSzVnSFlZTXBoZzVlZ3hjdHZEQXQ2d08xbmlkYThYdUx4eFpsMURMQjZNRmxlbVNNbVJ6RXZXMzhBZ0wyYV9sbzRpTWdkcnRWYVhrMkpyUEZYeEJvdHdRQlQ5bGIxY3VnMkJKZmFrR2pMZVlCcTN2enZxNlk1VkxJSjBuM2NkMUwxOXFrd1JGNlY4YndZekZjWjhMcm4tZw?oc=5",
+"src": "VCCircle",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2026-12-15T19:23+09:00"
+},
+{
+"t": "인텔, 차세대 AI GPU로 국산 서버 개발한다",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4blJoM0NTTEM5djlsTlpRVnhGNm4zVVNfc3c4X3VxUjlvdTBIR0VYd01uYUs1OTN3a2RHb2pJTWJZYmpheURvaWRHSmNmRXVIYkY1QjZDcHpXY3NMd3ZPUnpCQTJwZw?oc=5",
+"src": "디일렉",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T19:16+09:00"
+},
+{
+"t": "엔비디아 GPU 조달난에…박성현 리벨리온 대표 \"日·유럽서 러브콜\"",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wcDB6RHRzd2FZOVdiQVN2UmxLMEUtUWdvczNyQkZHazNkQjF6RDJ6dzR2YkxjVmJkaDQ4cUFXSHVwRHgtM1VTYkZXNU5sUEtIRk0wbVNoVWdNTlBkMVl5MzRfRmNkZw?oc=5",
+"src": "디일렉",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T19:14+09:00"
+},
+{
+"t": "[사설] 'AI 버블 붕괴’ 경고, 반도체 편중 경제 체질 바꿀 때",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03NmZLZlFtNTNpSEEyQ2ZIOEZsX3p6N3JUd1MyZUNMSVEyQkRiLXdwRUlXT21qLXF5d3RvOVd2ZW96bElZNHJWSTYxNzR2WFdrQmFCamhIMzh2Zw?oc=5",
+"src": "파이낸셜뉴스",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T19:11+09:00"
+},
+{
+"t": "SK's new AI assistant declines to discuss chairman's divorce on launch day",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbXhXUndna0pCMXpBT2Y1TkdPR3ZPYnlmNlIweHJBZEpqaUVVV3hGenRtM3ExVFd0RkkzOWlnTkdsUnkxdlpjYm5DTFBZQWowc3NUQzJ3UWwzTWpjUV85cGJZcTM0cUxwcTY0MTNhd1VoSWt4VFdPTEFJOFBxMkdFZWFwazJaS2FjMnc3aklVY2h6X2ROa0ZYOGdsQWZZTHhLaUNveU1RODdrbFdlRDlHc2pRa04xQTJuWG5XaGgzVGhicFE?oc=5",
+"src": "Korea JoongAng Daily",
+"g": "해외",
+"q": "generative AI launch",
+"at": "2026-12-15T19:11+09:00"
+},
+{
+"t": "Gemini agent can now manage emails, calendars and daily tasks",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeFJqaWFHMHNUR3NheUNKMXpTRDhpV2ZWYjJiVkJGN1pWT2V3OGJNNkQxYXZXcElGaDFjXy01NTZXcUEyeFprUmNkM0dCYmsxOGl3b1NrTjlhSFZXTHRkLUQzbjNBMF9fNU54WjhkU0lmX2x2aVB3ZnV2Szlqei02QVIzWUpDOEdlUFUwOGcyZ0prSDVlVFE?oc=5",
+"src": "YourStory.com",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T19:10+09:00"
+},
+{
+"t": "‘모두의 AI’ 오늘 출시…일부 서비스 한때 차질",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03MzBxVmdKdGtKa2lONlFoQkRvVW5va0hObkVvNnNMc1pRTmxZUFRSOU4tUjJMNWREVXlpSUlPUm5wY3loSHBMMS1RVlRyYzZVWnNqdGFvVEVPblk?oc=5",
+"src": "KBS 뉴스",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2026-12-15T19:07+09:00"
+},
+{
+"t": "HPE, 엔비디아와 에이전틱 AI 인프라 강화...기업 AI 에이전트·데이터·토큰 비용 통합 관리",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XOTlSQV9GUDRrMkJCbTFfWnhFNlJvbFY1dVBYdm9HTkNZUnBUaklWV3I3MnFKSlF4dkJMM0RUQkFxczVUS05VQXUzZGcyb2NhTkhCTzRkdi1sNHdFYXZScnQtX3Z1dkk?oc=5",
+"src": "인공지능신문",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2026-12-15T19:04+09:00"
+},
+{
+"t": "Google unveils always-on Gemini agent to rival Muse",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMy04eW00UGE5WVUxR29sSDkxeElhT2lnWEVrZDkySXdSRm9jX2EwVFpveE1zVjMxNEZUclNuQ19QVWRTSHlfX0NkaXA0cHlDT2NEaFpCS1RZRnllMllTMXpQNTRJemx3T0xXaVN5Y25qbC1YQjBhSVV0S3FYcFFJTFYxX2tPYmdNaEZJaUw2Z0tmNEZtV1E?oc=5",
+"src": "Mobile World Live",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T19:03+09:00"
+},
+{
+"t": "네이버, 티오리와 AI 보안 협력 확대… 스타트업 투자서 기술 동맹으로",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11ZFRWUHhjbE10bTJpSy10SXBRZERCSkx6UGp1LWttOXdmUEtRTmlsQy1CWlY3c21jQmFDZzhLRmR2ZGdydmtfd3VQbmk1ckhEWkpXcEYtS0NOVm9fZnR4MnpJVDNMdi13cUFrUDZ4VE4?oc=5",
+"src": "비즈트리뷴",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2026-12-15T19:00+09:00"
+},
+{
+"t": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uSzlmSng0enpra01hNFlYT0d1LWlJYlpTbVlrZjhzSzQwd0xxWXJwRV9ZdXRZbTVxczc4WE9LMDNYd0hlODk4NEphSEk4cER2UjZlbTIzbG84b2FxWFRHWWdiM283SGg0RlE?oc=5",
+"src": "AI타임스",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2026-12-15T18:56+09:00"
+},
+{
+"t": "동서발전, ‘인공지능·스마트 안전기술 우수사례 경진대회’ 개최",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vUFNfVmI2eVFUVDJqcWtZOExIQjFpbkY3U0Q3Q2tMY2NrZXRmWTBKSkdJUnV6NlBLMnk2LTNDT3lvcE5zY2FRTTE4TC15dm1PNmdHMzNiWEc3UUI1bHZFbVpvcTNOZy1h?oc=5",
+"src": "발전산업신문",
+"g": "국내",
+"q": "인공지능 활용 사례",
+"at": "2026-12-15T18:49+09:00"
+},
+{
+"t": "'모두의 AI' 출시 첫날부터 차질...품질 한계 드러나",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZazlVX3k0aDdBakc2bXhFQVNtTVJFcFBJdUpQR0RFWlB4cFpIWk11eDhsakhmNnA1c2hwdS1nWUN4MllIMUdtWHJ6eTZxRlh1bUFpT0lkdUlCMEVyZzFVODVGS3pxX2xXMk1taW1yOA?oc=5",
+"src": "YTN",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2026-12-15T18:48+09:00"
+},
+{
+"t": "Unmannd Raises Rs 47.65 Crore in Seed Round as Valuation Surges Over 6X",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQay1LX0JTcVVDb0pCNkNmSm0zZUtnX0VGai13MzMwNk9EdTg0aUszeHRWVm1oQmVSWjlnUmtuMmFWQjhsVWtYRk0tWVpXZUtqUENFci1GbjQ1bm5nRzNmZGFBOHAxRFp6enEyYS1vcHhvREFFMGhfNHhQVVp5M0RQWG5pZ05WdkdMd2dkWERnNnEzVmZHQWZLWjZuVV9zajJQRlUzcUNxN3NOR1k?oc=5",
+"src": "https://ascendants.in/",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2026-12-15T18:47+09:00"
+},
+{
+"t": "LG이노텍, AI 반도체 기판에 3조원 승부수…한국·베트남 생산기지 확대",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rTXVyUEZObDUwSnRJSUlTeXZGdFVOUm1ESGF6MWVmbTdwUHlZNDN4cW94bDlWY1VHc3E0TXFJM0c2WVd1ekc3VWk5ZXJZblVMVHNRYURqbm5QY3ZrOUpHd0dlMXFkbEE?oc=5",
+"src": "제민일보",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T18:40+09:00"
+},
+{
+"t": "부산서 더 좁아진 취업문..AI 확산에 청년고용 경고등",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kSnlBZzRtOXZxY3M3cC1YVU1MQzFtVXdScVh2YlM1R0pYYmhPYVUzM3lfVTFqeWZ4eFV2Q1VkOVBVbHJERnV0MzdGUVZzU0xPcWRKYk1vZDhfWlo4XzFGOFgwcWw?oc=5",
+"src": "포쓰저널",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2026-12-15T18:38+09:00"
+},
+{
+"t": "딥시크, 美·中정상회담 앞두고 새 AI 공개‥화웨이·엔비디아 칩 활용",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13RDJtaTlvQ0cteEJfWXBvWVcxNmNrSWNmNUMwQlUxNkJuSW9WN3JqMklucFJPaGlKcDV5OFNhcDR6eFpUQlVaSDJsbnFJZC1iLWJ6T3FlUFNnOGw3YkRvZEsxcFN1Sjc5TGEzWW1jMC1uVzR2MUHSAXZBVV95cUxNUF9qNzhHV1JXd24teWVfcWFSX0Z0R0RDMmhrLXJzbEpCeGJVN3liTk9iUGZYWThkOGRvTWpGOHJLenl6UWtOOUJGRm1JTFZ0QUN0YU1SMktnNk5fb3JubXVhNmZtTFlUc0RncGp6TF9GYy1IbFhn?oc=5",
+"src": "MBC 뉴스",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T18:38+09:00"
+},
+{
+"t": "Mentiora, 정책 기반 서비스 에이전트 개발 위해 €1,200만 시드 투자 유치",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObE8tdUJkSmtQNmhYUDVnczRrVW95cjU4MFlrZFNmbDlCdDJ0NzhOYnFMczQtUE1EZFhldTJKMzhmSHVRcnAxbk9UdFBWSnZpNHB4Skh1bW9YR0ZBeDZsQXdFdGRRdWN0S3dLT0VGRTY0UXFmem1jZGxWZFJPSDZGbkFlcTZfdzFZNElkeFlNTUdyaUJOcEtJWXNHZw?oc=5",
+"src": "Unite.AI",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2026-12-15T18:35+09:00"
+},
+{
+"t": "동국대·독일 뮌헨공대, 차세대 AI반도체 맞손",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44ZVJwTy1nN1pWOVZyX25YT2ZvS2s2a2g1WGJadFVaZU1VWHVJTE9fLVhoMXg2UUhUbTlOdDVsOE5SUHpuTE9fODFsQTVjN3pyZEswanBMVWNqR01WVDgtX0lUWjFUOElfQnpHV9IBcEFVX3lxTE5pZjI4dFdxazRaZlo1TkVWR090bmQtX254eEk4NDBfTlVaT3RfSmFBeWJ3UmVmZW1ycWR3c0Z0MVNpLTZWZUJLZk82ZVo2d1h4aWI3MXhxTDJ0LXF2SGFSZ1ozYkxuMHN6Z05USUpKYlg?oc=5",
+"src": "한국금융경제신문",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T18:34+09:00"
+},
+{
+"t": "삼성SDS, 앤트로픽과 AI 사업 확대… 기업 AX 시장 공략",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wRjBfMWxOUjhENlRBcmRDRjYyOUoyQS0ycU9VWjdaXy1TQU5FSmd5cGUyUjZyR0Ewb1lQWVBrSmVvZ25DUEFnUHZDM2dqUzV0NXEzOXQ1VFR6STFFOGJaLVUxeERiSVh2eGRBTDVTc0U?oc=5",
+"src": "비즈트리뷴",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2026-12-15T18:33+09:00"
+},
+{
+"t": "LS증권, 미국주식 23시간 거래체계 구축… AI 투자서비스도 확대",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01bXN4MnFYN0o1YmNBaFVSdVZLR056RTYwWUYxZTB0Q0JGUzlva0V5Z0NVUXhobDNaSjM4QVZ5bFVScXl5NnZ3MTNPVG5MVWVuWjVDb0lEMUM3OTR2MHJ6bWJnYWY1Ui04T1JGMV9fanc?oc=5",
+"src": "비즈트리뷴",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2026-12-15T18:31+09:00"
+},
+{
+"t": "Google Gemini Unveils New Agent for Seamless, Proactive Assistance",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzI0YmJaOHNIT0UyOUpZaWRxb2ZndWYteDBhS0V1TlYxbC1ub1Fmbmo3MDJKNl9kZmpnRndiQTJ2MjhPWmNhR05WRjFFNmRLQjJOeHZpdG8zQVV5WWNPNDBHQ1dSNnE0aTI0YXJKTWFQSlFMb2E2a2pOQzFhMWxNUVpMOHcxTUczNkxpZWNmUU9WSF9zVjFuMw?oc=5",
+"src": "Small Business Trends",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T18:29+09:00"
+},
+{
+"t": "Google launches Gemini AI agent to handle emails and everyday tasks",
+"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTzkxTk1sLUlVampIcmpYSFU4eXE2c25FdXFnVnQtdXc1dnc0Y3AtRTRkQmVRSTRUNVg2OXJMX1U2dThMNkE5NUFoUlhmbE5rWnllQTVIQUgtejFtYnhmMkJaWlhBT3pHRE54SFZzc3JidjljdWN1Tm5sSW95a01yTFZhSmxVdnltUS16M0QtQlJZQ2R4U2NUZ0tEWUM0c1VlVjZ0dzQ5RQ?oc=5",
+"src": "联合早报",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T18:22+09:00"
+},
+{
 "t": "AI 반도체 기판 시장 정조준…LG이노텍, 국내·베트남에 3조원 투자",
 "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GSTZxT2gyLWVzazl0eDRnTHJxTHpZVDlHZXZlWnBEQnZ0ODgxRUN2eFFIMUpzdklSTTh4NU95V0I2QmFOQWhIS3gyZHRUbVNFOE8yamkzOFM5ai1ReVNZOFFPZmpzRWpoODRIN19kWS1CSnpyYkHSAWZBVV95cUxOZ3ZFaXFWeEFCMzRMVXlMcnBTSEFKVmVJaVlFYnQ2Mm43cTlROEpfajM0eVJjc0RaeExhUGJtY291Tm9wbVQ2elNnR3NNWjM5dkZ0VnlQWmlDdWpIeGNONkxhYzEwbHc?oc=5",
 "src": "동아일보",
@@ -22,6 +918,14 @@
 "g": "국내",
 "q": "생성형 AI",
 "at": "2026-12-15T18:19+09:00"
+},
+{
+"t": "한국딥러닝, AI 에이전트 하반기 신규 수주액 4.6배 증가",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OYkZheS1pUThNdlFoNkxUOUZsQUtDQUJ4X2w1YW1oYmY2YWJrUjdmbjk5OGVyNU5malhsLWFHclotVnBscnU5eW5aZ1VQdw?oc=5",
+"src": "전자신문",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2026-12-15T18:18+09:00"
 },
 {
 "t": "인도 AI 2000억 달러 투자…K-반도체·로봇에 ‘기회의 문’",
@@ -53,6 +957,14 @@
 "src": "Adgully",
 "g": "해외",
 "q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T18:15+09:00"
+},
+{
+"t": "역사왜곡 대응, AI 시대까지 확장…국가유산청 전담팀 출범",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlSk5teWs5dHBfOUhRSlVzb05NS2M3aWlTZU5JZXlzcVlXRWx0Rnl0WC1HZjIycHl6bWF2VW9mWGRGZW1VNTM1NWY3SWdyQ25IZmZPNHBIT1E1ckZOWnY5Z0ZsM2tLRFl2ZGQ5Qm5R?oc=5",
+"src": "뉴스후플러스",
+"g": "국내",
+"q": "생성형 AI",
 "at": "2026-12-15T18:15+09:00"
 },
 {
@@ -128,6 +1040,14 @@
 "at": "2026-12-15T18:06+09:00"
 },
 {
+"t": "LG이노텍, 반도체기판에 역대 최대 3조 투자",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pNDliak9KUkFybVQtdTY2dFA5S2pZNl93Uk5FSnBjeEI5NE9WbFozT3YxNnQ5NDRJZEk0SzROYUszWUxiSURvYXJrWlU1OUx4QjQ4N19ZQjIzQQ?oc=5",
+"src": "한국경제",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T18:06+09:00"
+},
+{
 "t": "딥서치, AI 금융 서비스 ‘금융 코치 DIO’ 출시…금융 데이터 무료 개방",
 "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwUFV2QUlwZlRaT0ozU3N5eXB6bE5BcTRzRG5rQ2JmajFBa2ZSMVhTMGxpUnZRS0pKNllsbzRXTHVmb1REclBqS3M4M1AzRS1YN29Uakc1T3JWaHVIZGVrWWNaQk9QeUszcHZOYmItbTRHYWRPMHQ0UQ?oc=5",
 "src": "로이슈",
@@ -147,6 +1067,14 @@
 "t": "서남권 AI·반도체 거점대학!",
 "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wQ0duX1A2eTduWEJkdEZWOG9iNmd5VHJDNjdqRUNvaVY3X0dnWUk5emZxajVmUC0xcUQ4QnhlSFdKZ3A0QWQ2NG9YZHhwaUZwMl9IcVhRanlXUG9iek02ajA3QUV6RVlwU0E?oc=5",
 "src": "한겨레",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T18:03+09:00"
+},
+{
+"t": "엔비디아, 중국용 AI 반도체 4종 출하 중단…중국 자립 앞당기나",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2UHZlYU4teGhkMUVJZTdFTEJkMG5KbzdJSDdndmJIa29VbG51b1RVUEtkRWdnVzROR0tMemN2Wl9EMEd2a0F6d0tMWHJfMUJQVUYxb1RHakNxODlxRlYzOUN3UVc5ZEM5b0NJWDd30gFyQVVfeXFMT21UdndrNDBaM21QdXNvOTlmVHN1QkQtN21wbHlZVWVhU1prVDhVcFIxWFRBWVpNWklhQldhQmlnaDVROVM5X1k5TkdVZm1Peno1SF9zVE1BSjhPNEw4bkR2c0FUall0ejMyVG9TMk82Ny1n?oc=5",
+"src": "시선뉴스",
 "g": "국내",
 "q": "AI 반도체",
 "at": "2026-12-15T18:03+09:00"
@@ -208,11 +1136,27 @@
 "at": "2026-12-15T17:52+09:00"
 },
 {
+"t": "伊코마우, 배터리 제조·사내 물류 등에 산업용 AI 선제적 적용",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OXzJyS1JhLTRCZ1NDS1pzM3BRWDhvd2dpdFdOb0dQWlVaSFgxeFR6MkJNWGxYTk4zb1AyREUweVQxRkhxQ3VxMm5xME9VcHhmbGc3T0NQQnE1RnhsWkxvS2l0d2VVZEpSa0ZpYg?oc=5",
+"src": "로봇신문",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2026-12-15T17:51+09:00"
+},
+{
 "t": "부평구, 직원 대상 인공지능(AI) 활용 역량 강화 교육 실시",
 "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nWEcySk9LbzFSUHA1WFZtSVdLSzY5bWlLSXotLWlaWldqWlFWMy1nRGdQRnQyazZBWml3Rko5VnRzeW13MHRENUc4bnFWNDlqbXc4NmllZWhqRUU?oc=5",
 "src": "한국소통투데이",
 "g": "국내",
 "q": "생성형 AI",
+"at": "2026-12-15T17:50+09:00"
+},
+{
+"t": "전화·카톡으로 KTX 예매까지 척척…정부 지원 ‘모두의 AI’ 정식 출시",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15WGVOcXFaSkFtN0FWVmJTQmZOT01ydDZBSkk0UzFydFRtZzFHbTZiaW9WemFBaEN3eGlVLTA4ZTJjSHdUaS1lVV9NNU96bU1sUnRGSnFn?oc=5",
+"src": "뉴스21 통신",
+"g": "국내",
+"q": "AI 서비스 출시",
 "at": "2026-12-15T17:50+09:00"
 },
 {
@@ -264,12 +1208,28 @@
 "at": "2026-12-15T17:41+09:00"
 },
 {
+"t": "구글도 AI 비서 대전 합류…‘제미나이 에이전트’ 韓 출시",
+"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82QmprY2ZmS2dYdk0xQlpReEM0RFVUWlR2OUtXWk41X3U0bFpqOHBIOGZxU1hlMmNMU1Z0aEJkTzZnQ3VwclNFWl9oYktJTW53R3fSAVNBVV95cUxNLWVXa0hPNk50cGpOdzJBZmp1ZUMwWXFXV1ptQWU1RUhhb3N0WGRmV0JCMFUwYzN3Ul9JdVlEODUwZUJfMGZ0UE5FTVJyb0R4bkdVdw?oc=5",
+"src": "서울경제",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2026-12-15T17:41+09:00"
+},
+{
 "t": "LG이노텍, 반도체 기판에 3조원 투자 … AI 가속기·서버 시장 공략",
 "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IWnVNSWRpNEk0YWRYenc4aTFKQ3E3Y3JXUFJFdjlGTVFhYU50ekFTQy1WOXdVbjJMWHJSUkw5Wl9SYnZBSXdxaE0xaU0tQWh4d3JrQ2pFRW5XZllDaF9iQ2FYYjM4b2tiVlR2anpMOXdLWnJqSWdpMi1HRdIBgAFBVV95cUxNaGFzWllMd3BJVzZ5RVA3cFZ3aFV6TTlaODZaSzZKSVIyTmI2ZVBxRU96SVRkS2t5QU95OXp6OGV1Wlk0UFBDWkZEaEkzRU1SN19lRi1hWjYxOTMtVTMyWGJzSFlLMFZxWW1LbEVwd0pDckdlMF9JODVpNTZVbEJPTQ?oc=5",
 "src": "뉴데일리 경제",
 "g": "국내",
 "q": "AI 반도체",
 "at": "2026-12-15T17:40+09:00"
+},
+{
+"t": "AI 체육 수업부터 학교스포츠클럽까지…경남 학교 사례 공유",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3ak1ZOGhuWC1tZ0FtVU5STnlMR1h1MkpMWHpaTmFJWUhiRE80SUxOSWpNdnhSb1IwNDVGWFNWeE5hajlLRmpqN0d5aDBEWWJ4SW5PejZnenVKWGN4MDRxUGEzVGNqcmly0gFsQVVfeXFMTWdQR2lvX1lpRzlYMlYtQmdCTEpsaURCakpVVkIxd0VFcGxGTEE3Z0hpZ08tV2oyMVB6eGFlSnROTGRxTXctcTE5T0tiOUs1X25ZNkxoNzc5RHQ0UWNVY0cyT2xWQ0N6d2lmV0hP?oc=5",
+"src": "직썰",
+"g": "국내",
+"q": "인공지능 활용 사례",
+"at": "2026-12-15T17:38+09:00"
 },
 {
 "t": "산단공, ‘AX 테크데이’ 개최…내년 엣지 AIDC 2곳·5G 특화망 3곳 이상 추가 구축",
@@ -285,6 +1245,14 @@
 "src": "뉴스토마토",
 "g": "국내",
 "q": "AI 반도체",
+"at": "2026-12-15T17:37+09:00"
+},
+{
+"t": "AI 에이전트를 위한 메타의 아스트릭스",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93NUtheXVxaUg3UVRIeFJDaFZoWjVoSmJHZzZDaUZ1WGJpRTlaMy1lQl9TYWNGNjh6UkVhSTI1WjAzcDZJWEw0SHdhbUZkQQ?oc=5",
+"src": "브런치",
+"g": "국내",
+"q": "AI 에이전트",
 "at": "2026-12-15T17:37+09:00"
 },
 {
@@ -416,6 +1384,22 @@
 "at": "2026-12-15T17:21+09:00"
 },
 {
+"t": "엔비디아 AI 칩 외상 공급…아마존 대금 지급 기한 최장 364일",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91SUliUm1vazQzdkdwc1VkbzhYa0I5T28xaEhVOU1KMnBxUWRLdFdTQ24wVWdsdnFLc1g1N1dIVlg3T2NNTHNHazBVY0I4TlNwM2E2N1Vkc1RxcEdwcE9HLTVQX2U5WURGVTI2aXRpSQ?oc=5",
+"src": "전남일보|진일보",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T17:21+09:00"
+},
+{
+"t": "AI 반도체 투자에 장비 시장도 초호황…올해 35% 성장 전망",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE94Ui1vT1JJSmRvenJ1MWF1bWFDdmRfSUhudlZpZVZWSEtyS0VSLXpkRngteHg4cE5QVGZfcXgtbGZMdzFRWXdRUFFtT2FfZzByZGl0NjlYOXF3d3piUWJ1YV9yd2R3UHhReUxEUXlVc2VPQQ?oc=5",
+"src": "중앙이코노미뉴스",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T17:20+09:00"
+},
+{
 "t": "포스코DX, 그룹서 검증한 AI 기술로 건설업 AX 시장 공략",
 "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4WHhHX3oyQWNCU1dTY2hBYXFJN2xfdmNsTm5PTHh6V0JGQlNYU2RIOEFqNXJsWllkSVMtWnBkeEZCNE5ZNW5kOWM3UDNwLVpoSjZjcmFvZ3VqU1cza1FzZzlwSzN5ZzhSMDY4MFBzc20?oc=5",
 "src": "비즈트리뷴",
@@ -429,6 +1413,14 @@
 "src": "스페셜타임스",
 "g": "국내",
 "q": "AI 서비스 출시",
+"at": "2026-12-15T17:19+09:00"
+},
+{
+"t": "GPU에 ASIC까지 가세…반도체 핵심 기판 공급난 2028년까지 간다",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XZkN5QjUzdy0zRkMtVnJ1Z0FhcmtuY0pRNFFSeGxqbVhONGZ6MWlmV3c5Tkp5TlhuSUlGVC10amJnd3drZElFLVhlT0FRLVBsYTM2UjltUzZpbEpsUzhRSXNOX2Z6c18tRDhfZtIBckFVX3lxTE5HYWEyQ28yd00zNzdlVy1yRGc2emxFVzhDQTFXRVRpTjdIRXZyWjc3VFBJVzFPOVhjemJqekVLWUU4eXVkY2l3UUFEZjdacmk1X1FNdjJkZDY0cDNZYzFlRUZkMU5OSVRSXzBJdWFrMzg5dw?oc=5",
+"src": "머니투데이",
+"g": "국내",
+"q": "AI 반도체",
 "at": "2026-12-15T17:19+09:00"
 },
 {
@@ -488,6 +1480,14 @@
 "at": "2026-12-15T17:14+09:00"
 },
 {
+"t": "LG이노텍, 반도체 기판에 3조원 투자…AI 반도체 시장 공략 가속",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jSXc1WUViZkoyMG9MWm9VblR2NHN2LWhERVQtWl81TDRhOGgxbW5aWmpEMFJJSHVzWWtHamY4d2haaGRYNWU2M3VQd3dPRnJPLUtfdkZpODZ5eEhDZ2xhZ2ZwT05CMVRsM0xHZjg4OVo0U3fSAXdBVV95cUxNY1h1VkRuY2NXTlpoaEVJdEhDclB3bHNXbXMtMDFQOUt0OTduWW9INUxFeXpmZlU2Q01BU0ItUXg5M3NJajhCYURSRE9BdmFlN01wR1I5XzA4NmZzZ1ptTmt3NUNldF91ZF9Jcy1vSEhpY2dNRTdkSQ?oc=5",
+"src": "핀포인트뉴스",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T17:14+09:00"
+},
+{
 "t": "경기도의회 민주당, 생성형 AI 활용 의정역량 강화",
 "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YcjkybkZQbk51ZEZOenFpcFZjcXFIM0sxc0ZoZjgtTHJwU2VSSzNsMXA0b21wMTZiS0hCN0xUc3duTWQwVUZmTnQ3R2dJLXB0X3JWRndYbXZxUW94c2JTVzJONFNCVjNLYUFaR1J3?oc=5",
 "src": "전국매일신문",
@@ -520,6 +1520,14 @@
 "at": "2026-12-15T17:10+09:00"
 },
 {
+"t": "이노스페이스원, AI 에이전트 탑재한 이북리더기 ‘주피터(JUPITER)’ 와디즈 선공개",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3blR6eDUwLVNqLVhHT1RQdDRGYjFYMkxxa2w1RHlkSDlFNzNoa1hDT2RVTkozZUtFOVZfU01yaV81T3pGTEJYbHc2SlNXRl9RUF9DRURR?oc=5",
+"src": "피앤피뉴스",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2026-12-15T17:10+09:00"
+},
+{
 "t": "LG이노텍, 3조원 들여 AI 반도체 기판 키운다…국내·베트남 쌍끌이 투자",
 "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMkJpTGgtOFVxVnZycWNxVXZ3cVF6VFhSTm9Idk10ZlRpWjN0czBZRVJjZUt3M1ZseVVZdjNidXYwdHJOQnFMQngyZ0lFaGRTRjhmSlFrQUlFcUlKbGtpUzd4SVB2d0lrcGFEd3JweGdVU1RFenhJVWpPeG9IY2d4Vk1B0gGWAUFVX3lxTFB1UEp1a2ZXTi10RjA0X0VzLWNGa25yNFBLZWJITUxDb3k4STRaX2J3V3JlNENJOVJUUTJkT2M1ZThYTWItMU5sMVNocklkZTF5VHFXQ09tNVByTFNyc0FhcER2SVhIaFdPYlRiNjJnWmpuN1BVZXNVbkx1SzdxdVphUWRQQ2JfU19XdDNENXNBSWZ5YUxLdw?oc=5",
 "src": "Chosunbiz",
@@ -544,11 +1552,51 @@
 "at": "2026-12-15T17:06+09:00"
 },
 {
+"t": "용인특례시의회, 생성형 AI로 의정활동 혁신 모색…업무 자동화부터 정보보호까지",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mLTI3aTdnaEE4RkxoWVJWckdNb2h0cXM3U1VWcnhwVnRELWJTdEtpZjJnbHUzY3ZCM09CT3JBU19Sc1NtZDBwMHhBYkpvZXhEel93ME11bEhINzVfUlJvZTJnZDJrS0tt0gFrQVVfeXFMTm1janBMUTU2SUlaaHZNV1FpWG1iM0xUQUdGX0QxYkl5OThzWUxhWXFWN201TUptR1NXb3IxSmc2enowS0tYOFNkVHFtRmpabVNMRUl3Zl8tdmtqdTBkdTlqWVVaVWVHNkJjR28?oc=5",
+"src": "서울매일신문",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2026-12-15T17:05+09:00"
+},
+{
+"t": "전북 바이오산업, AI 기술로 성장동력 찾는다…기업 간 협력 본격 모색!",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sZmJmVnl6MldheFU5Qkd2dXRNd2ExeEVldkt1dGlOSHBrVDNWc3ZFaktVQUhiYlQ5SHFfeTQtcEs0VXVPX0s3d2VUVFFDS0NPR19MVmpiUkx5Sy1iV0I1WWo1cw?oc=5",
+"src": "전북소비자저널",
+"g": "국내",
+"q": "인공지능 활용 사례",
+"at": "2026-12-15T17:05+09:00"
+},
+{
+"t": "[속보] LG이노텍, 반도체 기판에 3조 베팅…AI 가속기 시장 정조준",
+"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tZy1mMEVKODFEdXJsWXE5WjVNWFZPLU83SXpzeU9aSjJpZjlnekFNYXJkV3pIbTliZFVaYzEzY3prY0JLbEM2bWluY1dJb21vRkHSAVNBVV95cUxOdWVCeUxub0FkWURKMmZ1c0JCSHVEdkROMWp0bGh5UWUzckM4YS16aTFMMm5UM3FrZXFJUkZTLTJXTHNuem1mRHZySFVLTC1vdHZncw?oc=5",
+"src": "서울경제",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T17:05+09:00"
+},
+{
+"t": "엔비디아, 아마존·메타에 수백억달러 외상 판매…AI 반도체 시장 지배력 방어",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE52Y3ZDUm16RGFtMjZJZTVPLVowelo0dHpVTE5yNnFJdlJlT0R3QVBnQTNrLTNYYlE2dXVxNkpyalpvcGE4NTE3bERsTlhfNEJ0SVlqd08yQnhVTDFVdUNNRlp0TUNxdU92b24xcHFDZU9PZw?oc=5",
+"src": "중앙이코노미뉴스",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T17:05+09:00"
+},
+{
 "t": "인공지능 비서 ‘모두의 AI’ 서비스 시작…이 대통령 “국민 소중한 경험 나누며 유능한 AI로 키워야”",
 "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPTkdLS3NsbnhhZlduWnIzTVNCeHAwVnNqbU1MVDBGSS1RTktlR2pENnBuOHFRaXB3QnRkV2l0ZndlWGNsbXVHNlN4Uk1ldDJiYWljdWxhZ3dEREJULUw2QnZWaFZ3Uk41?oc=5",
 "src": "강원도민일보",
 "g": "국내",
 "q": "AI 서비스 출시",
+"at": "2026-12-15T17:04+09:00"
+},
+{
+"t": "LG이노텍, 반도체 기판에 3조 투자…AI 시장 공략 가속",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBSnAwdXI1ZEdpZk0wU2lSSWpybHAxQ3JZYzFpQW1iX2JmSG9GZUdlYjN1VXBWOGJBWEVJY09MR2F4QWRSSlpLVVVocldpMFVTSGF5Wl9yTTNTWnZxNS1wWTlJdVU?oc=5",
+"src": "서울경제TV",
+"g": "국내",
+"q": "AI 반도체",
 "at": "2026-12-15T17:04+09:00"
 },
 {
@@ -600,11 +1648,35 @@
 "at": "2026-12-15T17:00+09:00"
 },
 {
+"t": "충남도, AI 행정혁신 앞장…행안부 장관상",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BekJMY0lSbUYyWThkeXA1ZDg1V0tSeEpwYko5eUtuNzYwd21melZwNllqNjRLMHBQbjVtTXdudW9iV2RON2h1VVFXSXliaElhRnRsNENjR0RPU2EzMjZyZDEzeEwtYUNxVGt5QtIBb0FVX3lxTE1va0sxcFZpS2hwbXU3Z1NqRXlmeUhFUlpHeXppOVcxaWlYYmxaWng1SVF5R2JUd0Q0RndKdnVwaHU2RTA5WUJ1VWowV0xJMTVVcUItamZGTldFcGFlMGI4REFnbFpkRTZjYkl2b1k4VQ?oc=5",
+"src": "뉴스세상",
+"g": "국내",
+"q": "인공지능 활용 사례",
+"at": "2026-12-15T17:00+09:00"
+},
+{
 "t": "“공공 AI, 국산 반도체로 돌려야…국가 AI 주도권 확보의 출발점”",
 "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5wbWM1WGxfTmF5RmlFV1JiX002SWt1RlM4Q3hXd2lPMUJjN0t4YzhrRkM3b1JYNFUwZ01LVGtuX3IyOEVhNmc?oc=5",
 "src": "매일경제",
 "g": "국내",
 "q": "AI 반도체",
+"at": "2026-12-15T16:58+09:00"
+},
+{
+"t": "모두의 AI 15일 정식 출시, 일상 업무 지원…모두의 AI 카카오 등 3사 참여 : 사회",
+"u": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4tMjBOT1JkNDNrcXc4SWY4ek5tc1JvUm82T0VSaVZzSDB3ejBrTlJ3VG9pZXJtckFVWlltV2pOU092UDQ?oc=5",
+"src": "veritas.kr",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2026-12-15T16:58+09:00"
+},
+{
+"t": "KT, 생활밀착형 AI ‘이음큐브’ 출시…TV·전화로 AI 대중화 나선다",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDeU5kb3Nqc3l1UVZMamVuOGR6ekpiR1RvYVhoUndGcU9nY2g3RHdsTG5weXEyT1lwLVBKS1NpeGUtZk9Zcml4LUxOUzkxVmZuaXljeE5TLWFGSks3TV9hQmlTZmg?oc=5",
+"src": "데이터뉴스",
+"g": "국내",
+"q": "AI 서비스 출시",
 "at": "2026-12-15T16:58+09:00"
 },
 {
@@ -614,6 +1686,30 @@
 "g": "국내",
 "q": "생성형 AI",
 "at": "2026-12-15T16:56+09:00"
+},
+{
+"t": "전 국민 무료 AI 서비스 ‘모두의 AI’ 출시: 개념부터 서비스별 비교·반응까지 총정리 🤖",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nX0dmQ0RZS0M3bHlEU0tTU3Bjc0Z5dndKNnh1TjB2MHVJTVFWekRZMEJSa3NaZ3ZwRFZ5cE5JZXZNaWJZd0pabVo1VzNlaXBaYl9n?oc=5",
+"src": "뉴닉",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2026-12-15T16:55+09:00"
+},
+{
+"t": "베일 벗은 ‘모두의 AI’, 쉬워진 접근·실행 기능 아직 제한적",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95YnNsVlZ5TmxMUEtfSEhhTjN4VmtJODZhbENZMkh6NXhRUEFEbHZFTld6VVlJazNKQlFXM2hscjZOa1lpQ2RqVGFzSWVzS2tkUEo5TDJCZFl5ZEprUmNiQTNlMlRIc0I4?oc=5",
+"src": "아이티데일리",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2026-12-15T16:55+09:00"
+},
+{
+"t": "Google To Rent Oracle GPU Clusters For Gemini Demand",
+"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQekh1YzFwcTBoWFZLdnJ6N3NoLUxsY2hvVWdBMW1Zd0NPaWR4NlJUekNpcDl4Xzl3VjE0UEo5Z19EVWRCUUtIcnY4NlpsRDRiZngzRnVUdURPYk1NMDJINUVDN1VCMXAwTUxuV1pLZm9FRzhfeXl3a1VZcHg3eDNKWWw4Vk5sQ0hIa2VpOFpUVzY?oc=5",
+"src": "Dataconomy",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T16:55+09:00"
 },
 {
 "t": "논산시-건양대, 재직자 AI 교육 2차 실시… 방산기업으로 확대 검토",
@@ -648,6 +1744,14 @@
 "at": "2026-12-15T16:51+09:00"
 },
 {
+"t": "대전시, 생성형 AI 활용 통계서비스 첫선… 시민 정보 접근성 높인다",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5keUFhaGdxY1g4Z09OMDNhZ1FMWnA0emwzWHJSTFR3OEx2eG9EYWV6bVpjRzB0eU9EckxoMXBiQ252cTcyLWFDN05ETngtQzhscEhSOGJvX3N3bmV4TVE2cjhsRXJZMVdhdjdIcQ?oc=5",
+"src": "충청도민일보",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2026-12-15T16:51+09:00"
+},
+{
 "t": "AI 에이전트 경쟁에…플랫폼 '합종연횡' 본격화",
 "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uTjZZZnh4YWwzSHJRRzc2alY2cFptWk9qeHJQTmI0TnQwb244N2F3eVhQaDY2ZmlhLVdKUUJKc3hibVdWVUhqY0xnWXlBM2VDcU1BV0pBTGl0YVpmaVNsbg?oc=5",
 "src": "뉴스토마토",
@@ -661,6 +1765,14 @@
 "src": "아이뉴스24",
 "g": "국내",
 "q": "AI 에이전트",
+"at": "2026-12-15T16:49+09:00"
+},
+{
+"t": "대전시, 2026년 청년통계 공표…생성형 AI 활용 통계 서비스 도입",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tUEcyWU1icDRSQm1lUzhpZXpwSXNpSzB0dUZzbXE3bk5LYzJNMHFZRjJkT0c4aXpKSWJkZGRtbkdITUV4V0tOaHY4SVQ0MldDUlZmOERR?oc=5",
+"src": "뉴스21 통신",
+"g": "국내",
+"q": "생성형 AI",
 "at": "2026-12-15T16:49+09:00"
 },
 {
@@ -688,6 +1800,14 @@
 "at": "2026-12-15T16:46+09:00"
 },
 {
+"t": "Google Launches Gemini Agent With App Access And Shopping Tools",
+"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWHR0QTR5WlpYeEhZY0xjcTE1Ri00bTFCc1d2eDNVbmp4VENVNGdVLUpOQXdYb0tVb2FNbHNBMWNLaVpsQWdidUIyV193cEwxTHk0RXJrZ0NPUlpaekJWRTQ0T2FCRmVzRUdnNTBpWTg2eVBKVHhRUm43R0pBVlNzeUY2XzQzejNrS2t2RWdnNkxLdFhqRzZN?oc=5",
+"src": "Dataconomy",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2026-12-15T16:46+09:00"
+},
+{
 "t": "모두의 AI 3종 15일 출시, 호평 속 오류·답변 제한 논란도",
 "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3dGckZwVmZXUll3OWpGZzVFQVAtNjNCVnRZc2FTbTY0ZVU5RDJma2VqekVLeXdTeFlXZ3NxbGVXcW84bmJfQWdLT2xEZEVvNnN4MkxVZjRPcElTZk5BVGtxMmY2WWxyMG85U2NDZXBhcG9acTlhQlZPdkUzZW9fZg?oc=5",
 "src": "네이버 프리미엄콘텐츠",
@@ -710,6 +1830,22 @@
 "g": "국내",
 "q": "AI 서비스 출시",
 "at": "2026-12-15T16:42+09:00"
+},
+{
+"t": "‘모두의 AI’ 출시 첫날부터 접속 장애...답변 오류·검색 제한 잇따라",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UZGU0bDdXVDFjTEtBZVVsOTZtakliYUJWT2dCaTBBaGJ3YWRYQWZiYmEzOG5seU1fQ2p2LWdZY1V6Umdick11ZldhM0JESjJBdjA2NzlDSVA4ZmNkUkhzNHZBYlE3NTg?oc=5",
+"src": "M이코노미뉴스",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2026-12-15T16:42+09:00"
+},
+{
+"t": "[특징주] ‘모두의 AI’ 전격 개시에 AI에이전트주 동반 급등…폴라리스AI 13.9%↑",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGQzloNVRUVE9DSWpZUEVZMHQtTW1NQVk0YUxYMGotWWY3eURkcERhaGlJbWZIN0VwR1RzdUNHSWRMdGdHWVN0V3FqSEduY2oxVWFkaUFzQzB2UXBncnhrMVlQc2pnT3BpMUE?oc=5",
+"src": "https://www.moneystorm.kr/",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2026-12-15T16:41+09:00"
 },
 {
 "t": "영국, 메타에 '왓츠앱 내 경쟁 AI 에이전트 차단 금지' 임시 명령",
@@ -768,6 +1904,14 @@
 "at": "2026-12-15T16:35+09:00"
 },
 {
+"t": "GraceX secures €7 million funding round for private AI start-up",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcDQ5a0RGcG0yQ1ZfUGtUbDU1WTc1clJ0STNPRGxLcEVRVEFlSFFILVZPSVVjdHZodGdWeDJzQXhqRXBaZlFVS0Q0LXpiVk1iUkZmT0ljblBTSFByQjBQZERfMTlESUptVHE3Z0xwZ3BXMjZBM0Q2a3hILWpuWnQ4X1JSZEFDT05XaE5RTEFVSlJyTm9GVUhlMVRHMzRvUm4xZTJwVU1CQm8?oc=5",
+"src": "Startupbusiness.it",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2026-12-15T16:35+09:00"
+},
+{
 "t": "연세대 국어국문학과, 대학원생 81.3% “생성형 AI 활용 지침 필요하다”",
 "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BTjFOcnpKSWZ0VGF3ZXQ4M2JNcFhVSllvZVI0VzMtc21aOFU5djZ0QmhxemJNekdPZGxNN1N3eU1XMGlWeExmby1OSlBFdXk3bzJZMERCWW81SFV4UTdlMDFkaFZYZVdPczJJTQ?oc=5",
 "src": "대학지성 In&Out",
@@ -819,6 +1963,14 @@
 "t": "SK하이닉스, 日 반도체 후공정 공장 신설 추진설…“확정된 사항 없어”",
 "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MV0w3bFJhZUl5RW11VWNfVHl3TERpSTBBRl9WN2VJNzVPbEhCa0N5dGUtN2RUQlZ1RXk2TkYxRjBYQWdvdm51Ny1GMFRCdFlpUjhPbXQ1Rm5WVkpMU1RhQ1hIOVFHVXRE?oc=5",
 "src": "CEO스코어데일리",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T16:31+09:00"
+},
+{
+"t": "반도체·반도체장비 | 중국 메모리 증설 제약, AI 투자 지속성은 자금조달이 관건",
+"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnlzanlrQWVEQklxRlkxWUxienk3WGVEaXYtSUZsdGVyLVRaR0VHeEtwQkVuS0ctNWkyTC00b2xicktJMFRTSDZHaVo2eEhLdWo5dWlmdl9uTGdYR0NpUEV3elF3bEFBbjlkRmd0RlpxVFYxeVFlZHYyWVFiNWtrQWVKVDE1dENG?oc=5",
+"src": "네이버 프리미엄콘텐츠",
 "g": "국내",
 "q": "AI 반도체",
 "at": "2026-12-15T16:31+09:00"
@@ -888,6 +2040,14 @@
 "at": "2026-12-15T16:23+09:00"
 },
 {
+"t": "BC카드, 생성형 AI 접목 금융 데이터 플랫폼 고도화 공로로 부총리 겸 과기정통부 장관 표창",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zNVZ4RTJiZWZuVkY1bTlqazhIZVdpMENzX2xkVVk4V01ZYjRuam1LemZ0OUdNY3RveU41dnFpODMwVnAtZkFvVE41ZU54bGlmaXJ4MW44NmZMMm5GSHFmXzItcmxjVEtUakc4?oc=5",
+"src": "퍼블릭뉴스통신",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2026-12-15T16:23+09:00"
+},
+{
 "t": "제논, 한국가스공사 23억원 규모 AI 후속사업 수주",
 "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GdmZ3ZFl4dXZnTW40Y3c4UXhLVHBGZVpwQnhrN2pvRkNCY09OenRvaVRNTE1JQ1cyY1F3Vmg5X0pvQ0pUVkphNmxGLVJGQzgtUFFybHpVc3hyTXRwR2laNUJR?oc=5",
 "src": "디지털데일리",
@@ -901,6 +2061,14 @@
 "src": "스페셜타임스",
 "g": "국내",
 "q": "AI 에이전트",
+"at": "2026-12-15T16:22+09:00"
+},
+{
+"t": "제논, 가스공사 23억 후속사업 수주…업무형 AI 확장",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yRl9MQXAtRjVwcWdfRTlGWE1PQkdSRjJKZWEtR2FQZG95RVRmc0JGcmNuOHNyX1R3V2p1MnVPSkdsZXo3U2o1NGlxeDQxYjh3R2RobDFxWVNNcjFMeGtjamRCdHY4MVhS0gFsQVVfeXFMTndRODREdzRPd1FfbDdKdnVwOWswYlJYZ3lZeEpoWFJVclpTNDNFTUJpb1YyQUNkME1RVzUxM0NxQ3hGUFM4eU1KaEFlVXNzNUduYVphcDd5RlVTREJGUXJwdmJkcXpJZHZQTUZh?oc=5",
+"src": "정보통신신문",
+"g": "국내",
+"q": "생성형 AI",
 "at": "2026-12-15T16:22+09:00"
 },
 {
@@ -984,6 +2152,14 @@
 "at": "2026-12-15T16:16+09:00"
 },
 {
+"t": "인터넷은행 출범 10년 앞두고…AI 에이전트로 금융 혁신 2막 연다",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51US10c2x0blYzUjZXRjQ3X1podmw4RGZSdWZnc0U5bENXeGk0RVZEcm5MYkxOOFBQcEduUlplM1JGYlBvcFdKaURjZmV6OUI0ZlBfbWRSbEFqTW1NN2pDeGlydTFHZHpRQkZj?oc=5",
+"src": "라이센스뉴스",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2026-12-15T16:13+09:00"
+},
+{
 "t": "NIA, 공공 SaaS 우수기업 선정…로민·솔빛시스템 수상",
 "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RLVp5S3VLc1o0cVZhdGhhMDJCWGV1MnlwMXI1clhyTV9hamZfUk9uWnNQQXp3UEZ0S3NJMk0ySjNPMkl2eXg1QVl1N1RucEU1azh0RmV3?oc=5",
 "src": "지디넷코리아",
@@ -1016,9 +2192,33 @@
 "at": "2026-12-15T16:05+09:00"
 },
 {
+"t": "“문턱은 낮췄는데 속도는 답답” 모두의 AI 첫날 체험기",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SaXBoc3I4bDdlU2MyTTlzQUNXYlFlNkZaRGM4eUZCZ05ZNnJ6cWJQNU1YV0FXVHBmN1I1RUVEaTBSeURQbjVDWXQ1bXlpTGpKcVhrbloyT2RfMkwyVzdmOVpsZGFsQmRjOFE?oc=5",
+"src": "비즈한국",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2026-12-15T16:05+09:00"
+},
+{
+"t": "Y Combinator-Backed Kara Raises $8.2 Million to Develop Diamond-Based Semiconductor Technology",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS2JXcGlzMW40ZUx5cDVYdDhFWWNHemcyU1NPMmEwNDEtcXJheUI1NXZnbjlTRWoyMjF3NVBacmtCakMzXy1obElUaE9FS09INWNYcEF3RE5vTnl4bkYyblVJN2tyVVNkbGZDN3pSSW9qNDFTeE96R01iMEtYdHE1c0E2Q1JYWG15S3VsbDJLR254Mm8zaGJuVUNqaDF1Nng2YVE?oc=5",
+"src": "https://ascendants.in/",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2026-12-15T16:04+09:00"
+},
+{
 "t": "트럼프 \"난 자유시장주의자\"…대중 반도체 수출 허용에 무게",
 "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpUHJsazNqVTJjZFYyN0hSTmVXaFhqc2JXUlRSSFFXWmhBMnBCSU00SWZKRGZGdjNCay1CMGFBV1RDQ25lM3N4WXVaekd2Q01WanhlWG1tejVsNHJITjVKUW93bDhzUFdk0gFuQVVfeXFMTTB6QndINW5OdjhETmMzSW16MGw4Si1RQWhrckRvMFRuYWZnMnA3WmFLTTdub2Ffd3JPNkVPLXNheDNFZ3lUYnFtclFrUWZVSy1GcEY2NWZWNjJUeEMxRG8yOTZjakxQc1JJU0x4cmc?oc=5",
 "src": "머니투데이",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2026-12-15T16:03+09:00"
+},
+{
+"t": "리벨리온, 국산 AI 반도체 대규모 상용화 눈앞…공공 넘어 민간·해외 시장 공략",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBiNkFlTVNURzdtRFNjQkdNeWZKUmNiMTdUNlpRR3Z4NlNLaFBuLVp6ZVlVbnBKTmhwemxXU0cwT1ltTms3bXRxQTBfZ0FjdDJEbFlYMUFsRjFmX1I4YlFPdXA5cUtycWZBYm5qaEZYUmFaQQ?oc=5",
+"src": "중앙이코노미뉴스",
 "g": "국내",
 "q": "AI 반도체",
 "at": "2026-12-15T16:03+09:00"
@@ -1198,1205 +2398,5 @@
 "g": "국내",
 "q": "AI 반도체",
 "at": "2026-12-15T15:56+09:00"
-},
-{
-"t": "Itel to Preload Gemini on New Smartphones for Emerging Markets",
-"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLTFKeWQ2aGR6dWt6RlI3eHFJZUFhZzJMQ0xkZGNTdFZYVnJlQ1pxU2EzOHJzbDVKUlZ2SDJBeWdzaGpuaEJsQ0Z0T2w0dW5oamFEcDZnRTRvdWF6Y0JDaXdiNGx0bjBlbFpVd1lNVUFvZVBURTViSk9xTVVJR0FVb19velZPaDE3TXVCSQ?oc=5",
-"src": "Unite.AI",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2026-12-15T15:56+09:00"
-},
-{
-"t": "공대 입결 상위 64% ‘AI·반도체’…채용연계 학과 강세",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4bEQ1Qk9WQ1lrM0RrZEhuUS1UNlNtSnVVdEZ2SGQxSXZ4LVVUT1dYRHZtZEtFME9paUdrSHc0ZEVsY0FNbC1fQzc0MGRtYVhPT19IRVUwUEw2eFFsMjRudkVvTUotODZZbWc?oc=5",
-"src": "금강일보",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T15:51+09:00"
-},
-{
-"t": "Google Keep can auto-generate titles for your notes, but not for everyone just yet",
-"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpZXdJUGlzWWNiYzQ5WV96bmZJajFabWNDb1pKT21TZ200UkozWmpWbHZMZTZQWHNCOUlXWUcxR0FHd3p0LUlVUEp6M3JsSngtQnBodFFyZXpEU0ZvR0YyWHpSV3hQcG90eExSTTJ4cExQMXB0SEtDYg?oc=5",
-"src": "Android Authority",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2026-12-15T15:51+09:00"
-},
-{
-"t": "[특징주] '모두의AI' 참여사 주가 혼조 마감…AI에이전트주↑(종합)",
-"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00ZjhPaEVaWnNndGFFeEYyUnBMSzBmX0VFUnBTYVcydlNHa2IxRXV5RUJTanJIcnRoTG1Ia1hxMDdub3NvQTY1RTNmMm9SN0lKYlE?oc=5",
-"src": "매일경제 마켓",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T15:50+09:00"
-},
-{
-"t": "[더벨]S2W, ACSAC서 AI 시대 코드 워터마킹 논문 발표",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFQzUwTExkOFl4bUNzbFlMaXFmMjd0NHpudDY0NDFsMnh0WVpiM3lOSjZxWDhIZWNNRkkwSVNzd1JjWmswa01POG16R052Nm10c3BDU1pOUm8yVkRqYk1YVy04QjByV0k00gFuQVVfeXFMTXl3ZExtWWt3TVNtcmJheHo4Y2NwZlRCRlVuT3Y1dThqZ21jQTFYV1NRZGQtOGJHUEVvNEVsSzdMQ1Z0dS10d3hFN1U5MnFYbnA3d3diX1d1UHg3RlhjS25VN2RyUUVGXzI1b05QOGc?oc=5",
-"src": "머니투데이",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T15:50+09:00"
-},
-{
-"t": "무료 국산 AI 서비스 ‘모두의 AI’ 출시…해외 서비스에 도전",
-"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jMDU1VGVGdThuNW02RW11Y2I1MDlRdXRnUDY1LWtuNFpPWVBmTXZpakd3Z2FWTTl3Sk1ld3c3T20zVkV2cDFhaUZnSQ?oc=5",
-"src": "앱스토리",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T15:49+09:00"
-},
-{
-"t": "중국 바이트댄스 ‘AI 에이전트 스마트폰’ 출시 3개월 만에 기능 중단",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0UE9Rb3pHSkt2YTJzVloteTI0YUp3SjNGWG11d0lJQUNMN05yVFVMR05jMnMzMDVKR3h5VWQ2U1JOVGJSYjJMcDVBSkFYU2pyQXRycm9DR1JTa2JjSHluWXdYSFVMUGhwN1ZFNw?oc=5",
-"src": "한겨레",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T15:49+09:00"
-},
-{
-"t": "서울시립대, AI 에이전트로 '전국 AI 경진대회' 산업기술진흥원장상",
-"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CcnVZZ0hRMjNFeDFPLWkza2NKVF9fUVhsNThIWGV4S1JBMldacDVLOVpHVGw2eGVsSUlhTVQxVjEwN0xNWkthS3BJWG1yZmFUazN3eUJKaGNBNkNLdmtDdA?oc=5",
-"src": "아시아경제",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T15:48+09:00"
-},
-{
-"t": "에이전트 뱅크런부터 ‘고영향 AI’까지…규제·실증 테스트 판 다시 짠다",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lNEdLanhHN1FuX0JTMWdpSHRRWVF5SUlqUWk5eXdUZjNvVEVCMWpiOGFqdkVRWlptWjR6Sml1QXVVNk9GQ0tGZ29QdTBxT3NBNElyak53?oc=5",
-"src": "지디넷코리아",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T15:48+09:00"
-},
-{
-"t": "‘답변하는 AI’ 넘어 ‘일하는 AI’로 고도화… 제논, 한국가스공사 23억 후속사업 수주로 AX 협력 확대",
-"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80ZFhBUHdTcjZyWGVKWGlkX0ZuVnV3WUJRSjAxNXRrbm5PY1lEMTkydldMQTMtMGZvcXRRQmtjOF9JWlhyelJqeThUdF93ZVE?oc=5",
-"src": "데브타임즈",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T15:47+09:00"
-},
-{
-"t": "팬스타엔터프라이즈, 해운ㆍ조선ㆍ해양 중심 체질개선 더해 AI로 성장축 확대... ‘공급망 업무 AI 에이전트’ 상용화 선도",
-"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zVEVzRTA5Tm45bWp1TmkxeFRYb3RUQ2VMZDFfSVZYQnRabVFmdC04RWhodlJncnNBcGJva2FMY29kbG1jbEZVZnVTNk9xVkViRFB0OGFhZlA1QzRWa1FuRUdtRWVMODhBaWRSMkJQUDV1WWc?oc=5",
-"src": "쉬핑뉴스넷",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T15:47+09:00"
-},
-{
-"t": "한국자격증협회, 생성형AI활용능력전문가 자격증 무료 수강 지원",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45Q1hLT1FIOFo1Wk9hdU1QU29LQktQR1FPQUVwVFRGWWdMczlLeDJEWGRpMldnRUZCekh5VjVfQmZLRWY5bnFtbVh3cEpSUnpoRC1hS3NBdTRjeVRoUHVjaU56SVZYNGt0QTFqQ9IBcEFVX3lxTFBoOWtLYkpPRWZ3amNCZEljTUphSjNvN0xhUjZuamNiMWZVTnNBeS1NYmRudlEwWHJzZmFOWDJQWmx6SHJWbW9BSVBOZ3FGb0Frc2Q0d0V1czBxWXBNQm9HMHdobTlORTdhS1NwWkN2LUw?oc=5",
-"src": "이넷뉴스",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T15:46+09:00"
-},
-{
-"t": "김재섭 의원, AI 에이전트 개인정보 규제 완화 추진",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9peWZlMFROQkFaUXkwYWJxVXV1UkNWSENocS1vZ0Npb2dob3g4cFRwYjlyRFJ5Mlhxd2IxZzhjYkdVei1CakgwbzNmdUphTVZoeXhyZlFEbG1rVVhtaVZ6c3JQeTMyY295MTE3Ug?oc=5",
-"src": "서울동북신문",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T15:45+09:00"
-},
-{
-"t": "Gemini Agent Debuts Free With Google Pay Checkout; Launch Post Lists No Spending Cap",
-"u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSG02a28yR1lmR21wcTdUOUVHcjhWbzF5c1ZNczc4bGUtLW5wc19ybzBxSWlPd2VzS2ZtX01rSXdTUmZWUWtDV2wwUTdFMEJBT0thQTJFN25jRHZCb05vZUo5QzJsMS12cFYzaHBlbHltZGduQ0o2UlZzWWNxN3ExRDRudEdKTjJNS3E5aFE1QUVKTGh0WDJOZ3pHd0lJVXV5QnN5NzIyZ0lZenZaNFVKQ3hlSXJkbE9zSlN6Qmpvc0JIODQzWDdUb0pld2g0Zw?oc=5",
-"src": "Tech Times",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2026-12-15T15:45+09:00"
-},
-{
-"t": "'모두의 AI' 출시 첫날부터 삐걱…공공서비스 연계 괜찮을까",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KTUthYUs2cGRITXdUNHZBTTZ2T0FxSS1oaTdGaG9kNE1fcm1JQUxKZ2J6Wl9TeTBMY0I3QW45Sk5oRzdydmJ6Q3pnekN0RGM1ME5KYjl2bUNkWWlkQVFiVVNOZy0wdG53R3c?oc=5",
-"src": "www.hidomin.com",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T15:43+09:00"
-},
-{
-"t": "충남도, 119 신고부터 행정업무까지 ‘AI 혁신’…행안부 장관상",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UUHdQX2FINm1nWnRDeWpEUEl4X3BLb3BzWEgxU0kxaTZkLVlBUjZUYTlJclpOYVA4eGpwemo4eWk5emsxMm9VMVZ3MVJjaVpiS0xxRmtfcGNzc3FSdVExelo4V2J6SzI2?oc=5",
-"src": "녹색경제신문",
-"g": "국내",
-"q": "인공지능 활용 사례",
-"at": "2026-12-15T15:43+09:00"
-},
-{
-"t": "클라우드플레어, 11.5조 AI 컴퓨팅 계약...인터넷 인프라 기업까지 공급 확대",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EUDhMWlZjS0FlU1FSZzZ1RzdFUEcyUFpITlBsa0J3Y1NWeExaNk9RTzZMZTZMRDEyQTJsQkk0UDJwczVMd19PUWZpcXJSeEFfdENnY1ctNHJmZW9ib3VlS3UwQ0Vzby1DYVE?oc=5",
-"src": "AI타임스",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T15:41+09:00"
-},
-{
-"t": "전규열 \"AI시대, 고용 없는 성장 대응하려면 산업구조 개편해야\"",
-"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZQUMzTGExQUx2YmdjVjRuQnRVWWU0UXNGeFJuclRjRi1UZDhyVnJHaVBfR3VORzh3QmJDbHEtRm9xam9NQlpTa2lXcXRhNUgwT0tQT3gza1dnNkszRC1V?oc=5",
-"src": "뉴스1",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T15:40+09:00"
-},
-{
-"t": "“기차 예약해줘”…15일 출시한 ‘모두의 AI’ 직접 써봤더니",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ENFVvb2RRTDFRa3JkYVhldG5RdDN6TTNaUmhQd1ROcDJIX0ZZREtzQm5GMk5jUXowY0twVkJPWmdqLTFjTjhSNTItMkVjTmt3MUZ2X0NseWFHeEVHc19tZ2ZjaFdfaGVyN3c?oc=5",
-"src": "경남도민일보",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T15:40+09:00"
-},
-{
-"t": "KT, 생활 접점 4곳에 AI 연결…'이음큐브' 정식 출시",
-"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WMkRHNHhrdGZ2RWhydF9jQXdXRHBjc3VJZ0xjSXphMjcxWjdDYXFIUWtiVGhYVjJoYzFZUHpjX21iZW9pZ0ZQdDRUSzJhbmFEZzJSZEJ0bEphSjRwLVE?oc=5",
-"src": "뉴스투데이",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T15:39+09:00"
-},
-{
-"t": "구글 AI 비서, 한국서 무료 출시",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qSkhMb1Y0ek9KYWVtRUhRM0hmR2VZeElLVmNsamZtWHdHdU1fdDhFRTlkck43Z3hwb0tGNWJkeHhBd0QxMUFKdG1zV212NF9OMDcxSlZB?oc=5",
-"src": "매일경제",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T15:38+09:00"
-},
-{
-"t": "HPE AI 팩토리 업글...기업 AI 에이전트·데이터·토큰 비용 통제 지원",
-"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hLVpxc1FhcGxjMk8zSFJ6ZXRhYlpjUGZ1ck8wNnd6djNnMzZRb1dVYkJ2YVFXQ3E5Tl9lR01UM2d6OFU2UGw4UEZjTnZXNUQxUE1POXpSdGoxVWU0WU1rcVNkRjEyUGFQQ2c2OUlYb1Faa3M?oc=5",
-"src": "디지털투데이",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T15:37+09:00"
-},
-{
-"t": "파주시, AI로 행정 대전환…자료 분석부터 보고서 작성까지 ‘척척’",
-"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81WEVPX1hVLVB5S1h5YnREMXhRVFBIc2FDRHZrN0M4Q2VLNnZLTWl2X2FCODJOVmhobndjWTJQeXVPTHZ4SktMblRsMU1NTDB3aVhxN3hUUzREQV9STi1uUzNKU3ZGeVpVR3NqOEJJMA?oc=5",
-"src": "인천일보",
-"g": "국내",
-"q": "인공지능 활용 사례",
-"at": "2026-12-15T15:37+09:00"
-},
-{
-"t": "반도체 이어 AI학습 데이터 기업도…서지AI, 中 판매 단계적 중단",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CejlZR1VTY0pobC1kazJ6U09FbDdva3REYUl5dXR6amt6ZGYzdWFqM3ppUmwxX2xFcFA4S01EdnN1ZU81dDdCQjVOdEdlNUgwQ1kwUldBbnd2QWlJa21wdEtYNWRWeTIxaFp1SUtYbTHSAXRBVV95cUxPUDFDN1VDSVdIVTFRUVJPOE1QWkxqMmdEaGlSdXR0dmx2b05ldTA3RUc5N2oycE80WG9aUTBYaHA3NFlvT2tjdWhTNHRCX2RvUGNERGEweW01aXoyeDltc2Vta3pjUW9ESFIxSlZDV2JJYWlSeg?oc=5",
-"src": "연합인포맥스",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T15:37+09:00"
-},
-{
-"t": "이에스티, AI 반도체 유리기판용 정전척 개발…첨단패키징 시장 공략",
-"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mQXNRZ2liZ25pUUV6UGJEZjRMQnhxaVdwZzFINkZ4SmkzVThXaWF3YlV3Z2dGcGcydEQxUW5rTEVrU1FBQmdkOFZVTXVVUTlDdHBOT3Roc0t2U05jV1pMTU5LblhObnVSNk9z0gFvQVVfeXFMT2g0SHdVSWdvTEdNOWpmVHdlQjduc01lelpsLUNWNUIxY2RJWFJUQzdzYThjTFZmZ3d3N0Izd19lYzdwcVpwaTZScVplNFNmQVpwck1MLXBQeURjMmxBU1h1MGxGbnBhQ1JTZ2c2R2s4?oc=5",
-"src": "더퍼블릭",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T15:37+09:00"
-},
-{
-"t": "제논, 한국가스공사 AI 고도화 사업 '23억 원' 규모 수주",
-"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1X3B5bmE2SXlOZ1pvVEFwRUZuR2JMdzJaZ2xKaVpQVDcxbHlpdHFLXy1MSVdyVVdENzdvbDhNT1lDZGhERjlKTzVRN21TTW1HWmY4YkUteVdqQmZEYzNFUkt2c3pnbnJ1bWdjbE90NFl5Z1V2N1dWOVFjZ1E?oc=5",
-"src": "비욘드포스트",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T15:35+09:00"
-},
-{
-"t": "전 국민 무료 AI 시대 개막…국내외 AI 비서 6종 써보니",
-"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14Qk5LeFZHSmkzYzJFOURmanZ4S1JKX1hzQjR3RDh3N2tVUlM2bC1KZ0lYQkF6ZVZMTDlDUGZCTEo0NHItZlVYV0lyVVUxQQ?oc=5",
-"src": "전자신문",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T15:35+09:00"
-},
-{
-"t": "“3차원 적층 FeFET로 AI 반도체 판도 흔든다”… 동국대·인하대·뮌헨공대 공동연구 착수",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4dTFYb1R6Z1Z4YThmMjVwRlNDLUI5SFhUT2ZBVlBlY2I4TTV1Szdxc0tweUVPN3RTbFNjWjFyUDA3a0pucmZmQjhzWkpTaGxHeTZ0UkppTkNJQWFibUZRWEZTN253WUZ5NXU1VzgwSE4?oc=5",
-"src": "스마트경제",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T15:35+09:00"
-},
-{
-"t": "국민 일상 속 AI 서비스 첫발…접속 장애·정보 오류에 안정성 확보 과제",
-"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JYlowbW1EM01BYmZhT0dEYjI4ZW9qRENuT09QbXUwcXctamZXZ0twUVZnVU8zUW9OM1laXzlCYkFCazhZVGdKejlZQ3dUZl9YSnh2Q2U2ZmdvM1NYZDM4N2RMcHFFZVFKeUtn?oc=5",
-"src": "서울뉴스통신",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T15:34+09:00"
-},
-{
-"t": "[써보니] 대신 전화걸고 예매하는 모두의AI…제각각 서비스에 노인 불편도",
-"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUN2lGdjRlOWQ2RGFkb2tIY3VwMzlqbVdiUXR4Nk1fNVRpb3NLZEVCV09VRHlRang5ZVN5NjgyQnZIQUd2U0VWT1BSZ2xqRk5hUk9uMWZObWF0cHhKS1R2etIBYEFVX3lxTFBUN2lGdjRlOWQ2RGFkb2tIY3VwMzlqbVdiUXR4Nk1fNVRpb3NLZEVCV09VRHlRang5ZVN5NjgyQnZIQUd2U0VWT1BSZ2xqRk5hUk9uMWZObWF0cHhKS1R2eg?oc=5",
-"src": "연합뉴스",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T15:33+09:00"
-},
-{
-"t": "Ex-Tech Mahindra Leaders' humanizetech.ai Land ₹25 Cr in Funding Led By IAN Alpha Fund to Make Enterprise Software \"Plug-and-Play\"",
-"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNHdwRzI4WTZtellVeGY2UnZCdVhhd1I4U1dWdzJYT1dDUXBySk1KYnZNUTNaM0RUb2EtalRWZDJTSTJ4cGhiUmZIS01rNEoxV3c5eHFVV2FTOUd2MllPaFFXR1o5VGtxdXJCMFc1WVV5SGZtUEJHLUFyeC1WS29rZjlZSEJxdw?oc=5",
-"src": "Indianweb2.com",
-"g": "해외",
-"q": "AI startup funding",
-"at": "2026-12-15T15:32+09:00"
-},
-{
-"t": "Google launches free AI agent Gemini and updates Gemini Live voice mode based on Gemini 4 Live model",
-"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVllhVXh1NV9WQUlXX0FDOUkzWGR0R0RKcy1GWno5U3IwQWxKckZ0OU0wNmRwU1B0dURGbjBEUEc2Z3ZNbUYzWTNoVkVtQUpxRWpfdUxFaG9JMEhPOVNVc1lPREtCUXFHd0tHMXd3QmFaSVU2d2Y4dW1KbHlNLW9YaVlmYV84b0Qtdm01UnNTQ1lnaHdVU2h2NkRLSGhjeEFidDk4QkNlZEZORThBNGtPZkJhTmwwVEZ2Q1l2aVg3SVU?oc=5",
-"src": "dev.ua",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2026-12-15T15:31+09:00"
-},
-{
-"t": "인뱅 10년, AI 에이전트 시대…\"'비대면·자동화' 규제 틀부터 손봐야\"",
-"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwd3pnMDNwdWlObldVUmU2WlBzcG91c3lKZUhyWU5NLS1Sd3NkLXpCM0plVmY2eVY2Y1RqakNVRDNSZWlKRVduWTdJeXliSktwT3dJ?oc=5",
-"src": "뉴스1",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T15:30+09:00"
-},
-{
-"t": "“AI·보안·미디어 급변…정보통신 법제도 재설계해야”",
-"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5valJnTFZqX28xQl9KZWdhdHJVT3NFRUJBRU1MVk9HQnhLTUFma3NIdG1mdEZWajRhWkRNRnFSTHhWR0dQUHBLMGRBWEl4dw?oc=5",
-"src": "전자신문",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T15:30+09:00"
-},
-{
-"t": "당사자와 함께 바꾼 일상, AI로 넓힌 창작…한국보건복지인재원, 장애인복지 우수사례 7건 시상",
-"u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXaDFkQnBlU1hQeUZyZnF5MEVzQ0tFSUR6aGJXVzhVeWN1aThDZ1d1c29PTWU5TzBTSS0wOFFxTm1TYzhVNDh1bHFDSGphMm01?oc=5",
-"src": "경남포스트",
-"g": "국내",
-"q": "인공지능 활용 사례",
-"at": "2026-12-15T15:29+09:00"
-},
-{
-"t": "충남도, 종합청렴도 9년 만에 1등급…AI 행정 혁신상도 받아",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04NkJlUG1Pem00RTFISjhxUVFkamlHNlJ4djZQWkxLZVFZUjVEUEthZHlrbXJYdFZhMkVodXcxVlktYmI2aXJ1amdKRlZzNkpHNm5jbG9DRjc5eUXSAWBBVV95cUxPTUZKa2dmTVFfUUVIQWllck5nQTRTWExpVzdfZkJCdlNMVGlEM0UteDFORGw2VmNKeFNVcThZQ2E5LVJsLUc1bFhsM21wXy11djZMYktOcTIzN09oc0dPc1U?oc=5",
-"src": "연합뉴스",
-"g": "국내",
-"q": "인공지능 활용 사례",
-"at": "2026-12-15T15:28+09:00"
-},
-{
-"t": "'모두의 AI' 출시 첫날 일부 서비스 한때 차질",
-"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnUG1BS0F4SmR0RVhVLXRkWVEzTzhyekM2YjdQeTdDdW1fMDAyMjBBY096UkdibE1xTDdhVENvczB1TVpucDZXbktQNndjMUt4ZGRKc1c0SXpQaWlNS1pJeFVPSE54OVdWdkp1b01ZYkhPTm9GQnJhLThR0gF6QVVfeXFMUFkwbkVUcERpRXBHYW9fVXl0Ynh5ck1EbDU3R2hjX0dMMS15aEpvel95LTB2M1pxYXJVTm44UFBNTHZHSExWd0hISWE5bEtyMW41b01DOWZtdi04Y3BueXcwQVljWUYydnFZMjB4VnBESThjVHcyWU5Jbmc?oc=5",
-"src": "MBC 뉴스",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T15:27+09:00"
-},
-{
-"t": "Google Cloud quotas page lists unreleased Lyria 4 and Gemini Decision 2 models",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Jd2I0NV91NmRzNl9EclZMaFZIN0YtcGw4V2s3MF9hX0EyaHk0VVkwTEhMZTFSNHY4YUlTR1dQTW90ei13dGhvUk14QzIyendBLVkzN19HamhBbG1JemFwSm51LWJCSF9LZ29QdGtHWW9ISjI5Nnc?oc=5",
-"src": "Crypto Briefing",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2026-12-15T15:27+09:00"
-},
-{
-"t": "엔비디아, 46조원 규모 中 저사양 AI 반도체 출하 전격 중단",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83d0VLTkFyYmpyeUVKODU1c2ZsNUg0NTNmSUQ5VFpZUTBxWW5VMjlwUkhGd2NpV3JHTlFfLTdIWFo5OVJoaldpNWo0QWVwa29JVlpCS1RxWERiQmJ2N1ltS3ByR1VMNDdGbnpqLUlRZnY?oc=5",
-"src": "리드경제",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T15:25+09:00"
-},
-{
-"t": "Google Unveils Gemini Agent That Doesn’t Wait For Prompts To Take Action",
-"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrY0FNZWVMNHYzZlR0bHZKSmJjUnE2RjZCUjhNcjdUVjQwMy1felpxRC15TXpEeGxVSjBWRTI0NlFYdTBwQjdRMUJOMGZqeEVhRV9B?oc=5",
-"src": "شبكة تواصل الإخبارية",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2026-12-15T15:24+09:00"
-},
-{
-"t": "[AI서머리] 이화여대, ‘제2회 이화 창업 페스타’ 개최‧디엔아이원파트너스, 초기 투자 유치",
-"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wZlU3Vm83RDM3cmdtVV9DcXJCbkFETEw5aFJyT1d3NGZWQmpvS2NhbUNSaDcwWjB6ZXB3QVhFelE3TWpjdktvVnFTdFJFSE90NHpObmlTOA?oc=5",
-"src": "스타트업레시피",
-"g": "국내",
-"q": "AI 스타트업 투자",
-"at": "2026-12-15T15:24+09:00"
-},
-{
-"t": "‘모두의 AI’ 출시 첫날…박수영 “韓 주적 답변 못해, 온라인 입틀막”",
-"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zSXQ2dDA2N0NVT1hvUEpnb2pQeGFBdFNHRTNKUUNnWG1ETGh4NS0wbTZoVl9uUEdrY1JsS0tiNF9QZkt4MnFlQlpSQ1M3ZllOZElocVJmc1N1ekZob1BtSzVONFA0RlF4LWV2VnFqSdIBc0FVX3lxTE95dG05eTNFVC1xVkFncFRWcE1yQ20xODhGUG45OVhwQXFLNUhKb2hnb2xfcjBtWFYxVUhxLXEwc2xuRkxmcWJxWjl0TmNWTjVxWldEWElmZ21xV002VW53UUxQU2pnbEJJNEF6bXUwS0QwelE?oc=5",
-"src": "시사저널",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T15:23+09:00"
-},
-{
-"t": "리벨리온, 첫 공공 AX 컨퍼런스 개최…국산 NPU 저변 확대",
-"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JdXhoN3l5R3VyZXBvYVdHSkRBY3JhMGtmbG80aUhVbmM2eGtTenZlQ3ZxVWJTR2pkM1R6aFhkc0dlal9aRzRNWjdrMlNNRHpITzR0bVhUUm15ZFk0OVFSM0Q3SHI?oc=5",
-"src": "디지털데일리",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T15:23+09:00"
-},
-{
-"t": "리벨리온 박성현 \"한국을 'NPU의 고향'으로...대형 상용화 한 발짝 남아\"",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NcjJ0U1lKWjRpci1IZEFfeHowaUhEaFFtUWthX1NtWEdndHVPaGVXdWF0ZFpMMWRzNFR2bUQzZ3k1bWUyWkRrdWVFem5EN1poTUJ2eW5B?oc=5",
-"src": "지디넷코리아",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T15:22+09:00"
-},
-{
-"t": "박성현 리벨리온 \"한국을 'NPU의 고향'으로...대형 상용화 한 발짝 남아\"",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NcjJ0U1lKWjRpci1IZEFfeHowaUhEaFFtUWthX1NtWEdndHVPaGVXdWF0ZFpMMWRzNFR2bUQzZ3k1bWUyWkRrdWVFem5EN1poTUJ2eW5B?oc=5",
-"src": "지디넷코리아",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T15:22+09:00"
-},
-{
-"t": "랜섬웨어 공격 역대 최대…AI 에이전트 시대 보안 허점도 커진다",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11ck5PcjRlc2R3VVdmZ1RxN3o5MENGa3R4TG9wMk5VUEE0MjNQM2k5OXhlS2ZCb3NJVzlGMXVlUWpOWkVROGRuSkVXNlhmdzFfRm9KWnhZX0k1TnVYcFJUQko3eHkta2M?oc=5",
-"src": "뉴스1",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T15:21+09:00"
-},
-{
-"t": "日·유럽보다 한국 먼저…빅테크 AI비서 격전지 된 韓(종합)",
-"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY21sbXhjREF1WnZjVzV5bVpYNW9CbEMwYjlEUWNQUTJCdzZrYVRLdHEwY010Yl94b25tQlhQMmpFc2FWeU1lZllzQWt4LXZTa3hkMUhtVTBTaTZzTnkwNFlKTDFDODhPSWt2bjdLMlNRSS15cWg3X0pwVGw2V1lITA?oc=5",
-"src": "이데일리",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T15:21+09:00"
-},
-{
-"t": "AI 반도체가 금융 담보로…2027년 GPU 기반 채권시장 확대 가능성",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wdC1waDROcDdUc3J4S3BvZFZJV2dsc2hJVXFRR0JqSTE5ekYtT3J6VUJXSnlTRXI0SW5ZbmpkczdNSXdoVGJMZjZzazM5cE1tblA3VFBud3N3WTBXYW9hY3lkT2JvX1k?oc=5",
-"src": "제민일보",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T15:17+09:00"
-},
-{
-"t": "‘제조에 AI를, 경북에 미래를’ 경북도, 피지컬 AI 실행거점으로 과학산업 대도약",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Zb2hGTzBLN3liRHNvNWJLN2pCREdEdDQ0RHNCbEV2aUM4UC10NFJhNGlHTl8wYTJ2c293NEkyRkYyNjZTNGlaVkFXTGJFQ09QNzJ1aDFISVlmNFIwY2w5XzQ0TjQxejlq?oc=5",
-"src": "시사코리아저널",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T15:16+09:00"
-},
-{
-"t": "[분석]전 국민 모두 쓰는 ‘모두의 AI’ 출시…첫 반응과 향후 과제는?",
-"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGa180ejRCVmw0em40TW1KWTZjbTlWT0dWNjVDb0k2RGVPYUNRM0pfbVJWVUJyOUt2dnVFMG5nWEhvdXZYQ20yalEzTG93d0VzQnlCZnc2bEFHcG9XdFBEUjdWbjg4NThrMmpv?oc=5",
-"src": "뉴스피릿",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T15:15+09:00"
-},
-{
-"t": "中딥시크, 화웨이·엔비디아 칩으로 최신 AI 모델 훈련",
-"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZXzJVZUc0TGZJQ2V5Rk5WV2xuYkNLU2tIZXo0UkhmYWxhbzN6cXdPdXptMV9aQW9VanNSNzRuWkt6WVpHMlFXSERjNi1GNi1LOHhpMGFvS1ZENXRGeDc2U9IBeEFVX3lxTE81UzVua2p2NThOcG8ySGhrMkhXeXlpVHlTejJ5LXVGZHZhVDhBYTBnVnlCd2V1VXZCUGtwUHF1NUVzRkU4cFNDa0U0S1g1RDdnak1oMWZma1Rna0wzQ0l3OE40WEswVlhhZWI0cm15MlFkOHFNUXpfcg?oc=5",
-"src": "뉴시스",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T15:12+09:00"
-},
-{
-"t": "구글 AI 비서 韓 상륙했지만 '대신 결제'는 美만…금융권 17곳 'K-에이전트 결제' 표준 실증",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sNjFWMFZMRHQyS3JMbTBIT0xnRlRjdlYwZFducmRqcTBhLVhNYUtWallrOHctR3lyckdJaWFVd2x1LUJSMTlzWHNHWTlySl9WM0NFdjgxeU9VQmNtV2RNWlM4SXhFRU5Y?oc=5",
-"src": "녹색경제신문",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T15:10+09:00"
-},
-{
-"t": "김재섭 의원, AI 에이전트 시범운영 특례법 발의…결제 전 이용자 확인 의무화",
-"u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tZ0NCUVU5ek5OTDd1OGsxMFZDTHJRcU1zVEotdUNYUERJdEJXNnBaM1hDNnR3ZG1ibEgzbS1TM0oyTVdxWFNZdjBMdE95Z2JQeDBremxLMFZnZDU3Wmc?oc=5",
-"src": "불탑뉴스",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T15:09+09:00"
-},
-{
-"t": "이 대통령, G20서 저성장 돌파구 제시…AI 혁신과 ‘모두의 성장’",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85UmdDTnZzUmtLcmtGT0RPTXlMMExWelp1Wl9rYUowYkhBa1k2U0pSenZRVWpNc3F1NE1XQzU5cmM5czdSRFBwbERmelJab1dxV1BISUR3NXZGbXcwWkN4OWlXa2hxdzJJczBOQnNn?oc=5",
-"src": "뉴스후플러스",
-"g": "국내",
-"q": "인공지능 활용 사례",
-"at": "2026-12-15T15:07+09:00"
-},
-{
-"t": "전 국민 무료 AI 서비스 ‘모두의 AI’ 출시 - 전화, 문자, 카카오톡, TV로도 이용",
-"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HVWFFUmhYN1FGUjA4V0xISkFvMWtZdkpwdW5TdElyTldBTWN6ZFdBaUx1MVdkVjN6LVNkR3A3TENPQ1dVSFJvS2JyZw?oc=5",
-"src": "GeekNews",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T15:06+09:00"
-},
-{
-"t": "美 의회, AI 반도체 수출 규제 강화 요구…삼성·SK하이닉스 긴장",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DZVhXVWtwRk9takE0WXIxV0tieGI0VmpfQnRUbzZIYV9kVHBCZ3U1S1JXVC1ZZ1J2eHJsZ2YydXdxZjA0dGQzb21MbzdLVFItMWxSZXRONGVQd2hheXN3blRiSVFCc0lGRHVBXw?oc=5",
-"src": "센머니",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T15:05+09:00"
-},
-{
-"t": "K팝·K뷰티 이어 K-AI칩…리벨리온 “5~10년 뒤 한국을 NPU 강국으로”",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ldFNxbW1lSGJ3UzRKSlQ3QldlSGcxdWJOd2Z0LVdDSXVaZHVvcEd6R2dQMVpEV2p2dTFaQkd2OG1BdjlKV1ctT1JTeWlSNG1rN3BHTlpR?oc=5",
-"src": "매일경제",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T15:04+09:00"
-},
-{
-"t": "엔비디아, 중국향 AI 칩 출하 제동…350억 달러 주문 불확실성",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwRUoydVJUMDZEdm5DREJWZUQwQjZyWEdzX2J3N0xEZGxBdHk2amtsalVaQjg4WEdheURfbDdDemVPeWVzbmZEbm5vMmZIeW96OU5NSnNOTnE2V1ItRmtBY0pOV1owTFU?oc=5",
-"src": "제민일보",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T15:03+09:00"
-},
-{
-"t": "\"AI 확산 이후 부산 청년 고용 부진…고노출 산업서 두드러져\"",
-"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GdC1ZUkRmeVJqVUQ4X2F3dmZMdHkwWC03WEgzR0hxSDBzcGxROWRyN0NyXy1ON2xHNGZucS1hTFpHWENaTEZQS1VNS0J6d3VpZ1E?oc=5",
-"src": "매일경제 마켓",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T15:00+09:00"
-},
-{
-"t": "[WACON 2026]시큐다임, 'LocKard AI'로 기밀 정보 유출 대응",
-"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yV0Job1VKcHdUdDJId0pFN0lrLXduSnpoZXBNMTNEQ2ZuSGhSMjEwSThZSmtjb21oZVJYaWNiUXIwNEVvSC1aZGU2aGt5UQ?oc=5",
-"src": "전자신문",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T15:00+09:00"
-},
-{
-"t": "부산에서 먼저 시작하는 AI 교육혁신, 국내외 전문가들 교육의 미래를 논하다",
-"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbUVkWWtsMVZsX3RkNXNJS3BkNjJEcGNDcFplaWIwSU1GNWc0N1dLZkhhRmRqenBSd3IwX1VLSm5GUnFCODdodzAxRXBXRTZVd3BPeUJQUTF1cFU1V01pb2ZXcDUwQlVkcXdEYV9obVRGV0E3akMzZ3NXMTdZcXZncDFoVVR0QlBEQkY0?oc=5",
-"src": "국제신문",
-"g": "국내",
-"q": "인공지능 활용 사례",
-"at": "2026-12-15T14:57+09:00"
-},
-{
-"t": "119 신고 대응에도 AI 활용…충남도 공공 AX 확대",
-"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51VVc3NjNPZmx4UmplNG92dncyTzlKajFhZG92N0NOMDRnYnFPaHFkQm14dlk1dWNfUzJCUEMxdDFCaWVSclJXZFV4TkJTUFF1Nzh1WkwzN2RXRjZLWnlYN3I0RkNFSy14ZmZ0RzBTRG9jbm_SAXdBVV95cUxPQWdEaDJZSWY2b1dEX3h2QmsxSmhkY2dKcDRzNVJWR0FPcFNnakwwNDNsX29CTndjWTBlYmFUWFJCbDV6V0VCTGg0VlpLamtrZVhXeDR5TnNZWmtwZjNBUEFHWEpBOVpJWncwcjJNZ003NHBHOURPMA?oc=5",
-"src": "뉴스프리존",
-"g": "국내",
-"q": "인공지능 활용 사례",
-"at": "2026-12-15T14:55+09:00"
-},
-{
-"t": "엔비디아, 美 수출규제 맞춰 성능 낮춘 AI 칩도 中 공급 중단",
-"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kRTdWakxNUUlWSWQyWjlIVlhxMUItRkVoLU5qT0U2TThlUUp0THlaMlZVaFZaVmJrRkVMU0h3aEdMeVBrN2dDRUhUdGNCNGR0ekxXOUNZSGxaQdIBWEFVX3lxTE5IVjZIajQ4UnNwaHNqM2E3dXBmaWNKTTgwVXVMOC1DV1l1aHBHN3FMZFlweVA5b0pKZllDZWZZdjMtT1c1MGZST01UVDlIWlA4enU1R2ZnMVo?oc=5",
-"src": "아주경제",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T14:55+09:00"
-},
-{
-"t": "피지컬 AI·자율주행 현장실증 본격화...‘데이터 플라이휠’ 경쟁 달아올라",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SNjZGWDZWdUY5a2x1d3hNWVhvd1ZqUG5aVDg4TDg1UGREUExzR1cza3h4OE1YbHlxNDFxaVF6cldPVkZjTVBIbUtVMEc0TE4yaGxTd1gzSEtPSExuWGRIaE1NOGVVNldrRnVRNXZIejbSAXRBVV95cUxPU1VFaTl2R1lPcXZBbTlBaFZMYkd3LTdHSzhNSkJKcHdhandpSDB4UlFOUElIWndzQlpRTm5mRzJwaDlHY05tV1FNQ21kTlZCUUllRHlwUU5WT3piMlUyU0R4T29YWmFwX3N4TE5CWEc0SXBObA?oc=5",
-"src": "우먼타임스",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T14:54+09:00"
-},
-{
-"t": "충남도, 지방정부 인공지능 혁신 대상 행안부 장관상 수상",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96T0ViZVVucnJ3OWZCQjdlWDJyQkE2Uk9kVnlVRlJOZ1dWYTd1Q2tYOU9MQW9aWUZpdENGSC1oejFvN0RkQ2psakNWd1ZNN09USlNCQk96Y0xSUl9NVkQ2a2xFbkNRZ3hFZjBQWg?oc=5",
-"src": "에이티엔뉴스",
-"g": "국내",
-"q": "인공지능 활용 사례",
-"at": "2026-12-15T14:54+09:00"
-},
-{
-"t": "BC카드, AI금융빅데이터플랫폼 과기정통부 장관 표창…금융 데이터 활용 저변 확대",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTM3lQbGhtbUZLZUxIS0hlU2JtSDZWX0phTUYzNDNpRm5BU21ORlBibnFDal9rdmlma0t4NW95RzR3SmEtVHRrZzBzUlIzdG1lS2dwU0JaR1dha2h3NEVvQ0lENlU5WjRBOFl3YTFn?oc=5",
-"src": "폴리뉴스 Polinews",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T14:53+09:00"
-},
-{
-"t": "정부 '모두의 AI' 서비스 개시, 국산 AI 경쟁력 높일 '데이터 배당'은 아직",
-"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xOGhmM29uSUI5a20tMlY4VUVXYndNaDJyT3B2V1QxcVk1ZzNhOFY3UUkyd3p2SEh6bVlMT3p4V1JRdi1CTDFkN0JyS1FaZlkyOEk1ZVN1c2Y1VFFkVTBxZHNnNWpPOFE1M3lIbWtDUTctc1U?oc=5",
-"src": "비즈니스포스트",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T14:53+09:00"
-},
-{
-"t": "Gemini Takes a Big Step Beyond Chat as Google Launches AI Agent",
-"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNGRpTUZvaXJ2bjk1UFJscmFvaXhGVFlfeDhsY2Ffb1BtZ2xpSkw0bHpHbmwtcXJLTnpTcExKSkViaHNQQTV2dmF2SXVjTzVqOFZkNWd3UktiRjBuZ2Z4ei1ab0NvTzZrQ3BOU3F0anhXamNZa1g5YUVvUTh3Z0FEOTE2OGplTGxrWkpQYktNN1V4cTlfeVBNSA?oc=5",
-"src": "Dawan Africa",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2026-12-15T14:51+09:00"
-},
-{
-"t": "국민 AI 시대 개막 … 3사 서비스 경쟁력 일장일단 살펴보니",
-"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00U3RRaE5iZ2VQa2NLWWlza3hjMDdzOU1vVU9YSC1WODB0Rng4T1lZX3pNaFBYR3pNcUxKakt1emNLR2JBWExwVkVMV1RvQWhYc2swS1h0V25tcmpUX3MwX2F1bEgzWkRydnp3VlBqOGszVHBGSkRLTkVpMNIBgAFBVV95cUxNWE94ell1TzNYN2xMYWYxMDlWNDJnQlJDdnlrTmdzMDhURWlhTkxKWUZQSGFCdWd5NUUtaG5ueHJ5aHFWdV81ZjEwWlpNOWFiTXV2ZGJQTVh1aHVTVXpudjgyQm8waXBCX2Y1dU8wTDNhdUtOSHF2azZteXBCNnROYg?oc=5",
-"src": "뉴데일리 경제",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T14:45+09:00"
-},
-{
-"t": "‘모두의 AI’ 출시 첫날 전화 발신 요청에 “직접 보내” 오류…SKT·KT “이용자 몰려서”",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BRU1jMGFtMU9wclZwcF95SDQwX042cmE1TGtUVzVCQ05YQml1WTdpMUw5am55RzlXdUlJbnlCbWhqYzdQSEVvdWV6NW9qdnRCbktrWlRJeThLZXRoZWM4S0xBSTY5SmxDU3lLd253?oc=5",
-"src": "이지경제",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T14:45+09:00"
-},
-{
-"t": "HPE, 엔비디아와 에이전틱 AI 역량 강화.. 기업 AI 에이전트 데이터 토큰 비용 통제 지원",
-"u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB5RjhoajF3T0xwU2F3QTMwWlA1MmtpaENZSkZDT1piTEk0MWEwX1pDcGM0aWQteFVaMkR2aGJ6aVZ6UVNUeDQxSw?oc=5",
-"src": "케이벤치",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T14:45+09:00"
-},
-{
-"t": "가스기술공사, AI 윤리경영 강화…국민 신뢰 높인다",
-"u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBUnBnZS11NGpnMkN2RG41MF9xY2Rrem9GcGs2UXp4NFFxNkhPTVFEcTZDMnNnekxZVlpqMmRyWDlYYjUyV1A0dDFudDhYVlFoTTFxYmJlRVk1YVZVVkJDNHN4RWlZUjNaX180akM5SG5Edw?oc=5",
-"src": "에너지신문",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T14:44+09:00"
-},
-{
-"t": "‘모두의 AI’ 출시 첫날 곳곳서 오류…로그인·검색·전화 지연",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYX05iLXZxUDlpNTRWOXhYdWpCbTh2blBzTE5qWWdWMWliaTVkTk1aRlZMWVVrdHA3b2VvSF85MWc5R2JfMTBSV2p5OTlrS2wteG9JQnFwT09seU9BVk44czhNSklVRTVaZGpzWjlB?oc=5",
-"src": "주간시사매거진",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T14:44+09:00"
-},
-{
-"t": "\"엔비디아 해외 AI 칩 공급 개편, 대만 반도체업계 영향 제한적\"",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAybnZPdmhuT29rZVFqOGNiT2lHNnZsVWlLM1RnYUN1STRvVjcwUjUxVHU4dUJoSHhSdEJOTlBtUjF0dWt3ZmdnMVVyZ095MlJXS1NpY2lOLV85NEHSAWBBVV95cUxQNUhpVEVkMTVDeFhidm9ocGdrcWhjQkE3SUluMmZfTXQ2dWpWdGJpTUc5UHZSWngzWDNyVGphdlRaenpsN3QteDM3RVJXVjROdkFrelNsY2ZrbEhiTnd2YTA?oc=5",
-"src": "연합뉴스",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T14:44+09:00"
-},
-{
-"t": "SK AX, 앤트로픽 공식 리셀러 참여로 기업용 생성형 AI 시장 공략",
-"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wVkFTVDBPTjB3bHFLaEFTOVpzYzF6aGtfVWpvTjM2Z0R2Q1AxX0Y4WXBmRm1aLUlZRXYtblhNZWI2U0NlQzBCLTVjU2hSUERsZGlCZXJ5WjhKN1Z0d3ZHV0JkSTNWbHhlT3ZZ0gFvQVVfeXFMTmhXQkFjdkgtY0dMYnVxdWYtT1NOVG83NVFwTk9QUDlqY1BjNC1FZUdYb2FtZG9jTXJycVNSLXVGZkFBR3lPb3EtdEpKYU1iU0Y3X1NpTlJqci1RLURHckJpSUZVTnc1WHA4SWpSM09V?oc=5",
-"src": "더퍼블릭",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T14:43+09:00"
-},
-{
-"t": "\"딱 맞는 차 찾아준다\"…차봇, 'AI 카파인더' 출시",
-"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zdjRQR1dYb2Q4ZHhZUENLWEIyajduTFNCS24tclBBeXJIcHV4NmV2M0tGaEQxT3o0ZDE1MXdLVjlkNzlmUVM4WHJQbndQQVNkbEVuQkMyZi1yRDBoQXUyWdIBeEFVX3lxTE1sQUg1bkhhZDBwbURIYUlsMDc4RGxoOUdHcUZCSkxoV3NLYm8yQ3Nvb051OTFnT1NqVXJ6aEVPZmNzc1R1SC1wM3FzWHBkVFBOdjhBNEVpNThoSFFsZHh5YVdTT0tIY1M1cUhDak9YV1p5dmZQSDVCSg?oc=5",
-"src": "뉴시스",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T14:43+09:00"
-},
-{
-"t": "美구글, 개인용 AI 에이전트 무료 출시…유료구독 중심 시장 공략",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13SzdVeW5BV3hJcWJhNDNfMjF5eXo5SFRkWkd4SFVDeXRZMmZ4d2dCT0NzX3BzQ3pmOVBWZDZrLXVlMV9aNzJfVjU5STNObFRkUHNlQzVFSV9mRmhzTHg2NDdYX1hfQmttcmg5MVhR?oc=5",
-"src": "서울이코노미뉴스",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T14:42+09:00"
-},
-{
-"t": "퀀텀에이아이, 신한라이프 'AI개발 에이전트' 구축 착수",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rMTlLb1dLd3BTb25odHlGZnZoNEwzNnlIQTQxQ0djQW8xd1ROMFhUVnpOekU5RUxXUE85N1U5WndCOER4N2F4a1MxUy1uWnBIMUliQUhHNDVXbDY0Qi1PdlJlUVh0cEhoTkY3dA?oc=5",
-"src": "유니콘팩토리",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T14:42+09:00"
-},
-{
-"t": "‘모두의 AI’ 3종 공식 출시…접속 폭주로 일시 오류",
-"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5ck1XSnU1emd2eTkzZExNZUdzMG9aTTBWRWFWbUF2dDBYZFVNcW1rakMzWnJvNGYzNlhkN29fT2tLNkFXdXhZNFktWlNMaDMwZWY3a0pRR1IwSTdveGxQLVZKU1M?oc=5",
-"src": "매일일보",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T14:40+09:00"
-},
-{
-"t": "Madrid’s Zinco raises €23.28 million in Series A funding to expand AI-powered professional services for European SMEs",
-"u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmVsNk9IUU03akhWbVNmZk03MnZoZm9lTkduTlhuVTRNNFhCb01QWlE0anB6djdQQ2tBSDJFWnFGY1Z3aG45c0ZtSGdjMVdSWXEzRnkxdDJNb1BVQ1Q0RXhFalo3ZjVYaDFMdC1QX0czbi1EVXdKX1FTVndHQ282V2hZWTVrcC15a0dGYnFFd0l3RUlxcmMyWW85NFdEb1EtZUJvM2VFdllCdHFlTVhsUGd5US0yM0tsc3FfWWtaTjQ3WS1KOVdUTlRfUVF6aDk4V1FCMmRJREt2SHNvZkFBZnBBaE5uVy0t?oc=5",
-"src": "EU-Startups",
-"g": "해외",
-"q": "AI startup funding",
-"at": "2026-12-15T14:39+09:00"
-},
-{
-"t": "Former Tesla AI lead, ex-Z47 MD launch robotics startup, seek $40M+ funding",
-"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUWgtZVU5MjlNanF2aHV5OFVkRjVfZTdhMjdxa1RnTTQ5cHM1eFpqSmMwTlNXOS1FWXBZcFJ3WGlFSnZWVjRfZkhLZXBEdXE0ek1LVndtQS1TSzdaSlJBc0p5TW12cWxwR1NGOG9xdzh4N2JwcVZEV1lsRE1leHhCVnFSQ2ZXTThXd2psb2czWWJ2dUdPZFFqemRVMTA3ZHM?oc=5",
-"src": "FlipItMoney",
-"g": "해외",
-"q": "AI startup funding",
-"at": "2026-12-15T14:37+09:00"
-},
-{
-"t": "'모두의 AI' 3종 서비스 출시…일처리 실력은 제각각",
-"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxRUhhZVlVMkpkZnVFTVViOTI1TnBOUTV3QnJBaUxBZmc0R01uRHZQay1WaXM4TkktRGVuUFRhbldncGR6YndHYUpUcWNFSnF6MDI0YnEtb1QzdkhLN25mQm1UWFo?oc=5",
-"src": "매일일보",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T14:36+09:00"
-},
-{
-"t": "철강·반도체에 AI 입히는 경북…제조업 대전환 속도",
-"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03WGM4a2UydzNRRkV3WWw3aHM5aFJGbGhHUXM2VnBUOGcyNThtZmdTQlFnTEV4ckw2OXNCc2trWUdOaWJJNzIxSWVBTzNhSWQzb3UtYXBFdGlkOUx2X0dRZ05R?oc=5",
-"src": "매일신문",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T14:36+09:00"
-},
-{
-"t": "Deftech startup ASTRM raises $8.3 million led by Elevation Capital",
-"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaVVfSGVzOElzWEp0NzlDbm00VTNJclk4YklLODB4dDlyQVc2ZjRsRjBuVUZBeW1hNmxBMHhhWGhqQzU2UnZYam1RMXNEemZaSjR0TVVYZFBMMlNXdkJkaHZuYUswb2xhc3NCMWJpalAyNTNBLXc5ZVAyVlNPeFZ0bDJ1cVkxdW9DWl9fSXVBM2FGRmdmUGdCWXB0MUpKdVlJYjBZdlZ1Z2ZGRkt4WWZOeWRrTkRuSTZKY1VYWjJDZnBMVzVndF8zWWd0Y03SAdIBQVVfeXFMT290RktFX0ZKSlpYSGhjVEtLLTdVY3N1R1hGYVQycTc5c0pkbUw4cjdXQ1JCNG1sdi1ZQ3ZpTmkwS25TbWRjekQ1bjg5X1VNa0o2MjdjTF9jSEk5bU1aVEg2LW1ESVgzUDU0YlFTa0FOeGVwdTFDNGNsQ3ExYmt0RnhNSEtqTGNxY2pqSkxjR1pEOVMtLVpVcjd3WTRQeHVSTFkxbl9nTmhvcVlBYkNRNlNTcjhJSzlIM2pOU0pfZGZod2dIVi1zdkRvMm9IQ0JEQnZ3?oc=5",
-"src": "The Economic Times",
-"g": "해외",
-"q": "AI startup funding",
-"at": "2026-12-15T14:36+09:00"
-},
-{
-"t": "정부, 대국민 AI 서비스 ‘모두의 AI’ 출시…전화·문자·TV로도 이용",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40YWRIcVd5azJDQkMxLXlmM0ZhVkFQazdaTmdFNzlzMlUxQkRNNkFtMmliVWRXNjVqZG9WVGMtQWRDZDZadXBMSnRBZmhPNFV3TmRhYlJCc0FpV0o3V1l5Z2pINnZLckpfX25aZ0E3enA?oc=5",
-"src": "오피니언뉴스",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T14:35+09:00"
-},
-{
-"t": "Google Gemini agent",
-"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekQzQWM2Yjlzb2ktR0Q2eV83NFNieVQ0N25rY2x5WlduVjFNSUlYaUlQV04xdUd5UEc0N1Z5UThpdFo4TW5RcWlSSXB3aklGSGdWX0EwU3VoWVhiVGMyOGtiRWpneXNVZGc0YnRSVl9FZDBaUUZuek5TVVlhZlB5cE56YVozeXlTNG1sOVBiZlpiYjZOLU10NmlxSnQwSmRyY2dWUmpJOWhXWEtKSFpfTlZuc09HaWxZMTFUdkRvelJ2cWh5MVBOUFYzTQ?oc=5",
-"src": "Thurrott.com",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2026-12-15T14:35+09:00"
-},
-{
-"t": "모두의 AI, 출시 첫날 접속 몰려…외산 모델 공세도 강화돼",
-"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1ZlVhalN1YUo5ajdNc2RiTElaRXJBeGwxclI0R3VJa0o1VndrTXNsOXl2T3QtSnB3QVpJUWQwRGtIbjYtLXI0RjJpNzVnR1BPZnhLMnZBYjF0WUlDbGVuZUZXRDk1LW9jVmo3Q29NaTRTb2Y1?oc=5",
-"src": "부산일보",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T14:33+09:00"
-},
-{
-"t": "반도체·로봇·냉각…삼성·SK·LG, AI 투자 전선 넓힌다",
-"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80WkdUdk1SU0V2Nl8zRWhzUDVoUTgyMkZYTUZGRXZ0YTRnVUI4dExHd0Z5eDFvSjRXak5xZ3JyUl9sVENVeWJiVU83eS1oYnlCdkNGemw3bWs4T1loR2VqVExHX2I?oc=5",
-"src": "매일일보",
-"g": "국내",
-"q": "AI 스타트업 투자",
-"at": "2026-12-15T14:33+09:00"
-},
-{
-"t": "SKT ‘모두의 AI’ 에이닷올, 시작부터 검열 논란…AI 신뢰성 도마 위",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDenlwQ2NPRlNLelQxVHV6UjhMcnRhU28zbllpSzE2RXBTc1R1eElQSjZBczliQXRYcTBfdDI1NnVhQlBMaUd3VlRoRTIzLWtDdUFmTWJBdzdGbVVNdUNzTmktYUhfaUs1eFhwYQ?oc=5",
-"src": "ESG경제",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T14:33+09:00"
-},
-{
-"t": "AI 에이전트 시대 인터넷은행⋯\"비대면·자동화 규제 손질해야\"",
-"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yNjJtRTd6VU5LbjdwSHdobWdOMkt3bnB2NXdhZnc2c1JtVGpmcG4tckxBekc4LUEzUHdUclFZUThUcXBGLTc3TENUSQ?oc=5",
-"src": "아이뉴스24",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T14:32+09:00"
-},
-{
-"t": "SK Telecom, KT, and Kakao Launch 'AI for All' Service",
-"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYnl4SFkzUWxDWXR5RW5kb3ZVS3ZZelR6SUY2OW5KUktYRkhjTHFQWXpaS3RCdXh0QmZ5c1FTNUFXMHRTcFdmM3ZaWjU0YVBjejA1MzNaMG9yaWpDbTJEUW45NUVPWXNoNzdPOU5JT19ZZmY4aTdqZkNKelRzUUV3eDZ5QkY1SEhY?oc=5",
-"src": "조선일보",
-"g": "해외",
-"q": "generative AI launch",
-"at": "2026-12-15T14:31+09:00"
-},
-{
-"t": "브랜딥, 물티슈 AI 추천 1위 베베숲… 엔진별 순위 차이",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92T0NsX2pqdElxZm00SGl1TGhROS1iZXNMUzVGaWc3UFZyYmdiVkw0Q1dlWVRWQV90eGN5c0RSNEhsNDRuT1JLTE5VMF8zMGdMMTdRWGd2VjlJb3NjSEdkNEtodzFYWTVlRURCRtIBb0FVX3lxTE1hRDlxYWZtaVRGSU1YaWYtdmI2cDFxWXo1SERaM3JHbDFkLTFuUEtBblN5MzBCRXJZandacmh2Vk1ZTkVRclA4N2I0R0JOdDF4N1hRWldpUVNMNFY2YkQ4VDYxeFFhLS1jZHl1ZUJhZw?oc=5",
-"src": "한스경제",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T14:29+09:00"
-},
-{
-"t": "한국딥러닝, 하반기 문서 AI 에이전트 신규 수주액 4.6배 증가",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nZUk0NkhmUlcwZUtiNFFIRnpRcWRLbmxlYUJhRmVSNklGRFllMjFQNW05TUVCdTJia19kdTI3WUx6c1NNb1RZcGkzdndkaElZM2pVUGNHQ25nZUhEY2xWMU9lOGRncFFYVWRfMA?oc=5",
-"src": "데이터넷",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T14:26+09:00"
-},
-{
-"t": "뷰웍스, 미주·유럽 웨이퍼 검사 설비 확대로 매출 80%대 성장",
-"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEOWVpeWJMTVVvYk5yZFh3c2U5SHZHNm9fWEhZZUlFTXE3b3J2NmFxSzhLcV8zTTdUUTRkY1pEYWJsTndjNThJeEFVOXg2dUZFOGNUeXNZX201WTI5QVdF?oc=5",
-"src": "헬로티",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T14:26+09:00"
-},
-{
-"t": "ETRI, AI 안전장치 우회 공격 탐지·생성 이미지 판별 기술 개발",
-"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85OTY2ajVKYzlQSExZamVGYnE4cTBEOU04aFVtdlB3TEgxRDRBckU4ajJ0X015ZTlyQkdMQlEyLXJvbmtZX0c3ejUzUEZpZVNFUFgw?oc=5",
-"src": "산업종합저널",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T14:25+09:00"
-},
-{
-"t": "한국딥러닝, 딥에이전트 하반기 신규 수주액 전년比 4.6배 증가",
-"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wY1dTVG5MZ2ZwMl9aSzBUNGZPVmE5WWVPMllqaDE1NUhBbFNPTmRJNjl2LW9NU2JHR0Jpak9KcHpISE9DTk9NdlZwZlByVGV0czhudjkyeGFUbnR1V09z?oc=5",
-"src": "헬로티",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T14:25+09:00"
-},
-{
-"t": "마우스·키보드 대신 음성으로…오픈AI, 컴퓨터 조작 에이전트 ‘스카이다이브’ 공개",
-"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HVGdvU0VVSTZIVElqVEZVT0FxZ2ZHTmlxckFHbnVxWHEtc0VwcTk1ak8wbkVkSG91M2h4NjluZnlGbXgxZGRFdk14cTQ4RkNqYkR1OGRoRGV4NTNMZDhqWjNZM0lpVHRXQ0tj?oc=5",
-"src": "서울뉴스통신",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T14:21+09:00"
-},
-{
-"t": "올리브랩스, 카카오벤처스·베이스벤처스서 국제물류 AI 시드 투자 유치",
-"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhUVhpcEd4bkliWEotZ0J3VkJpUXMwZ3NUc0VydFBCYjUxU18xSEViWndJMEN4Z3l5MUhvVEVJRVFZN2xnci1PNXpyUTV6dEJVN1ZKdFNwWXpiOXd1S2ZV?oc=5",
-"src": "헬로티",
-"g": "국내",
-"q": "AI 스타트업 투자",
-"at": "2026-12-15T14:21+09:00"
-},
-{
-"t": "정부 AI 서비스 '모두의 AI' 오늘 출시, 기존 AI랑 뭐가 달라? 🤖",
-"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05ODRrSmVkU1BkMW9mRUdmcXVoLTJsXzg4MlZra1BDLWR4bk5lbHRwQXlzRFBWRG9BeDJkNl95Zk9kbTV2eFFQNmZ3T3JsLUdPQmw0?oc=5",
-"src": "뉴닉",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T14:20+09:00"
-},
-{
-"t": "전화 걸어 시황 묻고 카톡으로 등본 발급… ‘모두의 AI’ 써보니",
-"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaXZWUGdqMzVLVTB6SDBMeUlBM0o0MGZ4UjJUakFLUHZHV2d2QzhkTllDTFVTLUpxOVY5VHZVeEY4Q1Y2T3Iwc0F6RFJkVjVvT1NJQjVZWV9vUkZSUlNEVHNna3Y3R2tkd1duUTY1Z2c4NFE5Sm1LblRPOWdQZEFVamp6MA?oc=5",
-"src": "조선일보",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T14:19+09:00"
-},
-{
-"t": "차봇모빌리티, AI 기반 신차 구매 서비스 출시…견적부터 상담까지",
-"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96Yy1UbGR6eXlyV3c2RDNZX1JhVlVTRGFlbGhmZnprQV9leUt5Q0Exa1dMSTdnWlBYZXFtWElQb29KanN6RTkyUVdFaGgteURwMHhyNGJ1eHMwTmFiSXgyS1hJd3o?oc=5",
-"src": "서울경제TV",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T14:18+09:00"
-},
-{
-"t": "철강·반도체 넘는 경북…휴머노이드·AI 거점 도약",
-"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CYk9QZW9MandwU3BXNGJhNkRMOGZpSnF4alhFWERLQjhiRlp3TDJ5U2hBZEt2ZFRGSzNFMEYtZjJVRVJrWk1JSGRRaWN3RFhCVFRV?oc=5",
-"src": "경제타임스",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T14:18+09:00"
-},
-{
-"t": "포스코DX, HL D&I한라에 기업용 생성형 AI 공급…건설업 AX 지원",
-"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PQkpwSkFucGMycG9WZkFpbjh0eXFwUVBSSkVFV1lwQklQdXoxMnktcnNIOFZvQ2htY1Z6a05pU1liOEQ4eExtZlFBN0xMRDZ1YXVEQnV1dEhPQVB1TTE5NDR0NTlzRXVISEdnQThLaF9GNmPSAXdBVV95cUxQR1BMQ0xSQlBZN0duQktERnJsSmpMNzRJVFNQd1doQ05vQ1pLVjZmTXJpa1F4NWZWTEk0QkVTNVZ1YU1qanlYSlZzYVc3TUlXNEg0b01QbUFlcjdyVnhrdF9tQWEyWE8yeE1SYmZhTmxjQmljY3ZsMA?oc=5",
-"src": "스트레이트뉴스",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T14:13+09:00"
-},
-{
-"t": "모두의AI 출시 첫날 '정보 검열' 논란",
-"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPd0FMZEk0VUd1NkUyNVJnQ3dYNms0ZWFIUUdXOEplYm8yRkNGLWFtTG95a3ZnRl9FNzM3cWhBNzJrRUFaakFiV2RqTGRNLS1MYzkxN2gzS2tSNl9LOGlmX1AyM2o?oc=5",
-"src": "포쓰저널",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T14:12+09:00"
-},
-{
-"t": "무료 '모두의 AI' 써보니…에이전트 아닌 '구형 챗봇'",
-"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NSU1BZkNkVTMwMnNoUFh6eTZITFJHUktaZFNZQ1lpUl8zN0dYRlpZRmpkZUpYZ21UV3JCSnNPS2VseTZCbDRoNG5FWThVbVZOM19Z?oc=5",
-"src": "경제타임스",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T14:11+09:00"
-},
-{
-"t": "제논, 가스公에 AI 에이전트 구축…23억원 사업 수주",
-"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MUlVsQnl1VFVYVk1pS0pka2pLa1pXdTBuZ0ptNEdXekYzWjNXYlVHa3RPTFV6RmtsVzRvckVvSjgybDBVNFBpcmFXbWlEWmtQV181X3A3OURHdw?oc=5",
-"src": "파이낸셜뉴스",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T14:08+09:00"
-},
-{
-"t": "출범 10년 맞은 인뱅 3사…‘AI 에이전트 시대’ 대응 한목소리",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tMDhsbkV1VmpZOERrcjZPdmcwbklNNE9FMG9tR1Jjai0xdVVIZzdObG1qbWJWeUJvTUtqdWJ5S25wLWpmWWpkMnc1ZjZfOE1IT2FFNGp1dGdUOUptWnZvNHdSTDdxdVBpM3c?oc=5",
-"src": "월요신문",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T14:08+09:00"
-},
-{
-"t": "Google’s new Gemini agent gives Siri more catching up to do",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZVlQZ3B4YlpIdTJvbXB0Uk0yVVk1NmdncnZDem9EMHBHUzVRMnR2VlFpZXhRMzRqQjRjdEJieGtTeFpidVNJVENNd2hVMXhSV3djNzBWLWVzTGMyUDZ5d3h6b0Q4cHRsUEFIT0pZMl9ZUWlBVUxmNi1GRnVqMXI5dVNwSjNQM1dWdnlKdnZjQ1ZJRjg?oc=5",
-"src": "Cult of Mac",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2026-12-15T14:08+09:00"
-},
-{
-"t": "부평구, 직원 대상 인공지능 활용 역량 강화 교육 실시",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xZFJOQjJSTEt4UlpKcWVONlVVbUZmMm9oYTQyRjJQTUw1aHRFN0RGeHVXcFFQMy05ZXlwSFU2ODNQeFZic0tZbDk4TzVhaFYxSm1MbGg5Sld4V040S2ptc251VEdqUGgzNTdrUmNR?oc=5",
-"src": "서프라이즈뉴스",
-"g": "국내",
-"q": "인공지능 활용 사례",
-"at": "2026-12-15T14:07+09:00"
-},
-{
-"t": "TV 리모컨으로 AI 호출한다…KT, `모두의 AI` 이음큐브 출시",
-"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WdlRFRktwQmJZUDNlNjRiVDZCY3psMjlCanpMbHlJSHByekEtMENFbTJieEVRWHAwa0FGNTB6el84T2h4MEpNYzJUWlBuVjNySV9aaWpLZWVLNEV3WlZVX0o5UzA?oc=5",
-"src": "디지털데일리",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T14:06+09:00"
-},
-{
-"t": "BGF리테일, 기업혁신대상 대통령상…CJ온스타일·아이패밀리에스씨 총리상",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56aUI0bXFPN25nVnZib2N5U3p0T0ZVM205SWVkbU1hV056N3E3RVhBck5JTFRweThIZTh0VThSQy1uTWYyZTQ3QlBwbWVHc2ZPdVBwWHZvVVZVYUVRWmc5QmVUU3hNbzMtVGllMQ?oc=5",
-"src": "뉴시안",
-"g": "국내",
-"q": "인공지능 활용 사례",
-"at": "2026-12-15T14:05+09:00"
-},
-{
-"t": "“공부 0시간”…AI 에이전트로 대학 학위증 딴 개발자의 고백",
-"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZck0xQ3FJS3hNZkRnOHRaODRWWjd1cXN4R3dxWlUzT3NCNFhnb2ZNeG9jOUZobkxZNlNva1pMaExhQkhhbWx3clBxbTdGTXZUTXJHQ1BRT2NFMDlMcWhUR25uQW5Ea0tBaUhPTEhMVQ?oc=5",
-"src": "한겨레",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T14:04+09:00"
-},
-{
-"t": "美 AI 빚 3년 새 5배… “韓 반도체·금융 충격 대비해야”",
-"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pQk5rQXp2Z29aLVBCV2NrbFpwX3hsb2o3WmFoVDJRX2d5YldYQ084bUNIVmFzZUE1VDI2ODZoV2I3LVFscl9ldDhXY2gxNWRKUHYwdV9JLUg4UQ?oc=5",
-"src": "브릿지경제",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T14:02+09:00"
-},
-{
-"t": "올리브랩스, 카카오벤처스·베이스벤처스서 시드 투자 유치…포워딩 실무 대신 처리하는 AI 개발",
-"u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hU29CeDlEQ2xFN1owV3ZoLTRHMjIzNE1jWlZrRExjYWs3MTc2S1ZoZVJkYzgyQ1dTc2VoaHV2T1F6LW9BYVpUMg?oc=5",
-"src": "플래텀(Platum)",
-"g": "국내",
-"q": "AI 스타트업 투자",
-"at": "2026-12-15T14:01+09:00"
-},
-{
-"t": "공대 입결도 AI·반도체가 대세…채용조건형 계약학과 강세",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05aWhvbTRFblZoeUhyUnR0Vjd6UmJ4Nkl5ZFZ4b0hnV0JhM1RUQjJCYmE3OVlMLTVkX3lEVDJKRGplZHRWS1h5bWZtcko5TUhGVUhZb01JemFWMFp1NVB6empVNk1PcU9Xc3UyekV30gFyQVVfeXFMUDdraFBPWTdXYXVhN0wweTBLdndBbnVxTW5wdGstdGhYMjAtYS1ubWxQN0hlSTZUSFFkS3BtOW1FMlNMU2I4eXV4U0VmVFhHRTdjWHZpVl83NFFLbEJaMUM4aG1MMTRtR3VYT0U0bjN2eG5B?oc=5",
-"src": "에듀플러스",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T14:00+09:00"
-},
-{
-"t": "“메모리 성능이 곧 AI 성능”… SK하이닉스, IEDM 2026 기조연설에서 ‘통합 AI 메모리 플랫폼’ 비전 제시",
-"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KMEozV3NkTFpGMmRoYndRcV9QYnNTQ2pZOGx0UEVEWUhfRTE3RXMyWlNpdmRXRWZoUmtDQlkxTXA1SGNweUxkU0RUWVkyUTZEOGhKSWd4T3c0Wkg4OVlfbjRwa2FoUQ?oc=5",
-"src": "SK hynix",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T14:00+09:00"
-},
-{
-"t": "애플 시리 AI, 메일부터 건강 관리까지…iOS 27.3서 써볼 기능 10가지",
-"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sY2c5S0RISFc5SkpUUFlGWmhCQVlNME56NFVyVTFrTU13V3ZZang3Q0w0YzV0R2FKYUZRYzlGMVJfUnpoc2pWSFozWDF4R01LcnluN2JVZll1TjJ5QjJLOHozd1RELXRYM3ExS3RkYUhWcEU?oc=5",
-"src": "디지털투데이",
-"g": "국내",
-"q": "인공지능 활용 사례",
-"at": "2026-12-15T13:58+09:00"
-},
-{
-"t": "HPE, 엔비디아와 AI 팩토리 고도화…에이전트·토큰 비용 통제 강화",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IbWpDYUUydkdPQUpNbUFaaHpqV2dGNElyV1poMnI3ZWRrX3M3NGNvTnhrcjZ4c1VvZE5NS3FsVzVKWWR6UlhnRFRtZWZ2aXl5UENKYW13?oc=5",
-"src": "지디넷코리아",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T13:58+09:00"
-},
-{
-"t": "Gemini Agent: Google’s AI agent launches in the Gemini app; Germany will have to wait",
-"u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNS1DZTFXZ0lZa1hQSlBsVThQLUp1NGs2YTV3RjZyZFRsUnVvM24tcHVSN0UwdWVOakU4Z3IyQW5uVGZZdXIwUGQ0X0I1bWtxMjZpMWhudlVGVThWQjRGVldjdHZhSlNIbXVpcE5VbXFRVEJhNjRSRVc4LXZIRXVuSmlGeExpdnBoVGNvbGNzZncwcUxQZnk2VTM0NTZwZmFCM055dUFmOE50Smx3SW91WktDa2oxd2s?oc=5",
-"src": "Basic Tutorials",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2026-12-15T13:57+09:00"
-},
-{
-"t": "동국대 김성준 교수팀, 한·독 공동연구 국책과제 선정…차세대 AI 반도체 원천기술 개발",
-"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vYlJPRjl0azYyMkFFSVh6MG1hSDJRWWtPOUdGYjk0WENxZnVUT2d1UEEweWh0YzIwTWVPYmV3XzNrTzA0YmNPaFRoWEd4OVFFcFFIQjB2cEtfSE1feUg4SnRKQXhaUzZVTkR5YWQxSEFCeU3SAXdBVV95cUxQaEROVjY3S1A5V0dENFBsci02bjRhRzVjZG1FSkM4cDJhNGo2SGlXdGotZmRCbWZSZk1aZ3NIZ0Q1UlBGQzQ3ZGdlRHJEZVJ1QWJDdThLcW04M1JFZXBkVWJCZHl5OXBQdy1CQldnNklMMkNFTEEyOA?oc=5",
-"src": "핀포인트뉴스",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T13:56+09:00"
-},
-{
-"t": "용인시의회 연구단체, 디지털 업무혁신·시민구단 운영 과제 점검",
-"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TSVU4b0xvOHQwcUJsb2taV2M3d1o0aFNUQUdlbTVudmpzWlkybG1xWWo5NUZoQlhPVUNoenRtZnJJeDNzTEEteDRzRVFJQkFkM1I3cG1hV3N4WEFTdGE5eTVEMUgwNVRZVkE5aDk0UdIBc0FVX3lxTE5KeHF1MEZidWE1b3VERkU1XzZEOHhOc2hGYWkxSE5vdXV1Vm5oYTQ3YlY3bk9nLWdpWHNDNWxMN2pncWk0LTJaQnVwMEJJbVA5WHNnNmMza0pLSU5GZGJnRUQ3dkNxTjhLRm5JZkNRX25ySW8?oc=5",
-"src": "뉴스웍스",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T13:55+09:00"
-},
-{
-"t": "제논-한국가스공사, 약 23억 원 규모 ‘Agentic AI 기반 구축’ 후속 사업 수주",
-"u": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5dFBVZ24yS05pWE56THVwdThRMG9RelRBYmxiZjdIN1ZDLWRnckpqa0pxNmhVSVBYTkNzeWh1REh4ODRvc29xdWhNUjNPc1lPdi1rV2o5RzBzRkFyS05KUUdvOUlxUE9YLWhtbzBaRTRBUQ?oc=5",
-"src": "디스커버리뉴스(DISCOVERYNEWS)",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T13:54+09:00"
-},
-{
-"t": "한성숙 총리 “‘모두의 AI’ 출시는 AI 주권 확보 첫걸음”",
-"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14MTU0dzBtSlJSUHlXZTNvNWM0ZEhDWWYyN3NoRUN6SFl0djBXUjdJVzdSd0sweGF0S3NGMzR5VGt5RDIxMzR5dkRCTU5IT2VzZmJXcW84OHRoRTduUWo5Q2kxUVdUS2VHQU1J?oc=5",
-"src": "일간투데이",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T13:51+09:00"
-},
-{
-"t": "AI 반도체 훈풍에 원화 강세…블룸버그 \"내년에도 엔화·대만달러 대비 우위\"",
-"u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpQkNUSkN2bUxkMmk2ZXZTV3lGZUk5LTAtLTRDdUFkcTI5bGM2ZUFuY1B2MlpENWVkd01aMHc3U3pKU0FKSzhJSVdnN1NTX0NP?oc=5",
-"src": "블루밍비트",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T13:51+09:00"
-},
-{
-"t": "구글, AI 반도체 공급망 변수…인텔 EMIB 수율에 TPU V9 일정 불확실",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nTHJ1YzRTZnprN0Uyd1lZLU5aVnZVQ005eVNqQUNYZkdrbEdseXVXTkNxSUppRUtkYWpIZ3Q2bnVpbjV6OXViWldIX2k5enpsWmxkeVkzYXJOd2UyVTlBU09hbXhjZlk?oc=5",
-"src": "제민일보",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T13:51+09:00"
-},
-{
-"t": "접속 오류·답변 지연·대화 기록 보관 논란까지… ‘모두의 AI’ 출시하자마자 이용자 불만에 뭇매",
-"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaHd6Um9Rc0xqYzc4clg2S2lmX29FamhSVWdWV1NkaURkVXFoTjVjSVhNWnFwZ09oZk1xaDFpUWh6bGJfb2w1STdMTUlkdkkyS19TRWxCdE94cFRFLVVaYUdscWJ5dDZRZ09PR0RPNEUxV3BxS0dnZThOQ3Vpc2h2Wkh30gGWAUFVX3lxTE5KN0dqbEtjbXdmUWhzbGpkc1hNenlKWUFuRE5rUk1WTHNhTmZnemZhbUM3OHd4czdjdmRObnZaa2RsQ29nQUswaG92X2tqcGd3MlY1d3kwLUF0UThPbUNmUGJqZ0RTMWhaV1dtTElPbExZU0t3RU1pWVVfdHhfMlo5X1hrQW52SGMwSjluMU1yWUU5NVE2UQ?oc=5",
-"src": "Chosunbiz",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T13:50+09:00"
-},
-{
-"t": "'내 손 안의 비서' AI 에이전트 몰려온다…외산 vs 토종 맞대결",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ISXBvQzd4aE5qMUtvUnp4cUZ1akJvSkE4aW9EMDNjOG01dWZlTm9MblF5S0M5cE55cHE0RWtfSXdZWHhpOEk0dWNYcVkwTkVDQUpFMTJrTFpzS2NJaHJ0c29YNktvN29MTXpZTQ?oc=5",
-"src": "미래경제",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T13:50+09:00"
-},
-{
-"t": "부산대, ‘부산 AI 에듀테크 서밋’ 18일 개최",
-"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fVWpkbEpxZDdzb1JXZ0o1dWJpek9IeDh0bkVEekQ2YmphcUdUc3dWTWVQeEdNWkdQZ1ZGVVNkMGJORU9hZzcwRFNaeExaWkxCbnNDOXVSRTl0dTFVQWRuOTFiMl9vWnN6NzI4dUhiT2RzTmduSjhwUHFXbw?oc=5",
-"src": "부산일보",
-"g": "국내",
-"q": "인공지능 활용 사례",
-"at": "2026-12-15T13:48+09:00"
-},
-{
-"t": "핀테크 스타트업 헤일로, AI 에이전트 송금 앱 ‘헤일로’ 클로드 커넥터 디렉터리 등재",
-"u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBWaGdwWXNsRVAwSzE2cWNSbm1vV1hpQWdEc3dpeFR3eUZlalAtbUtYVHdaeVVzdWZTb2NhU1BzOFJ4QU5HYlE?oc=5",
-"src": "beSUCCESS",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T13:47+09:00"
-},
-{
-"t": "'모두의 AI' 출시 첫날부터 서비스 차질",
-"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRVjZWaUJJUGE0TDBpS1YtbWpqVUNLNXNrZ1AyTFFzSWZMWGQzZFV0OW1FSGJHT05jQ2QzTGVmeWxoTWVRM0VSbVZ4djVRQ2tQeVN4SDI2VE81cFNmTFlaOTUwSmFhbFZIYnpIMkdIaUxJYTVYZGfSAXZBVV95cUxOMnhFWWZ0Z3d1RlNPck9CU3BDb1FHWVpIN1NEbTVueUlxeEpJbmw4S0hFWGVBbkc4RkxZS19ObzNtNmpBYzFEd1BNcmVubGZrOFY3ZTkxTkFsZ3N6QzNYdnM2VGttYndrSDVZcEJ2bG1MTGhXckpB?oc=5",
-"src": "MBC 뉴스",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T13:46+09:00"
-},
-{
-"t": "전남광주, 28조 규모 도로망 확충 추진…AI·반도체·우주산업 연결",
-"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nbmlsVmVSLWZxaldTMTBEd1A5eXAyZFFYX2NyTTZWWGdsbHVRMjFDMnZXZHlSTG9qNmcwaFhTaFpBanFuSFZ0SGhUNl9EM3FqN0tEUlNnb1ItN242RlRwTzZqaUk1cEFvZjFWS2RTaw?oc=5",
-"src": "산업단지신문",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T13:46+09:00"
-},
-{
-"t": "한·독 연구진, 차세대 '3차원 AI 반도체' 공동 개발…동국대 김성준 교수팀, 한국·독일 국책과제 선정",
-"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xbjFaUDREUGZPRkFRdHVEOTNUeGV1YlJCNVY5ZzJHeTRJdEgzUWRKZWhwbzBRZmFQUXVPZzlYc29KRUVfQjBlQm5tMEJVbEUzVjdYSklWTjVyVDhBOHZ6dXJxV1EtOFJPbEc5QjlJQdIBckFVX3lxTE5xa19xeG9BUk5TSXZSREdVczNqTUhrb0lWdjRjZkdDZk9RcDVuZ3M3N1phdWdWWGxvcnFUQU9EcnFwODUwQW5NbGtSMzlVanpyN1dKdWZnQkFsQ1NDMVdlTWFFbEJWalRzS0d0ekJNUFdGdw?oc=5",
-"src": "팝콘뉴스",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T13:46+09:00"
-},
-{
-"t": "Google launches Gemini Agent, a free assistant that works in one chat",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTZWTXkwQThETDVKSDIzNTVMVG1sdzIxWDNmTUNuOXo0V3ZQdFdQTlR1TUJqWUNLbEZJZlRFcmtYWE9UbF9kNThYM0RDVGcxRVplenJGMU5qYkkzY3Eyb0o4TVBfMXQweXg3STltdHpDMlRIQlB2TVFyNW95U004WW96SFMtWU5qWlRiNUdWYl9OaU1RdUpIdEp3NExkdDRoNVHSAacBQVVfeXFMUHRmUTJ6RWJydFJvdENwSDZjRXlaMEkxT3JIX01MYkVzVUxpNDZCcEFLNmNCVnh1U0g2NV9sX3pfZmhNOHFSZmdMUWoybkpRZXFIdTZNQWptLTRhRFNDUjNGQzJ2Z01jRXhybDJ1MnJKSlRJc3g5aEVxSWkzSHlOc3BtclZTYzdnOHV4RTBTM200aldPMVdTV3FiSUhzMmRESnZUVEFibGM?oc=5",
-"src": "Gagadget.com",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2026-12-15T13:44+09:00"
-},
-{
-"t": "Google's new Gemini agent launches in only four countries",
-"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTWhVamdxeWNkeHZUeElRNXR4UkhRWHNIdlVyVGZhUDNmUGhhRGozV1FFdEV2dWpuLTkweVBLX0lfc2FPRUd3cWw2Q2ZTd0FoNEFKS2tOMThIejhyWEstUXk0SUlyOXVoallOQnJ1NzlsQlBfbmN0TGwtRy1zQVp0SElqR1FMeGhudDhFYkxwYw?oc=5",
-"src": "digitimes",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2026-12-15T13:44+09:00"
-},
-{
-"t": "BC카드, 생성형 AI로 금융빅데이터 활용 문턱 낮췄다…자연어 검색부터 상권분석까지",
-"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHU0lrZDdEemJ0ajdkaTN0bU5Yeng5dDEyUDhOQmU5ZTdsUWpScnR4WUMxYndCV0xWcWg5Y3M0ZXd4cEhYMkRnQlM4Y1l4M0MwTnFoQTdqbE1wS05TVHNoOWp0ZlJVeHpFT0Znb1ljWQ?oc=5",
-"src": "이코노미사이언스",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T13:44+09:00"
-},
-{
-"t": "韓총리 “‘모두의 AI’ 출시, AI 주권 확보 첫걸음”",
-"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNSEFmYi1mUjRuUU16YlJxc1haRmhyTFVUSlA1Qk5qWVBFTGEwTVZSSGhfcWFIZTNPR1NjTlJNRDVHcTZOYWRRcC15bE92WEViN1HSAVNBVV95cUxPLUFDTzlSN2dRRmNSSFg5N0N3UjU0Szl2dDloVl8yMjIxQXFIa0JNUmUtTVlOVEVNN2Z1bl9Ba01mS3VCMXBxRFRkS29BVlYtQjFtbw?oc=5",
-"src": "서울경제",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T13:41+09:00"
-},
-{
-"t": "채용 문 걸어 잠근 게임업계, 'AI 인재'에게만 문 열었다",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NMTN4cG5ib2F1ay1TSDd4RS05Mzl0MUhVVFV2c0M4TmZla25TX2tDQlBFQzgzZ0N4NmQ2aTVwc1R4R3RROWNQUUh0NFNnVTltZHdDOG9UOUt0RkdNd0Q4SUtpTFlYYnfSAWxBVV95cUxPalZ3MHdyaTFNd1BoWXRqS2dLZ1FRcXlhTFBRVW9Bdm80aWRIWl9pdW90QTE2ODFiNDl4VXUzSkdMSDJncWViMk85RTZ2Q0Z3ZUJnYzVwSUMyZFlJcmt1TDNoWXhMZnVXcVM3a3g?oc=5",
-"src": "머니투데이",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T13:40+09:00"
-},
-{
-"t": "선문대, AI·스마트팩토리 산업인재 키운다… 교육·취업·지역 정착 연계 강화",
-"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JSTlaUXFkLVVOTGN3QW1vaGpYa0pKNGliQWQ1dFJoMVoxNHVTcGxaVTFwYkZ2dEJ6ZXptZ3VDUU9LZHVoMldyUWdmclJzVjl4NjBGMDNoOVgyWU0ycExJb0tDVS1jR1NuMUVB?oc=5",
-"src": "현대경제",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T13:40+09:00"
-},
-{
-"t": "[AI가 건 전화] 피클 걸고 에이전트원 받다…AICC 새 시장 열린다",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sMFFmNmJPTncwUmVHbklkakw0WDZwUFRBVDNTeDNubk5ka2Voa0psUlZsSVhIRzRXU0VkY0tBcF80Sk5zUWREVWpjYnBpYVY4a0oxeFA0VW5EWWh6VlBJaWIxN0hRQ0810gFsQVVfeXFMUHQ1cGFNMlZ2VmIwOHNiOWlsTjRfSmZsT2FGTURhWU9tenducEFodlA2M09zWV9rQ3Bwb0pmcDFzQlp0MlJCZGhWUzJJWlAyUmg4UDJfWjZLZGZuTHBNWW1rTjBxeFF0X1FfUW5u?oc=5",
-"src": "블로터",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T13:40+09:00"
-},
-{
-"t": "동국대 김성준 교수팀 2026년도 개인기초연구사업 글로벌 매칭형 선정.. '뮌헨공대와 3차원 AI 반도체 공동개발'",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xWjBodE12S3MwaTZ5YUNyZ19GVERVanBYTUNZTk1Yd1lUUlhuTkFfN1gtczF3a01ZX3hMTXc0S1lmaFVvSWViVERyT3kzclRnSXJrbUpyX2Zma2VxNWxNcU5qOHR3QVczTGhqSQ?oc=5",
-"src": "베리타스알파",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T13:40+09:00"
-},
-{
-"t": "KT, 모두의 AI 서비스 ‘이음큐브’ 정식 출시…TV·전화·포털로 생활 접점 확대",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qdTlEeXVxQTA5cWdTVWtSWThWNzBscjlFUzNwc2VHeFE4VEJiWkpScjZPWWprV3JnbDR5Q3NWajFlV3EzOTM3U2p1X3pqWGs3clNhWWdVX0lxQUZYMU1JdVhBRDZOMG9G0gFsQVVfeXFMTkRhaU5CVnlRQ0ZDUDZ5NGhZcE1laVZjM0NTa19QVXlFRDJiaVo4a3gtdUlsNjRLTGFCZ3BkY1AwNFg4NThuTzJXWXVMY2lIcGhfYlh0XzdIYzBXb3dfZ2wwbGVPSUpRTjVNNjJl?oc=5",
-"src": "직썰",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T13:39+09:00"
-},
-{
-"t": "카카오엔터프라이즈, AI 에이전트 시대 해법으로 ‘하이브리드 GPUaaS’ 제시",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lempfdjhuMllpTVFoelplNUg1YzNxWVlJUDFqeDctTWh3dk9UUkZlUmlzUUtHS3hqdjlqOF93RzYtbWc2X3VkOUlDQTNwUllIeS1wMmxpSWxHbml1enFoTEpSallJWjV10gFsQVVfeXFMUGdLd2dXUDN3X3ZwZWlWeG55WnNFOW5lRExOUnRHbllyX3hZa1A2TWJQaXBBbV81bF9wWTVlY0IwRWtwX2Q4bEZ3SXN4TFpCODdnOXp3b1g3ZG5BUXJnekZjakh6ZlZFbk9aOVVN?oc=5",
-"src": "직썰",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T13:39+09:00"
-},
-{
-"t": "퀀텀에이아이, 신한라이프 ‘지능형 개발 에이전트’ 구축 착수…IT 개발 전 과정 AI로 연결",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwSld0TUl2M0MxRHRCaW9rMW5FeWYwNTJnNy0tSEVheXRmRG9ya0lIV2VLaVRJUmxBV2ZwSEw1UTlPc2d2NTZJQTMwZjBYMEJJQXJGTFcxbTBkQ3F0UlkyTXFUV0VQQUE?oc=5",
-"src": "인공지능신문",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T13:38+09:00"
-},
-{
-"t": "연결된 엣지: 국경 없는 의료 서비스 - 5G와 AI가 의학의 미래를 어떻게 바꿀까",
-"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ1lKS3I5MzlTX28wdGJ1OXFuREdBRmt5REdjbHZsbTYzZ0lMQlJXVVl1SkRYVmtreWdKTlFpZ2w3bE00RU1ReWZsNDJ4YzJTMUFoVk1hU2hHQXdSa2Nvamh2RlNTVU5GTy1RRjhlVl84LWtvWGhLOGpBWUlaTUREZ2s2ZTV4ejBvSERJY3ZHdi1iTzN6cVlMU0EtMHB4eXd4QnZiZ0RaTjhTQQ?oc=5",
-"src": "Vietnam.vn",
-"g": "국내",
-"q": "인공지능 활용 사례",
-"at": "2026-12-15T13:38+09:00"
-},
-{
-"t": "엔비디아, 인도 AI 영토 확장…L&T 계열사에 2,400만 달러 투자",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DQ0FQYVdfVjByUzNGZ1E1YURFc1ZMcFZFX1A5SzM0emh0MlJhMFF4UFFVbzdPdlNzcWNqVUlLclFlQjMwb2ZMOENGbjl3ekpsZE9QV2lFQldsVFJHa1ByMlJ5aFpMMjg?oc=5",
-"src": "제민일보",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T13:38+09:00"
-},
-{
-"t": "답변 오류에 정보 통제…첫날부터 혹평 쏟아진 '모두의 AI'",
-"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IaHVfRDA0NzBmbFVxck1BNmtXM1pSMzdkbDMwbXFZTzlQZ3laRDVNaS1xbUxzSmZCRUdaSVhEV1MxSWJvT0tUVmdhREFJNnJBUjlIUWtwc2h6SW52ZGktNnhlZ09ab2s0cHRZ?oc=5",
-"src": "대한데일리",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2026-12-15T13:36+09:00"
-},
-{
-"t": "인천공항에 구글 AI 체험부스 떴다…맞춤 여행코스 추천·포토카드까지",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Zck5ON2VFQTVrN1Y2R2VidUp0UUhjRzZfbTdJQ0IxaXhFSTcwVjRIXzhwQnlDZmVfWEFWalQ4cDU4Y2FIWHlzd05Cd2NoajZxSkIybjVYNzdVSjZrYk1ZSnJXVVlhbDM2?oc=5",
-"src": "녹색경제신문",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2026-12-15T13:33+09:00"
-},
-{
-"t": "이노그리드-베스핀글로벌, 클라우드 이어 공공 AI 에이전트 사업 ‘맞손’",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YZVQ5ajRsZDZxTlpaaVhwdTUtUE5jd3UyLVdKcmxVMUJzRWNGYURLd0NQNXJaMVlVSzBuZWZiSTBETUxsMXM2V0NtaUJJSTFEamxjVVg0Q2VaOGdRWUhQSDZlU2dINTAt?oc=5",
-"src": "테크월드",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2026-12-15T13:30+09:00"
-},
-{
-"t": "Google to rent Oracle Cloud GPU clusters, deploy TPU clusters for Gemini models",
-"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMW5JSFpmcnJoeGVEMU5xZTdEdTdVWWU2bXlQSm54UU5xeVRwVDNITnFMUVZBY25pYjhhRWJEWEgtRHp3Y1RTcHVWOWlVeGxLbUZHdFBINmNNZVo3VzI3Q29UWUpMUmpUMGlLYzZFR2VqM213d0RQeUNBbjlGOVUwbXRmUE1oQ0tuczl2R2FqNU1RM2FRcmgwdnlBLWVNZGpqUUs1WE56bEJUQQ?oc=5",
-"src": "Crypto Briefing",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2026-12-15T13:30+09:00"
-},
-{
-"t": "SK하이닉스, 일본 반도체 공장 신설 검토…글로벌 AI 메모리 생산망 확대 주목",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEYzZKTXo4c0U2eHNNZW9feS1ObDlJQW5OZF9CdXVqUzdfYWJMcERrQXZtUFotSnlWQU1lMFI0RTFxX28xVkMtVmhSZXJwdFR3T3hXV0dfdk1NTjRqbVdqc2NJOGVkbTVpY0h6T2lOX0o?oc=5",
-"src": "Korea IT Times",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2026-12-15T13:25+09:00"
 }
 ]
