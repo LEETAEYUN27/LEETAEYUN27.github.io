@@ -194,6 +194,7 @@ def page(fn, title, desc, body, css="", js="", ld=None):
     <button class="theme" id="theme" aria-label="밝기 전환"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
   </div>
 </div></header>
+<p class="wrap" style="margin-top:14px;font-size:14px;font-weight:600">만든 사람의 다른 작품 「인더스트리와이어」가 선봄 AI 박람회에 출품 중입니다 - <a href="https://seonbom.com/b/industry-wire-5vafm?f=archive" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">써 보고 12/21까지 투표하기</a></p>
 {body}
 <footer><div class="wrap"><ul>
 <li>사례는 매일 아침 7시 40분, AI로 만든 것·기사·공모전은 하루 두 번(오전 7시, 오후 7시) 자동으로 새로 모읍니다.</li>
