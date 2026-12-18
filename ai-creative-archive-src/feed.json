@@ -862,5 +862,101 @@
   "t": "아이폰 안에서 돌아가는 음성 조작 AI 에이전트",
   "u": "https://github.com/DanielOu1208/stardive",
   "id": "2026-12-18-stardive"
+ },
+ {
+  "at": "2026-12-18T22:55:00Z",
+  "d": "2026-12-19",
+  "f": "소프트웨어·앱",
+  "k": "github",
+  "r": 5,
+  "s": "JD 오픈소스가 컴퓨터, 휴대폰, 로봇을 실시간 음성으로 조작하고 중간에 말로 끊어 지시를 바꿀 수 있는 에이전트 프레임워크 AnyDive를 공개했습니다. 하나의 구조로 여러 기기를 다루는 'Anything-Use Agent'를 내세우며 공개 이틀 만에 별 657개를 받았습니다.",
+  "src": "GitHub · jd-opensource",
+  "t": "말로 끼어들며 컴퓨터·폰·로봇을 조작하는 음성 에이전트 틀",
+  "u": "https://github.com/jd-opensource/AnyDive",
+  "id": "2026-12-19-anydive"
+ },
+ {
+  "at": "2026-12-18T22:55:00Z",
+  "d": "2026-12-19",
+  "f": "경영·창업",
+  "k": "news",
+  "r": 2,
+  "s": "히어 심지윤 대표는 상근 인력 1명 체제로 150여 개 브랜드의 전시, 팝업스토어, 포럼 브랜딩을 진행했습니다. 생성형 AI로 콘셉트, 무드보드, 2D 그래픽, 3D 공간 시안을 만들고 견적, 발주, 일정, 현장 매뉴얼 작성에도 AI를 쓰고 있습니다.",
+  "src": "공감신문 · 12월 17일",
+  "t": "상근 1명이 AI로 150여 개 브랜드 전시·팝업 기획",
+  "u": "https://www.gokorea.kr/news/articleView.html?idxno=889624",
+  "id": "2026-12-19-hiir-solo-branding"
+ },
+ {
+  "at": "2026-12-18T22:55:00Z",
+  "d": "2026-12-19",
+  "f": "과학·소재",
+  "k": "github",
+  "r": 1,
+  "s": "맥북에 들어 있는 가속도계와 자이로스코프 신호만으로 어떤 키를 눌렀는지 추정하는 머신러닝 연구를 공개했습니다. 직접 해 볼 수 있는 브라우저 게임과 전체 평가 결과, 방어 방법까지 함께 담았으며 공개 5일 만에 별 731개를 받았습니다.",
+  "src": "GitHub · ds-kimi",
+  "t": "맥북 모션 센서로 키 입력을 알아내는 연구와 브라우저 게임",
+  "u": "https://github.com/ds-kimi/keytremor",
+  "id": "2026-12-19-keytremor"
+ },
+ {
+  "at": "2026-12-18T22:55:00Z",
+  "d": "2026-12-19",
+  "f": "금융·커머스",
+  "k": "hackathon",
+  "r": 4,
+  "s": "인도 쿠르눌에서 열린 'Bolo & Build' AI 앱 개발 해커톤에서 동네 식료품점을 위한 음성 기반 계산 앱 'Vyapa Counter'가 1위를 차지했습니다. 노인 돌봄 솔루션과 농민용 작물 가격 안내 도구가 2, 3위에 올랐으며 온라인 포함 128명이 등록했습니다.",
+  "src": "The Hans India · 12월 15일",
+  "t": "인도 쿠르눌 해커톤 1위, 동네 가게용 음성 계산 앱",
+  "u": "https://www.thehansindia.com/news/cities/kurnool/kurnool-students-explore-ai-powered-app-development-at-bolo-build-hackathon-1151764",
+  "id": "2026-12-19-kurnool-bolo-build"
+ },
+ {
+  "at": "2026-12-18T22:55:00Z",
+  "d": "2026-12-19",
+  "f": "기타",
+  "k": "hackathon",
+  "r": 6,
+  "s": "사우디 메디나에서 열린 타이바 관광 해커톤에서 AI 관광 일정 플래너 'Fus'ha'가 지속가능 관광 부문 1위를 차지했습니다. 229명이 63개 팀으로 참가했고 주차 혼잡 예측 등 8개 수상작이 나왔습니다.",
+  "src": "House of Saud · 12월 14일",
+  "t": "메디나 관광 해커톤 1위, AI 여행 일정 플래너",
+  "u": "https://houseofsaud.com/madinah-taibah-tourism-hackathon-winners-2026/",
+  "id": "2026-12-19-madinah-tourism-hack"
+ },
+ {
+  "at": "2026-12-18T22:55:00Z",
+  "d": "2026-12-19",
+  "f": "제조·하드웨어",
+  "k": "github",
+  "r": 7,
+  "s": "Home Assistant용 대시보드를 플러그인이 아닌 아이폰, 안드로이드, 맥, 애플TV, 애플워치 네이티브 앱으로 직접 만들게 해 주는 키트입니다. Claude Code와 함께 쓰도록 구성됐으며 별 288개를 받았습니다.",
+  "src": "GitHub · distinctperspective",
+  "t": "Claude Code로 나만의 스마트홈 앱을 만드는 키트",
+  "u": "https://github.com/distinctperspective/neos-home-assistant-dashboard-kit",
+  "id": "2026-12-19-neos-ha-kit"
+ },
+ {
+  "at": "2026-12-18T22:55:00Z",
+  "d": "2026-12-19",
+  "f": "미디어·콘텐츠",
+  "k": "github",
+  "r": 3,
+  "s": "Claude Code, Codex 등 코딩 에이전트에서 숏드라마와 모션 코믹 영상을 템플릿 기반으로 한 번에 다시 만드는 오픈소스 도구입니다. 200개가 넘는 템플릿과 로컬 실행을 지원하며 공개 나흘 만에 별 1,455개를 받았습니다.",
+  "src": "GitHub · nexu-io",
+  "t": "숏드라마·모션 코믹 200여 개 템플릿을 에이전트로 만드는 오픈TV",
+  "u": "https://github.com/nexu-io/opentv",
+  "id": "2026-12-19-opentv"
+ },
+ {
+  "at": "2026-12-18T22:55:00Z",
+  "d": "2026-12-19",
+  "f": "게임·시뮬레이션",
+  "k": "github",
+  "r": 8,
+  "s": "Rust로 만든 WebGPU 기반 픽셀아트 게임 엔진으로, 스프라이트를 겹쳐 쌓아 입체감을 내는 방식을 씁니다. 코딩 에이전트가 다루기 쉽도록 설계됐다고 소개하며 별 194개를 받았습니다.",
+  "src": "GitHub · Baylel-Games",
+  "t": "AI 에이전트가 다루기 쉬운 픽셀아트 게임 엔진",
+  "u": "https://github.com/Baylel-Games/susuki",
+  "id": "2026-12-19-susuki"
  }
 ]
