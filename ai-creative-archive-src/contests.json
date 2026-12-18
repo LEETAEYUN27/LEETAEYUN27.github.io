@@ -1,14 +1,5 @@
 [
 {
-"t": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
-"u": "https://linkareer.com/activity/370690",
-"org": "베이글코드",
-"fd": "",
-"dl": "2026-12-20",
-"src": "링커리어",
-"seen": "2026-12-14"
-},
-{
 "t": "[매일경제] 매경 AladdinX AI 창업경진대회 (총 상금 1,700만원)",
 "u": "https://linkareer.com/activity/368058",
 "org": "주식회사 고투엑스코리아",
@@ -32,6 +23,15 @@
 "org": "나인뮤직 아카데미",
 "fd": "",
 "dl": "2026-12-25",
+"src": "링커리어",
+"seen": "2026-12-14"
+},
+{
+"t": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
+"u": "https://linkareer.com/activity/370690",
+"org": "베이글코드",
+"fd": "",
+"dl": "2026-12-27",
 "src": "링커리어",
 "seen": "2026-12-14"
 },
@@ -135,6 +135,24 @@
 "seen": "2026-12-15"
 },
 {
+"t": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
+"u": "https://linkareer.com/activity/372277",
+"org": "과학기술정보통신부, NC AI, KTNF, 메가존, AiMX, 스카이칩스, 스마트인재개발원",
+"fd": "",
+"dl": "2027-01-08",
+"src": "링커리어",
+"seen": "2026-12-19"
+},
+{
+"t": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
+"u": "https://linkareer.com/activity/372187",
+"org": "(주)딥엑스",
+"fd": "",
+"dl": "2027-01-08",
+"src": "링커리어",
+"seen": "2026-12-19"
+},
+{
 "t": "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
 "u": "https://linkareer.com/activity/365130",
 "org": "비디에이아이(BDAI)",
@@ -189,6 +207,15 @@
 "seen": "2026-12-14"
 },
 {
+"t": "2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전",
+"u": "https://linkareer.com/activity/372184",
+"org": "부산앵커센터",
+"fd": "",
+"dl": "2027-01-15",
+"src": "링커리어",
+"seen": "2026-12-19"
+},
+{
 "t": "[키움증권] 제 1회 AI 트레이딩 에이전트 해커톤 참가자 모집",
 "u": "https://linkareer.com/activity/371394",
 "org": "키움증권",
@@ -214,6 +241,15 @@
 "dl": "2027-01-31",
 "src": "링커리어",
 "seen": "2026-12-15"
+},
+{
+"t": "2026 남이섬 AI 영상 광고 숏폼 겨울 공모전",
+"u": "https://linkareer.com/activity/372188",
+"org": "남이섬",
+"fd": "",
+"dl": "2027-01-31",
+"src": "링커리어",
+"seen": "2026-12-19"
 },
 {
 "t": "[진도군] 2027년 제47회 진도신비의바닷길축제 AI 창작 노래 영상 공모전",
