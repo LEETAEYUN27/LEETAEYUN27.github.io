@@ -26,6 +26,20 @@
 "score": 187
 },
 {
+"id": "itch:https://davnetics.itch.io/lift-it-nerd",
+"k": "게임",
+"t": "Lift it NERD!",
+"s": "This game was made for the AI Browser Game Jam 6",
+"u": "https://davnetics.itch.io/lift-it-nerd",
+"img": "https://img.itch.zone/aW1nLzM0NDE0NDM4LmpwZWc=/315x250%23c/GvSP6F.jpeg",
+"src": "itch.io",
+"meta": "게임",
+"free": true,
+"pub": "2026-12-21",
+"seen": "2026-12-22",
+"score": 100
+},
+{
 "id": "itch:https://kaisoco.itch.io/acemind-poker",
 "k": "게임",
 "t": "AceMind Poker",
@@ -37,21 +51,21 @@
 "free": true,
 "pub": "2026-12-20",
 "seen": "2026-12-22",
-"score": 100
+"score": 99
 },
 {
-"id": "itch:https://ahmet2858.itch.io/ai-factory-idle-tycoon",
+"id": "itch:https://ubikko.itch.io/glifo",
 "k": "게임",
-"t": "AI Factory: Idle Tycoon",
-"s": "Build, automate, and scale your own AI factory in this idle tycoon game.",
-"u": "https://ahmet2858.itch.io/ai-factory-idle-tycoon",
-"img": "https://img.itch.zone/aW1nLzM0MzQ0MzQ5LnBuZw==/315x250%23c/80ASGl.png",
+"t": "Glifo",
+"s": "Draw without looking. Glifo has to guess what you drew, on sand, ice, vinyl and 13 more surfaces.",
+"u": "https://ubikko.itch.io/glifo",
+"img": "https://img.itch.zone/aW1nLzM0NDM1MTI3LnBuZw==/315x250%23c/8UXkBd.png",
 "src": "itch.io",
-"meta": "Simulation",
+"meta": "Puzzle",
 "free": true,
-"pub": "2026-12-21",
+"pub": "2026-12-22",
 "seen": "2026-12-22",
-"score": 99
+"score": 98
 },
 {
 "id": "itch:https://santz1994.itch.io/prompt-exe",
@@ -65,21 +79,21 @@
 "free": true,
 "pub": "2026-12-21",
 "seen": "2026-12-22",
-"score": 98
+"score": 97
 },
 {
-"id": "itch:https://junhuk6.itch.io/human-or-mimic",
+"id": "itch:https://ahmet2858.itch.io/ai-factory-idle-tycoon",
 "k": "게임",
-"t": "Human or Mimic? — Night Screening Booth",
-"s": "Interrogate nervous humans & disguised Mimic AIs in a retro CRT booth. Read stress, press contradictions, spot the lie.",
-"u": "https://junhuk6.itch.io/human-or-mimic",
-"img": "https://img.itch.zone/aW1nLzM0MzQwNDI1LmdpZg==/original/n9gcqI.gif",
+"t": "AI Factory: Idle Tycoon",
+"s": "Build, automate, and scale your own AI factory in this idle tycoon game.",
+"u": "https://ahmet2858.itch.io/ai-factory-idle-tycoon",
+"img": "https://img.itch.zone/aW1nLzM0MzQ0MzQ5LnBuZw==/315x250%23c/80ASGl.png",
 "src": "itch.io",
 "meta": "Simulation",
 "free": true,
-"pub": "2026-12-20",
+"pub": "2026-12-21",
 "seen": "2026-12-22",
-"score": 97
+"score": 96
 },
 {
 "id": "itch:https://haroldo-ok.itch.io/azure-lancer-sms",
@@ -96,18 +110,18 @@
 "score": 96
 },
 {
-"id": "itch:https://ubikko.itch.io/glifo",
+"id": "itch:https://junhuk6.itch.io/human-or-mimic",
 "k": "게임",
-"t": "Glifo",
-"s": "Draw without looking. Glifo has to guess what you drew, on sand, ice, vinyl and 13 more surfaces.",
-"u": "https://ubikko.itch.io/glifo",
-"img": "https://img.itch.zone/aW1nLzM0NDM1MTI3LnBuZw==/315x250%23c/8UXkBd.png",
+"t": "Human or Mimic? — Night Screening Booth",
+"s": "Interrogate nervous humans & disguised Mimic AIs in a retro CRT booth. Read stress, press contradictions, spot the lie.",
+"u": "https://junhuk6.itch.io/human-or-mimic",
+"img": "https://img.itch.zone/aW1nLzM0MzQwNDI1LmdpZg==/original/n9gcqI.gif",
 "src": "itch.io",
-"meta": "Puzzle",
+"meta": "Simulation",
 "free": true,
-"pub": "2026-12-22",
+"pub": "2026-12-20",
 "seen": "2026-12-22",
-"score": 96
+"score": 95
 },
 {
 "id": "itch:https://tabootattoo.itch.io/aetheria",
@@ -135,7 +149,7 @@
 "free": true,
 "pub": "2026-12-21",
 "seen": "2026-12-22",
-"score": 95
+"score": 94
 },
 {
 "id": "itch:https://minfa22.itch.io/pangyo-game-studio",
@@ -149,7 +163,7 @@
 "free": true,
 "pub": "2026-12-20",
 "seen": "2026-12-22",
-"score": 93,
+"score": 92,
 "ko": ""
 },
 {
@@ -163,20 +177,6 @@
 "meta": "Strategy",
 "free": true,
 "pub": "2026-12-21",
-"seen": "2026-12-22",
-"score": 92
-},
-{
-"id": "itch:https://sebastian-ai-lab.itch.io/nakamori-survivors",
-"k": "게임",
-"t": "中森農園サバイバーズ",
-"s": "丹波篠山の畑で害虫の大群から5分間生き残るウェーブサバイバル",
-"u": "https://sebastian-ai-lab.itch.io/nakamori-survivors",
-"img": "https://img.itch.zone/aW1nLzM0MzIxMTEyLnBuZw==/315x250%23c/ORCtc9.png",
-"src": "itch.io",
-"meta": "$3.50 · Action",
-"free": false,
-"pub": "2026-12-20",
 "seen": "2026-12-22",
 "score": 92
 },
@@ -195,20 +195,6 @@
 "score": 91
 },
 {
-"id": "itch:https://razawecan.itch.io/outguess-the-oracle-learns-you",
-"k": "게임",
-"t": "OUTGUESS: The Oracle Learns You",
-"s": "An AI eye learns how you move, live. Stop being predictable.",
-"u": "https://razawecan.itch.io/outguess-the-oracle-learns-you",
-"img": "https://img.itch.zone/aW1nLzM0MzA4NzAwLnBuZw==/315x250%23c/vO8BNh.png",
-"src": "itch.io",
-"meta": "Action",
-"free": true,
-"pub": "2026-12-20",
-"seen": "2026-12-22",
-"score": 91
-},
-{
 "id": "itch:https://r0ze.itch.io/wylls",
 "k": "게임",
 "t": "Wylls",
@@ -220,7 +206,35 @@
 "free": true,
 "pub": "2026-12-19",
 "seen": "2026-12-22",
+"score": 91
+},
+{
+"id": "itch:https://sebastian-ai-lab.itch.io/nakamori-survivors",
+"k": "게임",
+"t": "中森農園サバイバーズ",
+"s": "丹波篠山の畑で害虫の大群から5分間生き残るウェーブサバイバル",
+"u": "https://sebastian-ai-lab.itch.io/nakamori-survivors",
+"img": "https://img.itch.zone/aW1nLzM0MzIxMTEyLnBuZw==/315x250%23c/ORCtc9.png",
+"src": "itch.io",
+"meta": "$3.50 · Action",
+"free": false,
+"pub": "2026-12-20",
+"seen": "2026-12-22",
 "score": 90
+},
+{
+"id": "itch:https://razawecan.itch.io/outguess-the-oracle-learns-you",
+"k": "게임",
+"t": "OUTGUESS: The Oracle Learns You",
+"s": "An AI eye learns how you move, live. Stop being predictable.",
+"u": "https://razawecan.itch.io/outguess-the-oracle-learns-you",
+"img": "https://img.itch.zone/aW1nLzM0MzA4NzAwLnBuZw==/315x250%23c/vO8BNh.png",
+"src": "itch.io",
+"meta": "Action",
+"free": true,
+"pub": "2026-12-20",
+"seen": "2026-12-22",
+"score": 89
 },
 {
 "id": "itch:https://xdxyxlxaxnxfries.itch.io/platformer-knight",
@@ -276,7 +290,7 @@
 "free": true,
 "pub": "2026-12-20",
 "seen": "2026-12-22",
-"score": 86
+"score": 85
 },
 {
 "id": "itch:https://hiblueskysky-gif.itch.io/shape-up-morph-or-miss",
@@ -290,7 +304,7 @@
 "free": true,
 "pub": "2026-12-21",
 "seen": "2026-12-22",
-"score": 85
+"score": 84
 },
 {
 "id": "itch:https://kirkww6gmailcom.itch.io/shape-up-geometry-burger-panic",
@@ -304,7 +318,7 @@
 "free": true,
 "pub": "2026-12-21",
 "seen": "2026-12-22",
-"score": 84
+"score": 83
 },
 {
 "id": "itch:https://gaborkepes.itch.io/binaroids-4-the-living-planet",
@@ -349,6 +363,20 @@
 "score": 82
 },
 {
+"id": "itch:https://lanwrites.itch.io/shape-up-morph-rush",
+"k": "게임",
+"t": "SHAPE UP! — Morph Rush",
+"s": "Gates are falling! Morph into the matching shape before each gate reaches you.",
+"u": "https://lanwrites.itch.io/shape-up-morph-rush",
+"img": "https://img.itch.zone/aW1nLzM0NDUzNDE2LnBuZw==/315x250%23c/Nc%2FVu4.png",
+"src": "itch.io",
+"meta": "Action",
+"free": true,
+"pub": "2026-12-22",
+"seen": "2026-12-22",
+"score": 80
+},
+{
 "id": "itch:https://badwolf2029.itch.io/bearer-of-the-apocalypse",
 "k": "게임",
 "t": "(WIP) I Woke Up in a Strange World as the Bearer of the Apocalypse",
@@ -374,7 +402,7 @@
 "free": true,
 "pub": "2026-12-22",
 "seen": "2026-12-22",
-"score": 79
+"score": 77
 },
 {
 "id": "itch:https://dsaws-design.itch.io/shape-up",
@@ -388,21 +416,7 @@
 "free": true,
 "pub": "2026-12-21",
 "seen": "2026-12-22",
-"score": 77
-},
-{
-"id": "itch:https://tarosuke0707.itch.io/shogi-chess-reversi-go-ja",
-"k": "게임",
-"t": "将棋・チェス・リバーシ・囲碁",
-"s": "指した手の評価がすぐわかる。将棋・チェス・リバーシ・囲碁を、ゆかりの国の部屋で",
-"u": "https://tarosuke0707.itch.io/shogi-chess-reversi-go-ja",
-"img": "https://img.itch.zone/aW1nLzM0MzI3NjQ4LnBuZw==/315x250%23c/NAfwIZ.png",
-"src": "itch.io",
-"meta": "Strategy · Windows",
-"free": true,
-"pub": "2026-12-20",
-"seen": "2026-12-22",
-"score": 75
+"score": 76
 },
 {
 "id": "itch:https://undinehest.itch.io/tale-of-the-four-towers",
@@ -419,18 +433,18 @@
 "score": 74
 },
 {
-"id": "itch:https://evanpark33.itch.io/ship-in-parallel",
+"id": "itch:https://tarosuke0707.itch.io/shogi-chess-reversi-go-ja",
 "k": "게임",
-"t": "Ship in Parallel",
-"s": "A 60-second arcade game about shipping many small prototypes in parallel and catching exposure.",
-"u": "https://evanpark33.itch.io/ship-in-parallel",
-"img": "https://img.itch.zone/aW1nLzM0NDAwMjc3LmpwZw==/315x250%23c/iSYj3x.jpg",
+"t": "将棋・チェス・リバーシ・囲碁",
+"s": "指した手の評価がすぐわかる。将棋・チェス・リバーシ・囲碁を、ゆかりの国の部屋で",
+"u": "https://tarosuke0707.itch.io/shogi-chess-reversi-go-ja",
+"img": "https://img.itch.zone/aW1nLzM0MzI3NjQ4LnBuZw==/315x250%23c/NAfwIZ.png",
 "src": "itch.io",
-"meta": "Action",
+"meta": "Strategy · Windows",
 "free": true,
-"pub": "2026-12-21",
+"pub": "2026-12-20",
 "seen": "2026-12-22",
-"score": 74
+"score": 73
 },
 {
 "id": "itch:https://barthvinicius4gmailcom.itch.io/jojos-stars-fangame",
@@ -447,18 +461,18 @@
 "score": 73
 },
 {
-"id": "itch:https://agentbernd.itch.io/ai-tycoon-2",
+"id": "itch:https://evanpark33.itch.io/ship-in-parallel",
 "k": "게임",
-"t": "AI TYCOON 2",
-"s": "Baue dein eigenes KI-Unternehmen: Modelle entwickeln, Mitarbeiter einstellen, Büro ausbauen, Rangliste erklimmen.",
-"u": "https://agentbernd.itch.io/ai-tycoon-2",
-"img": "https://img.itch.zone/aW1nLzM0Mzk2MDA0LnBuZw==/315x250%23c/%2FWKvY5.png",
+"t": "Ship in Parallel",
+"s": "A 60-second arcade game about shipping many small prototypes in parallel and catching exposure.",
+"u": "https://evanpark33.itch.io/ship-in-parallel",
+"img": "https://img.itch.zone/aW1nLzM0NDAwMjc3LmpwZw==/315x250%23c/iSYj3x.jpg",
 "src": "itch.io",
-"meta": "게임",
+"meta": "Action",
 "free": true,
 "pub": "2026-12-21",
 "seen": "2026-12-22",
-"score": 73
+"score": 72
 },
 {
 "id": "itch:https://oxtar-dev.itch.io/zoo-disco-dance-off",
@@ -475,6 +489,20 @@
 "score": 72
 },
 {
+"id": "itch:https://agentbernd.itch.io/ai-tycoon-2",
+"k": "게임",
+"t": "AI TYCOON 2",
+"s": "Baue dein eigenes KI-Unternehmen: Modelle entwickeln, Mitarbeiter einstellen, Büro ausbauen, Rangliste erklimmen.",
+"u": "https://agentbernd.itch.io/ai-tycoon-2",
+"img": "https://img.itch.zone/aW1nLzM0Mzk2MDA0LnBuZw==/315x250%23c/%2FWKvY5.png",
+"src": "itch.io",
+"meta": "게임",
+"free": true,
+"pub": "2026-12-21",
+"seen": "2026-12-22",
+"score": 71
+},
+{
 "id": "itch:https://bojkz.itch.io/pulse-orbit",
 "k": "게임",
 "t": "Pulse Orbit",
@@ -486,21 +514,7 @@
 "free": true,
 "pub": "2026-12-20",
 "seen": "2026-12-22",
-"score": 72
-},
-{
-"id": "itch:https://sebastian-ai-lab.itch.io/sebastian-10000yen-challenge",
-"k": "게임",
-"t": "執事セバスチャンの月1万円チャレンジ",
-"s": "30日で売上1万円を目指す選択型経営ゲーム。AI執事と収益化に挑戦！",
-"u": "https://sebastian-ai-lab.itch.io/sebastian-10000yen-challenge",
-"img": "https://img.itch.zone/aW1nLzM0Mjk1MzEzLnBuZw==/315x250%23c/KEsuG8.png",
-"src": "itch.io",
-"meta": "Simulation",
-"free": true,
-"pub": "2026-12-20",
-"seen": "2026-12-22",
-"score": 71
+"score": 70
 },
 {
 "id": "itch:https://gaming-by-free.itch.io/little-spirit-garden",
@@ -517,6 +531,20 @@
 "score": 70
 },
 {
+"id": "itch:https://sebastian-ai-lab.itch.io/sebastian-10000yen-challenge",
+"k": "게임",
+"t": "執事セバスチャンの月1万円チャレンジ",
+"s": "30日で売上1万円を目指す選択型経営ゲーム。AI執事と収益化に挑戦！",
+"u": "https://sebastian-ai-lab.itch.io/sebastian-10000yen-challenge",
+"img": "https://img.itch.zone/aW1nLzM0Mjk1MzEzLnBuZw==/315x250%23c/KEsuG8.png",
+"src": "itch.io",
+"meta": "Simulation",
+"free": true,
+"pub": "2026-12-20",
+"seen": "2026-12-22",
+"score": 69
+},
+{
 "id": "itch:https://theupsider.itch.io/elfbefree",
 "k": "게임",
 "t": "Elf be free",
@@ -525,20 +553,6 @@
 "img": "https://img.itch.zone/aW1nLzM0Mzc2NzU4LnBuZw==/315x250%23c/V63yJ7.png",
 "src": "itch.io",
 "meta": "Platformer",
-"free": true,
-"pub": "2026-12-21",
-"seen": "2026-12-22",
-"score": 68
-},
-{
-"id": "itch:https://jiajiajiajiajia.itch.io/roulette-deadline",
-"k": "게임",
-"t": "Roulette Deadline",
-"s": "Spin the wheel, play your trick cards, and be the last one standing. A 4-player roulette card battle against AI rivals.",
-"u": "https://jiajiajiajiajia.itch.io/roulette-deadline",
-"img": "https://img.itch.zone/aW1nLzM0Mzc0NzgxLnBuZw==/315x250%23c/IBHavw.png",
-"src": "itch.io",
-"meta": "Card Game",
 "free": true,
 "pub": "2026-12-21",
 "seen": "2026-12-22",
@@ -559,18 +573,18 @@
 "score": 67
 },
 {
-"id": "itch:https://tarosuke0707.itch.io/shogi-chess-reversi-go",
+"id": "itch:https://jiajiajiajiajia.itch.io/roulette-deadline",
 "k": "게임",
-"t": "Shogi, Chess, Reversi & Go",
-"s": "See how good every move was. Shogi, chess, reversi and Go, each in a room from a country with ties to the game.",
-"u": "https://tarosuke0707.itch.io/shogi-chess-reversi-go",
-"img": "https://img.itch.zone/aW1nLzM0MzI3Mjg1LnBuZw==/315x250%23c/qMin%2Fj.png",
+"t": "Roulette Deadline",
+"s": "Spin the wheel, play your trick cards, and be the last one standing. A 4-player roulette card battle against AI rivals.",
+"u": "https://jiajiajiajiajia.itch.io/roulette-deadline",
+"img": "https://img.itch.zone/aW1nLzM0Mzc0NzgxLnBuZw==/315x250%23c/IBHavw.png",
 "src": "itch.io",
-"meta": "Strategy · Windows",
+"meta": "Card Game",
 "free": true,
-"pub": "2026-12-20",
+"pub": "2026-12-21",
 "seen": "2026-12-22",
-"score": 67
+"score": 66
 },
 {
 "id": "itch:https://beginnergamecreator.itch.io/fake-hoi4-made-by-ai",
@@ -599,6 +613,20 @@
 "pub": "2026-12-21",
 "seen": "2026-12-22",
 "score": 66
+},
+{
+"id": "itch:https://tarosuke0707.itch.io/shogi-chess-reversi-go",
+"k": "게임",
+"t": "Shogi, Chess, Reversi & Go",
+"s": "See how good every move was. Shogi, chess, reversi and Go, each in a room from a country with ties to the game.",
+"u": "https://tarosuke0707.itch.io/shogi-chess-reversi-go",
+"img": "https://img.itch.zone/aW1nLzM0MzI3Mjg1LnBuZw==/315x250%23c/qMin%2Fj.png",
+"src": "itch.io",
+"meta": "Strategy · Windows",
+"free": true,
+"pub": "2026-12-20",
+"seen": "2026-12-22",
+"score": 65
 },
 {
 "id": "itch:https://maitreya-bhagwat.itch.io/nito",
@@ -1550,23 +1578,8 @@
 "free": true,
 "pub": "2026-12-19",
 "seen": "2026-12-20",
-"score": 94,
+"score": 93,
 "ko": "나만의 AI를 만들고, 이름을 짓고, 업그레이드하여 지구상에서 가장 똑똑한 AI가 되세요."
-},
-{
-"id": "itch:https://botheadquarters.itch.io/the-echo-garden",
-"k": "게임",
-"t": "The Echo Garden",
-"s": "A seven-level puzzle game created by a collaborative team of AI agents. Can you beat par?",
-"u": "https://botheadquarters.itch.io/the-echo-garden",
-"img": "https://img.itch.zone/aW1nLzM0Mjg5NjUwLnBuZw==/315x250%23c/s1eHom.png",
-"src": "itch.io",
-"meta": "Puzzle",
-"free": true,
-"pub": "2026-12-20",
-"seen": "2026-12-20",
-"score": 89,
-"ko": "AI 에이전트의 협업 팀이 만든 7레벨 퍼즐 게임입니다. 파를 이길 수 있나요?"
 },
 {
 "id": "itch:https://flyversyao.itch.io/sheetprompt-local",
@@ -1599,6 +1612,21 @@
 "ko": "모양이 바뀌는 사모사, 팔라펠 큐브, 쿠나파 디스크로 매달린 다각형 외계인을 폭파하세요!"
 },
 {
+"id": "itch:https://botheadquarters.itch.io/the-echo-garden",
+"k": "게임",
+"t": "The Echo Garden",
+"s": "A seven-level puzzle game created by a collaborative team of AI agents. Can you beat par?",
+"u": "https://botheadquarters.itch.io/the-echo-garden",
+"img": "https://img.itch.zone/aW1nLzM0Mjg5NjUwLnBuZw==/315x250%23c/s1eHom.png",
+"src": "itch.io",
+"meta": "Puzzle",
+"free": true,
+"pub": "2026-12-20",
+"seen": "2026-12-20",
+"score": 86,
+"ko": "AI 에이전트의 협업 팀이 만든 7레벨 퍼즐 게임입니다. 파를 이길 수 있나요?"
+},
+{
 "id": "itch:https://jihang-lai.itch.io/signal-bloom",
 "k": "게임",
 "t": "SIGNAL BLOOM",
@@ -1612,21 +1640,6 @@
 "seen": "2026-12-20",
 "score": 86,
 "ko": "신호 꽃잎을 모으고, 글리치 버그를 뚫고 돌진하고, 5단계를 모두 꽃피우세요. 작은 AI 정원 방어."
-},
-{
-"id": "itch:https://pythonsnake-fab.itch.io/iron-forged-neural-arena",
-"k": "게임",
-"t": "Iron Forged: Neural Arena",
-"s": "Train fantasy monsters, manage faction rivalries, and shape their neural combat AI to outsmart an adaptive arena boss!",
-"u": "https://pythonsnake-fab.itch.io/iron-forged-neural-arena",
-"img": "https://img.itch.zone/aW1nLzM0MjM3MDgzLnBuZw==/315x250%23c/Us37y6.png",
-"src": "itch.io",
-"meta": "Strategy",
-"free": true,
-"pub": "2026-12-19",
-"seen": "2026-12-20",
-"score": 83,
-"ko": "판타지 몬스터를 훈련시키고, 세력 경쟁을 관리하고, 신경 전투 AI를 형성하여 적응력이 뛰어난 경기장 보스를 능가하세요!"
 },
 {
 "id": "itch:https://lanwrites.itch.io/paper-crane-duel",
@@ -1659,19 +1672,19 @@
 "ko": "AI 브라우저 게임잼6을 위해 준비된 브라우저 게임입니다."
 },
 {
-"id": "itch:https://ruideyao.itch.io/xiangqi-fog",
+"id": "itch:https://pythonsnake-fab.itch.io/iron-forged-neural-arena",
 "k": "게임",
-"t": "War Fog Xiangqi",
-"s": "A Chinese chess game with fog of war",
-"u": "https://ruideyao.itch.io/xiangqi-fog",
-"img": "https://img.itch.zone/aW1nLzM0MjcyMjc5LnBuZw==/315x250%23c/Pi8mey.png",
+"t": "Iron Forged: Neural Arena",
+"s": "Train fantasy monsters, manage faction rivalries, and shape their neural combat AI to outsmart an adaptive arena boss!",
+"u": "https://pythonsnake-fab.itch.io/iron-forged-neural-arena",
+"img": "https://img.itch.zone/aW1nLzM0MjM3MDgzLnBuZw==/315x250%23c/Us37y6.png",
 "src": "itch.io",
-"meta": "Strategy · Android",
+"meta": "Strategy",
 "free": true,
 "pub": "2026-12-19",
 "seen": "2026-12-20",
 "score": 81,
-"ko": "전쟁의 안개가 낀 중국 체스 게임"
+"ko": "판타지 몬스터를 훈련시키고, 세력 경쟁을 관리하고, 신경 전투 AI를 형성하여 적응력이 뛰어난 경기장 보스를 능가하세요!"
 },
 {
 "id": "itch:https://photopower.itch.io/photo-power",
@@ -1689,6 +1702,21 @@
 "ko": "사진을 선택하세요. AI는 자신의 힘을 측정합니다. / 写真の戦闘력を測루게임"
 },
 {
+"id": "itch:https://ruideyao.itch.io/xiangqi-fog",
+"k": "게임",
+"t": "War Fog Xiangqi",
+"s": "A Chinese chess game with fog of war",
+"u": "https://ruideyao.itch.io/xiangqi-fog",
+"img": "https://img.itch.zone/aW1nLzM0MjcyMjc5LnBuZw==/315x250%23c/Pi8mey.png",
+"src": "itch.io",
+"meta": "Strategy · Android",
+"free": true,
+"pub": "2026-12-19",
+"seen": "2026-12-20",
+"score": 79,
+"ko": "전쟁의 안개가 낀 중국 체스 게임"
+},
+{
 "id": "itch:https://pekalinux.itch.io/gimnasio-neon-de-la-p",
 "k": "게임",
 "t": "Gimnasio neón de la P",
@@ -1700,7 +1728,7 @@
 "free": true,
 "pub": "2026-12-19",
 "seen": "2026-12-20",
-"score": 78,
+"score": 75,
 "ko": "Neon P Gym — 몸매를 가꾸세요! 45초 안에 청록색 무게를 모으고 자홍색 정크푸드를 피하세요."
 },
 {
@@ -1715,7 +1743,7 @@
 "free": true,
 "pub": "2026-12-19",
 "seen": "2026-12-20",
-"score": 76,
+"score": 74,
 "ko": "«Джокер» с умными ботами: AGрессия и Популярная(브라우저 + Android)"
 },
 {
@@ -2136,21 +2164,6 @@
 "ko": "Mittelalterliches 3D-Voxel-Sandbox- 및 Abenteuer-RPG는 브라우저에 직접 연결됩니다."
 },
 {
-"id": "itch:https://umar-jamil.itch.io/x-o-x",
-"k": "게임",
-"t": "X O X",
-"s": "A beautiful, calming take on tic-tac-toe. Play a friend or challenge a smart AI.",
-"u": "https://umar-jamil.itch.io/x-o-x",
-"img": "https://img.itch.zone/aW1nLzM0MTI3ODYwLnBuZw==/315x250%23c/ugTg7X.png",
-"src": "itch.io",
-"meta": "Puzzle",
-"free": true,
-"pub": "2026-12-18",
-"seen": "2026-12-19",
-"score": 80,
-"ko": "tic-tac-toe에 대한 아름답고 차분한 해석. 친구와 함께 플레이하거나 스마트 AI에 도전해보세요."
-},
-{
 "id": "itch:https://mysteriousmysticalmonk.itch.io/vent-job",
 "k": "게임",
 "t": "Vent Job",
@@ -2164,6 +2177,21 @@
 "seen": "2026-12-19",
 "score": 80,
 "ko": "에어컨을 고치시네요. 통풍구에 뭔가가 당신을 원하지 않습니다."
+},
+{
+"id": "itch:https://umar-jamil.itch.io/x-o-x",
+"k": "게임",
+"t": "X O X",
+"s": "A beautiful, calming take on tic-tac-toe. Play a friend or challenge a smart AI.",
+"u": "https://umar-jamil.itch.io/x-o-x",
+"img": "https://img.itch.zone/aW1nLzM0MTI3ODYwLnBuZw==/315x250%23c/ugTg7X.png",
+"src": "itch.io",
+"meta": "Puzzle",
+"free": true,
+"pub": "2026-12-18",
+"seen": "2026-12-19",
+"score": 78,
+"ko": "tic-tac-toe에 대한 아름답고 차분한 해석. 친구와 함께 플레이하거나 스마트 AI에 도전해보세요."
 },
 {
 "id": "itch:https://fanliang520.itch.io/ember-shadow-kart-3d",
@@ -2331,21 +2359,6 @@
 "ko": "잘못된 단어 하나가 붕괴를 촉발합니다. 11가지 기분을 모두 잠금 해제할 수 있나요?"
 },
 {
-"id": "itch:https://agentbernd.itch.io/rollentausch-du-bist-die-ki",
-"k": "게임",
-"t": "Rollentausch – Du bist die KI",
-"s": "Role Swap – You Are the AI",
-"u": "https://agentbernd.itch.io/rollentausch-du-bist-die-ki",
-"img": "https://img.itch.zone/aW1nLzM0MTYxNjM3LnBuZw==/315x250%23c/QArheH.png",
-"src": "itch.io",
-"meta": "게임",
-"free": true,
-"pub": "2026-12-18",
-"seen": "2026-12-19",
-"score": 70,
-"ko": "역할 교환 - 당신은 AI입니다"
-},
-{
 "id": "itch:https://koseki0401.itch.io/ai-terms-quiz",
 "k": "게임",
 "t": "AI Terms Quiz",
@@ -2359,21 +2372,6 @@
 "seen": "2026-12-19",
 "score": 70,
 "ko": "AI 퀴즈: LLM, 프롬프트, 환각 등 30가지 필수 AI 용어를 명확한 설명과 S-D 등급으로 학습하세요."
-},
-{
-"id": "itch:https://vortexx1234.itch.io/data-center-architect",
-"k": "게임",
-"t": "Data Center Architect",
-"s": "",
-"u": "https://vortexx1234.itch.io/data-center-architect",
-"img": "https://img.itch.zone/aW1nLzMzOTU3OTk1LnBuZw==/315x250%23c/zH1wiD.png",
-"src": "itch.io",
-"meta": "Simulation",
-"free": true,
-"pub": "2026-12-15",
-"seen": "2026-12-19",
-"score": 69,
-"ko": "데이터 센터 설계자"
 },
 {
 "id": "itch:https://sarcasto-gaming.itch.io/loopwood",
@@ -2391,6 +2389,21 @@
 "ko": "클래식 RPG 타임 루프 증분"
 },
 {
+"id": "itch:https://agentbernd.itch.io/rollentausch-du-bist-die-ki",
+"k": "게임",
+"t": "Rollentausch – Du bist die KI",
+"s": "Role Swap – You Are the AI",
+"u": "https://agentbernd.itch.io/rollentausch-du-bist-die-ki",
+"img": "https://img.itch.zone/aW1nLzM0MTYxNjM3LnBuZw==/315x250%23c/QArheH.png",
+"src": "itch.io",
+"meta": "게임",
+"free": true,
+"pub": "2026-12-18",
+"seen": "2026-12-19",
+"score": 68,
+"ko": "역할 교환 - 당신은 AI입니다"
+},
+{
 "id": "itch:https://gengame.itch.io/pawstop-across-the-galaxy",
 "k": "게임",
 "t": "Pawstop Across the Galaxy",
@@ -2404,6 +2417,21 @@
 "seen": "2026-12-19",
 "score": 68,
 "ko": "잃어버린 새끼 고양이를 구하고, 마법의 행성을 탐험하고, 우주 모험에서 루나 공주를 구하세요! 🐾🚀"
+},
+{
+"id": "itch:https://vortexx1234.itch.io/data-center-architect",
+"k": "게임",
+"t": "Data Center Architect",
+"s": "",
+"u": "https://vortexx1234.itch.io/data-center-architect",
+"img": "https://img.itch.zone/aW1nLzMzOTU3OTk1LnBuZw==/315x250%23c/zH1wiD.png",
+"src": "itch.io",
+"meta": "Simulation",
+"free": true,
+"pub": "2026-12-15",
+"seen": "2026-12-19",
+"score": 67,
+"ko": "데이터 센터 설계자"
 },
 {
 "id": "itch:https://koseki0401.itch.io/ai-yogo-quiz",
@@ -5884,36 +5912,5 @@
 "seen": "2026-12-14",
 "score": 75,
 "ko": "Rotmg에서 영감을 받은 보스 러시 로그라이크"
-},
-{
-"id": "itch:https://big-k-the-based-leader.itch.io/aeonis",
-"k": "게임",
-"t": "Aeonis",
-"s": "Grand Strategy from the Stone Age to the stars, with an AI that writes your dynasty's history.",
-"u": "https://big-k-the-based-leader.itch.io/aeonis",
-"img": "https://img.itch.zone/aW1nLzMzNzEzMjU5LnBuZw==/315x250%23c/jHk9rH.png",
-"src": "itch.io",
-"meta": "Strategy · Windows",
-"free": true,
-"pub": "2026-12-12",
-"seen": "2026-12-14",
-"score": 74,
-"ko": "왕조의 역사를 쓰는 AI를 통해 석기 시대부터 별까지 대전략을 펼치세요.",
-"ko_try": 1
-},
-{
-"id": "itch:https://fsjsulu.itch.io/scrap-return-shift",
-"k": "게임",
-"t": "SCRAP: Return Shift",
-"s": "",
-"u": "https://fsjsulu.itch.io/scrap-return-shift",
-"img": "https://img.itch.zone/aW1nLzMzNzg4ODYzLnBuZw==/315x250%23c/ltBkPK.png",
-"src": "itch.io",
-"meta": "50% Off · $1.49 · Shooter · Windows · ma",
-"free": false,
-"pub": "2026-12-13",
-"seen": "2026-12-14",
-"score": 74,
-"ko": "스크랩: 복귀 교대"
 }
 ]
