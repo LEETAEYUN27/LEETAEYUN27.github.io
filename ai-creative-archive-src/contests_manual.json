@@ -46,5 +46,21 @@
   "fd": "AI 에이전트·앱 개발",
   "dl": "2027-01-25",
   "src": "Devpost"
+ },
+ {
+  "t": "GenRank 개발·영상 공모전 (총상금 1,000만원)",
+  "u": "https://www.genrank.com/ko-kr/contest",
+  "org": "GenRank.com (주식회사 어크로스)",
+  "fd": "앱·게임 개발, 영상",
+  "dl": "2027-01-11",
+  "src": "GenRank"
+ },
+ {
+  "t": "Cognizant Open Agentic Web Challenge (AI 에이전트 웹 해커톤)",
+  "u": "https://cognizant-agenticweb.devpost.com/",
+  "org": "Cognizant",
+  "fd": "AI 에이전트·웹 개발",
+  "dl": "2027-01-11",
+  "src": "Devpost"
  }
 ]
