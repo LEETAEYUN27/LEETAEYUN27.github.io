@@ -62,5 +62,21 @@
   "fd": "AI 에이전트·웹 개발",
   "dl": "2027-01-11",
   "src": "Devpost"
+ },
+ {
+  "t": "Nebius AI Builder Hackathon (오픈소스 AI 앱 해커톤, 총상금 5만 달러 이상)",
+  "u": "https://nebiusaibuilderhackathon.devpost.com/",
+  "org": "Nebius",
+  "fd": "AI 에이전트·앱 개발",
+  "dl": "2027-03-11",
+  "src": "Devpost"
+ },
+ {
+  "t": "AI in Finance: Investing & Financial Decisions (14세 이상 학생 대상 금융 AI 해커톤)",
+  "u": "https://ai-in-finance-investing.devpost.com/",
+  "org": "Open Health AI Collective",
+  "fd": "금융 AI·앱 개발",
+  "dl": "2027-01-10",
+  "src": "Devpost"
  }
 ]
