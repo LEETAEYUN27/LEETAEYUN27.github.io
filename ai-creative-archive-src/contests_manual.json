@@ -78,5 +78,29 @@
   "fd": "금융 AI·앱 개발",
   "dl": "2027-01-10",
   "src": "Devpost"
+ },
+ {
+  "t": "제1회 제주AI국제시네마어워즈 2027 (생성형 AI 영화, 출품료 무료)",
+  "u": "https://ingvrew-cyber.github.io/jeju-ai-cinema-awards/",
+  "org": "2027 제주AI국제시네마어워즈 조직위원회",
+  "fd": "영상·영화",
+  "dl": "2027-01-15",
+  "src": "제주AI국제시네마어워즈"
+ },
+ {
+  "t": "Chroma Awards 시즌 2 (AI 영화·뮤직비디오·광고·게임, 총상금 45만 달러 이상)",
+  "u": "https://www.chromaawards.com/",
+  "org": "Chroma Awards (ElevenLabs)",
+  "fd": "영상·음악·게임",
+  "dl": "2027-01-07",
+  "src": "ElevenLabs"
+ },
+ {
+  "t": "제3회 홍콩과기대 AI 영화제 (HKUST AI Film Festival 2027, 출품료 무료)",
+  "u": "https://aiff.hkust.edu.hk/",
+  "org": "홍콩과학기술대학교 (HKUST)",
+  "fd": "영상·영화",
+  "dl": "2027-02-28",
+  "src": "HKUST"
  }
 ]
