@@ -102,5 +102,29 @@
   "fd": "영상·영화",
   "dl": "2027-02-28",
   "src": "HKUST"
+ },
+ {
+  "t": "Runway AI Festival 2027 영화 부문 (AI 단편 영화, 참가비 무료, 18세 이상)",
+  "u": "https://aif.runway.com/terms-film",
+  "org": "Runway",
+  "fd": "영상·영화",
+  "dl": "2027-04-05",
+  "src": "Runway"
+ },
+ {
+  "t": "Teens in AI Global Challenge 2027 (13세 이상 학생 대상 AI 해커톤, 비현금 시상)",
+  "u": "https://teens-in-ai.devpost.com/",
+  "org": "Teens in AI",
+  "fd": "AI·앱 개발",
+  "dl": "2027-02-15",
+  "src": "Devpost"
+ },
+ {
+  "t": "AI for Human Impact (고등학생 대상 AI 해커톤, 총상금 10,200달러)",
+  "u": "https://aiforhumanimpact.devpost.com/",
+  "org": "NNEA",
+  "fd": "AI·앱 개발",
+  "dl": "2027-02-12",
+  "src": "Devpost"
  }
 ]
