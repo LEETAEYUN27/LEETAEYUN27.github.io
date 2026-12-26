@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>달매듭 - 월간 점검·월말 회고 기록 사이트</title>
+<meta name="description" content="월말 10분, 개인과 회사 일을 항목별로 점검하고 한 해를 한눈에 보는 무료 월간 점검 사이트. 기록은 나만 보고, 원하면 연인·친구·동료와 나란히 볼 수 있습니다.">
+<link rel="canonical" href="https://leetaeyun27.github.io/monthly/">
+<meta property="og:type" content="website"><meta property="og:locale" content="ko_KR"><meta property="og:site_name" content="달매듭">
+<meta property="og:url" content="https://leetaeyun27.github.io/monthly/">
+<meta property="og:title" content="달매듭 - 월간 점검·월말 회고 기록">
+<meta property="og:description" content="한 달을 매듭짓고 다음 달로. 개인과 회사 일을 항목별로 점검하고, 원하면 함께 봅니다.">
+<meta property="og:image" content="https://leetaeyun27.github.io/monthly/og.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#e4e8e5">
+<link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="manifest.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"달매듭","alternateName":["월간 점검","월말 회고"],"url":"https://leetaeyun27.github.io/monthly/","applicationCategory":"LifestyleApplication","operatingSystem":"Web","inLanguage":"ko","description":"개인과 회사 일을 매달 항목별로 점검하는 무료 기록 사이트","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css?v=8484540d">
+<script>try{if(localStorage.getItem('dm-in'))document.documentElement.classList.add('in')}catch(e){}</script>
+</head>
+<body>
+<div id="land">
+<div class="wrap">
+<header class="top"><a class="brand" href="./">달매듭</a></header>
+<main>
+<div class="hero paper">
+<div>
+<h1>한 달을 매듭짓고<br>다음 달로</h1>
+<p class="lead">월말에 10분, 개인과 회사 일을 항목별로 돌아보는 월간 점검 기록장입니다. 열두 달이 쌓이면 한 해가 한눈에 보입니다.</p>
+<div class="sample" aria-label="점검 예시"><div class="m">3월 점검 예시</div>
+<dl>
+<dt>행복</dt><dd><span class="sq"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></dd><dd class="t">주말마다 산책했다</dd>
+<dt>건강</dt><dd><span class="sq"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></dd><dd class="t">잠이 부족했음</dd>
+<dt>성과</dt><dd><span class="sq"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></dd><dd class="t">첫 발표를 끝냈다!</dd>
+<dt>배움</dt><dd><span class="sq"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></dd><dd class="t">책 두 권</dd>
+</dl></div>
+</div>
+<div class="r auth">
+<p id="inv" class="note" style="font-size:16px;color:var(--ink);font-weight:600;margin-bottom:18px" hidden></p>
+<div class="sw" role="tablist"><button type="button" role="tab" data-m="up" aria-selected="true">처음이에요</button><button type="button" role="tab" data-m="in" aria-selected="false">로그인</button></div>
+<form id="auth">
+<label class="field" id="fName">이름 또는 별명<input id="aName" type="text" maxlength="20" autocomplete="nickname"></label>
+<label class="field">이메일<input id="aEmail" type="email" required autocomplete="email"></label>
+<label class="field">비밀번호 (6자 이상)<input id="aPw" type="password" required minlength="6" autocomplete="new-password"></label>
+<label class="agree" id="fAgree"><input id="aAgree" type="checkbox"><span><a href="privacy.html" target="_blank" rel="noopener">개인정보 안내</a>를 읽었고 동의합니다.</span></label>
+<button class="go" id="aGo">가입하고 시작하기</button> <button type="button" class="txt" id="aForgot" hidden style="margin-left:14px">비밀번호 찾기</button>
+<p class="err" id="aErr" role="alert"></p>
+</form>
+</div>
+</div>
+<div class="about">
+<section><h2>월간 점검, 무엇을 적나요</h2>
+<p>행복, 건강, 만족도, 투자 같은 개인 항목과 성과, 배움, 동료 관계, 일과 삶의 균형 같은 회사 항목을 다섯 칸으로 채우고 한 줄로 이유를 남깁니다. 항목은 내 생활에 맞게 바꿀 수 있습니다.</p>
+<p>이어서 좋았던 일, 해낸 일, 아쉬웠던 점과 다음 달에 할 일을 적습니다. 다음 달 점검을 열면 지난달에 적은 할 일이 맨 위에 나와 지켰는지 확인하게 됩니다.</p></section>
+<section><h2>혼자 써도, 함께 써도</h2>
+<p>적은 내용은 기본으로 나만 봅니다. 초대 링크로 연인, 친구, 동료와 모임을 만들면 보여주기로 고른 달만 나란히 펼쳐 보고 한마디를 남길 수 있습니다.</p></section>
+<section><h2>자주 묻는 것</h2>
+<h3>언제 쓰면 되나요?</h3><p>월말이나 다음 달 초에 한 번이면 됩니다. 매달 10일까지는 지난달 점검이 먼저 열립니다.</p>
+<h3>비용이 드나요?</h3><p>무료입니다. 휴대폰과 컴퓨터 브라우저에서 같은 계정으로 이어 쓸 수 있습니다.</p>
+<h3>새해 목표도 적을 수 있나요?</h3><p>올해 목표를 적어 두면 매달 점검할 때 그달에 한 목표를 표시할 수 있습니다.</p></section>
+</div>
+</main>
+<footer class="foot"><span>달매듭</span><a href="privacy.html">개인정보 안내</a></footer>
+</div></div>
+<div id="app"><div class="wrap">
+<header class="top"><a class="brand" href="#month">달매듭</a><nav class="menu" aria-label="메뉴"><a href="#month">월간 점검</a><a href="#goals">올해 목표</a><a href="#year">한 해</a><a href="#group">모임</a><a href="#account">설정</a></nav><span class="who" id="who"></span></header>
+<main id="view"><p class="load">기록을 펼치는 중입니다.</p></main>
+<footer class="foot"><a href="privacy.html">개인정보 안내</a></footer>
+</div></div>
+<noscript>달매듭은 자바스크립트를 켜야 쓸 수 있습니다.</noscript>
+<script src="app.js?v=8484540d" defer></script>
+</body></html>

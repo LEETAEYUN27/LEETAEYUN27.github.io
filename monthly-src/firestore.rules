@@ -1,0 +1,73 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 전시회 모아보기 (기존 규칙 그대로)
+    match /users/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // 달매듭 - 월간 점검. 기록은 본인만, 모임에 보여주기로 한 것만 같은 모임 사람이 읽는다.
+    function mGroup(gid) {
+      return get(/databases/$(database)/documents/mGroups/$(gid)).data;
+    }
+    function mIn(gid) {
+      return request.auth != null && request.auth.uid in mGroup(gid).uids;
+    }
+
+    match /mUsers/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+
+      match /{kind}/{id} {
+        allow read: if kind in ['reviews', 'goals'] && request.auth != null
+          && (request.auth.uid == uid || (resource.data.gid is string && mIn(resource.data.gid)));
+        allow create, update: if kind in ['reviews', 'goals'] && request.auth != null && request.auth.uid == uid
+          && (request.resource.data.gid == null || (request.resource.data.gid is string && mIn(request.resource.data.gid)));
+        allow delete: if kind in ['reviews', 'goals'] && request.auth != null && request.auth.uid == uid;
+      }
+    }
+
+    match /mGroups/{gid} {
+      allow read: if request.auth != null && request.auth.uid in resource.data.uids;
+      allow create: if request.auth != null
+        && request.resource.data.uids == [request.auth.uid]
+        && request.resource.data.invite is string;
+      allow update: if request.auth != null && (
+        // 모임 사람: 구성원은 못 바꾸고 내 이름과 초대 번호만
+        (request.auth.uid in resource.data.uids
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['names', 'invite'])
+          && request.resource.data.names.diff(resource.data.names).affectedKeys().hasOnly([request.auth.uid]))
+        // 나가기: 나만 빠진다
+        || (request.auth.uid in resource.data.uids
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['uids', 'names'])
+          && request.resource.data.uids == resource.data.uids.removeAll([request.auth.uid])
+          && request.resource.data.names.diff(resource.data.names).affectedKeys().hasOnly([request.auth.uid]))
+        // 초대받아 들어오기: 초대 번호가 맞아야 하고, 한 번 쓰면 번호가 지워진다
+        || (!(request.auth.uid in resource.data.uids)
+          && resource.data.uids.size() < 4
+          && resource.data.invite.size() >= 20
+          && request.resource.data.usedInvite == resource.data.invite
+          && request.resource.data.invite == ''
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['uids', 'names', 'invite', 'usedInvite'])
+          && request.resource.data.uids == resource.data.uids.concat([request.auth.uid])
+          && request.resource.data.names.diff(resource.data.names).affectedKeys().hasOnly([request.auth.uid]))
+      );
+      allow delete: if request.auth != null && resource.data.uids == [request.auth.uid];
+
+      // 함께 목표, 함께 남기는 말
+      match /goals/{id} {
+        allow read, write: if mIn(gid);
+      }
+      match /months/{id} {
+        allow read, write: if mIn(gid);
+      }
+      // 답장: 쓴 사람만 고칠 수 있다
+      match /replies/{id} {
+        allow read: if mIn(gid);
+        allow create: if mIn(gid) && request.resource.data.from == request.auth.uid;
+        allow update: if mIn(gid) && resource.data.from == request.auth.uid && request.resource.data.from == request.auth.uid;
+        allow delete: if mIn(gid) && resource.data.from == request.auth.uid;
+      }
+    }
+  }
+}

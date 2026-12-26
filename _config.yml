@@ -1,2 +1,2 @@
 include: [".well-known"]
-exclude: ["pt-android"]
+exclude: ["pt-android", "monthly-src"]
