@@ -150,5 +150,21 @@
   "fd": "게임 개발",
   "dl": "2027-01-31",
   "src": "Starfield Labs"
+ },
+ {
+  "t": "제1회 대성 AI 영상 광고 공모전 (총상금 2,000만원)",
+  "u": "https://aimk.ai/contest/4",
+  "org": "대성쎌틱에너시스 · 대성히트에너시스",
+  "fd": "영상·광고",
+  "dl": "2027-01-17",
+  "src": "AI공모모아"
+ },
+ {
+  "t": "FROSTBYTE 2027 헬스케어 AI 해커톤 (6~12학년 학생 대상, 온라인, 참가비 무료)",
+  "u": "https://www.frostbytehacks.org/",
+  "org": "FROSTBYTE (학생 주최)",
+  "fd": "헬스케어 AI·앱 개발",
+  "dl": "2027-01-16",
+  "src": "FROSTBYTE"
  }
 ]
