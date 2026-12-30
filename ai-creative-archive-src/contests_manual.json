@@ -174,5 +174,29 @@
   "fd": "AI·앱 개발",
   "dl": "2027-02-12",
   "src": "Devpost"
+ },
+ {
+  "t": "제1회 K헤리티지 국제 AI영화제 (K-HIAIFF, 출품료 단편 10만원·학생 5만원)",
+  "u": "https://khf.kr/k_notice_01/?vid=18",
+  "org": "사단법인 K헤리티지재단",
+  "fd": "영상·영화",
+  "dl": "2027-02-28",
+  "src": "K헤리티지재단"
+ },
+ {
+  "t": "제2회 대전국제AI영화제 (DIAIF, 단편·실험·뮤직비디오, 출품료 있음)",
+  "u": "https://filmfreeway.com/DaejeonAI",
+  "org": "대전국제AI영화제",
+  "fd": "영상·영화",
+  "dl": "2027-02-07",
+  "src": "FilmFreeway"
+ },
+ {
+  "t": "제2회 K-CULTURE AI 국제영화제 2027 (KCAIF, 출품료 15달러부터)",
+  "u": "https://filmfreeway.com/festivals/95435",
+  "org": "Korea AI Film Festival Association (KAIFA)",
+  "fd": "영상·영화",
+  "dl": "2027-04-10",
+  "src": "FilmFreeway"
  }
 ]
