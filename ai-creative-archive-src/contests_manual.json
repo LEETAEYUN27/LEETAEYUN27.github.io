@@ -198,5 +198,29 @@
   "fd": "영상·영화",
   "dl": "2027-04-10",
   "src": "FilmFreeway"
+ },
+ {
+  "t": "HACK:ON 겨울 AI 해커톤 온라인 부문 (AI로 서비스 만들어 배포하기, 주제 자유)",
+  "u": "https://hackon.kr/e/1430a87b",
+  "org": "HACK:ON",
+  "fd": "AI·앱 개발",
+  "dl": "2027-01-09",
+  "src": "HACK:ON"
+ },
+ {
+  "t": "Bank in Terminal 금융 AI 해커톤 (19세 이상 개발자 대상, 참가비 33,333원)",
+  "u": "https://bank-in-terminal.swyp.im",
+  "org": "바이올렛페이 · 스위프",
+  "fd": "금융 AI·앱 개발",
+  "dl": "2027-01-10",
+  "src": "스위프"
+ },
+ {
+  "t": "제1회 서울국제AI광고영상제 SIADAFF (광고·숏폼드라마·단편, 출품료 있음)",
+  "u": "https://siadaff.com",
+  "org": "케이미디어진흥원",
+  "fd": "영상·광고",
+  "dl": "2027-01-07",
+  "src": "SIADAFF"
  }
 ]
