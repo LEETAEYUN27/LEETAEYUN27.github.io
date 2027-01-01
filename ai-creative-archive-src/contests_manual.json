@@ -222,5 +222,29 @@
   "fd": "영상·광고",
   "dl": "2027-01-07",
   "src": "SIADAFF"
+ },
+ {
+  "t": "Grok Build Hackathon Daejeon (19세 이상, 참가비 무료, 대전 현장)",
+  "u": "https://luma.com/gfe51ypu",
+  "org": "One Degree Labs (커뮤니티 협력 AI프렌즈 · Team Human)",
+  "fd": "AI·앱 개발",
+  "dl": "2027-01-12",
+  "src": "Luma"
+ },
+ {
+  "t": "Cloud9 x JetBrains Sky's The Limit Hackathon (JetBrains 도구 사용, AI 활용 특별상, 총상금 25,000달러)",
+  "u": "https://cloud9.devpost.com/",
+  "org": "Cloud9 · JetBrains",
+  "fd": "앱·게임 분석 개발",
+  "dl": "2027-01-12",
+  "src": "Devpost"
+ },
+ {
+  "t": "대학생 AI 활용 역량 증진을 위한 역사 광고 콘텐츠 공모대회 (대학생·대학원생, 10분 이내 영상)",
+  "u": "https://shf25.com/32/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175104157&t=board",
+  "org": "이오고대사연구소",
+  "fd": "영상·광고",
+  "dl": "2027-01-10",
+  "src": "이오고대사연구소"
  }
 ]
