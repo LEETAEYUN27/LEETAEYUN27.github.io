@@ -1,5 +1,19 @@
 [
 {
+"id": "gh:hyp3rclaw/crayon-humans",
+"k": "프로그램",
+"t": "crayon-humans",
+"s": "Open-source 3D character creator & animation editor in the browser — zero install, 2,113+ animations, cloth sim, sculpting, scriptable by AI agents (AGENTS.md),",
+"u": "https://github.com/hyp3rclaw/crayon-humans",
+"img": "https://opengraph.githubassets.com/1/hyp3rclaw/crayon-humans",
+"src": "GitHub · hyp3rclaw",
+"meta": "별 218",
+"pub": "2027-01-01",
+"seen": "2027-01-02",
+"score": 218,
+"ko": "브라우저의 오픈 소스 3D 캐릭터 생성기 및 애니메이션 편집기 — 설치 필요 없음, 2,113개 이상의 애니메이션, 천 시뮬레이션, 조각, AI 에이전트로 스크립트 가능(AGENTS.md),"
+},
+{
 "id": "gh:inclusionAI/GroovaMusic",
 "k": "프로그램",
 "t": "GroovaMusic",
@@ -28,6 +42,20 @@
 "ko": "BloodCraft Anything v5.0: 하나의 4.5MB 기본 바이너리(Linux, macOS, Windows)에 104개 이상의 순수 혈액 RE, 보안, 다국어 포트 및 헤드리스 에이전트 하네스 도구가 포함되어 있습니다."
 },
 {
+"id": "gh:wenfengwang/paddock",
+"k": "프로그램",
+"t": "paddock",
+"s": "#1 open-source platform for building self-improving, always-on agents at scale.",
+"u": "https://github.com/wenfengwang/paddock",
+"img": "https://opengraph.githubassets.com/1/wenfengwang/paddock",
+"src": "GitHub · wenfengwang",
+"meta": "별 176",
+"pub": "2027-01-01",
+"seen": "2027-01-02",
+"score": 176,
+"ko": "규모에 맞게 자체 개선되고 상시 작동되는 에이전트를 구축하기 위한 최고의 오픈 소스 플랫폼입니다."
+},
+{
 "id": "gh:unicodef1wn/aiskilltree",
 "k": "프로그램",
 "t": "aiskilltree",
@@ -42,6 +70,21 @@
 "ko": "76개 기술에 걸쳐 53,584개의 리소스가 포함된 AI 학습 로드맵입니다. AI 에이전트, 로컬 LLM, 기계 학습 및 생성 AI를 살펴보세요."
 },
 {
+"id": "itch:https://knowing-sculpture-real.itch.io/my-talking-chimp-lite",
+"k": "게임",
+"t": "My Talking Chimp Lite",
+"s": "A fun little talking chimp game! Interact with your chimp and see what happens! 🐵",
+"u": "https://knowing-sculpture-real.itch.io/my-talking-chimp-lite",
+"img": "https://img.itch.zone/aW1nLzM1NjYxODIyLmpwZWc=/315x250%23c/E8mT3r.jpeg",
+"src": "itch.io",
+"meta": "게임",
+"free": true,
+"pub": "2027-01-01",
+"seen": "2027-01-02",
+"score": 100,
+"ko": "재미있는 이야기 침팬지 게임! 침팬지와 상호 작용하고 무슨 일이 일어나는지 확인하세요! 🐵"
+},
+{
 "id": "itch:https://gatinhoreguila.itch.io/knights-of-the-battlefield",
 "k": "게임",
 "t": "Knights of the Battlefield — Go · Chess · Janggi",
@@ -53,7 +96,7 @@
 "free": true,
 "pub": "2027-01-01",
 "seen": "2027-01-02",
-"score": 100,
+"score": 99,
 "ko": "바둑, 체스, 장기가 하나의 게임에 등장합니다. 모든 돌과 말은 군인이고, 모든 포획은 전투입니다."
 },
 {
@@ -83,23 +126,8 @@
 "free": true,
 "pub": "2027-01-01",
 "seen": "2027-01-02",
-"score": 99,
-"ko": "온라인 훈련을 위해 게임 실행을 클릭하세요 · 14가지 무기와 차량을 시험해 보세요 · Windows 64비트 다운로드에도 사용 가능"
-},
-{
-"id": "itch:https://tysongaming7085.itch.io/pindrop-citykhoj",
-"k": "게임",
-"t": "PinDrop — CityKhoj",
-"s": "Can Detective Kabir guess your city? An Akinator-style AI city detective with 472 Indian & global cities.",
-"u": "https://tysongaming7085.itch.io/pindrop-citykhoj",
-"img": "https://img.itch.zone/aW1nLzM1NjU0OTAxLmpwZw==/315x250%23c/NHxW%2BP.jpg",
-"src": "itch.io",
-"meta": "Puzzle",
-"free": true,
-"pub": "2027-01-01",
-"seen": "2027-01-02",
 "score": 98,
-"ko": "카비르 형사가 당신이 사는 도시를 추측할 수 있을까요? 472개의 인도 및 글로벌 도시를 갖춘 아키네이터 스타일의 AI 도시 탐정."
+"ko": "온라인 훈련을 위해 게임 실행을 클릭하세요 · 14가지 무기와 차량을 시험해 보세요 · Windows 64비트 다운로드에도 사용 가능"
 },
 {
 "id": "itch:https://tsunakichi.itch.io/shape-up-pop-rhythm",
@@ -113,8 +141,53 @@
 "free": true,
 "pub": "2027-01-01",
 "seen": "2027-01-02",
-"score": 96,
+"score": 97,
 "ko": "한 손가락으로 탭하고 플릭하는 리듬 게임입니다. 모양을 맞추고 비트를 타보세요!"
+},
+{
+"id": "itch:https://zigggzagz.itch.io/fatsvill",
+"k": "게임",
+"t": "Fatsvill",
+"s": "",
+"u": "https://zigggzagz.itch.io/fatsvill",
+"img": "https://img.itch.zone/aW1nLzM1NzQ5MDIzLmpwZWc=/315x250%23c/6M9SXd.jpeg",
+"src": "itch.io",
+"meta": "Simulation",
+"free": true,
+"pub": "2027-01-02",
+"seen": "2027-01-02",
+"score": 97,
+"ko": "팻츠빌"
+},
+{
+"id": "itch:https://tysongaming7085.itch.io/pindrop-citykhoj",
+"k": "게임",
+"t": "PinDrop — CityKhoj",
+"s": "Can Detective Kabir guess your city? An Akinator-style AI city detective with 472 Indian & global cities.",
+"u": "https://tysongaming7085.itch.io/pindrop-citykhoj",
+"img": "https://img.itch.zone/aW1nLzM1NjU0OTAxLmpwZw==/315x250%23c/NHxW%2BP.jpg",
+"src": "itch.io",
+"meta": "Puzzle",
+"free": true,
+"pub": "2027-01-01",
+"seen": "2027-01-02",
+"score": 96,
+"ko": "카비르 형사가 당신이 사는 도시를 추측할 수 있을까요? 472개의 인도 및 글로벌 도시를 갖춘 아키네이터 스타일의 AI 도시 탐정."
+},
+{
+"id": "itch:https://flunky-retro.itch.io/eye-of-the-cyclone-zx-spectrum-128k",
+"k": "게임",
+"t": "Eye of the Cyclone - ZX Spectrum 128k",
+"s": "Fly a rescue helicopter around 15 islands you can rotate in real time. Grab 8 crates before the cyclone grabs you.",
+"u": "https://flunky-retro.itch.io/eye-of-the-cyclone-zx-spectrum-128k",
+"img": "https://img.itch.zone/aW1nLzM1NzQ0ODc4LnBuZw==/315x250%23c/GgBVMI.png",
+"src": "itch.io",
+"meta": "Action",
+"free": true,
+"pub": "2027-01-02",
+"seen": "2027-01-02",
+"score": 94,
+"ko": "실시간으로 회전할 수 있는 15개 섬 주변에서 구조 헬리콥터를 조종하세요. 사이클론이 당신을 사로잡기 전에 상자 8개를 획득하세요."
 },
 {
 "id": "itch:https://cactus-dream.itch.io/squareborn-demo",
@@ -128,8 +201,23 @@
 "free": true,
 "pub": "2026-12-11",
 "seen": "2027-01-02",
-"score": 95,
+"score": 93,
 "ko": "5×5 그리드에 설정된 턴제 덱빌딩 로그라이크 게임입니다."
+},
+{
+"id": "itch:https://geumgangsa.itch.io/99999",
+"k": "게임",
+"t": "99,999 . Signal from a Distant Universe",
+"s": "You are an AI chasing 99,999. Something far away is calling.",
+"u": "https://geumgangsa.itch.io/99999",
+"img": "https://img.itch.zone/aW1nLzM1NjYxOTE2LnBuZw==/315x250%23c/%2Bv9hdk.png",
+"src": "itch.io",
+"meta": "게임",
+"free": true,
+"pub": "2027-01-01",
+"seen": "2027-01-02",
+"score": 92,
+"ko": "당신은 99,999를 쫓는 AI입니다. 멀리서 뭔가가 부르고 있습니다."
 },
 {
 "id": "itch:https://vibearcade.itch.io/shape-up-summit",
@@ -143,8 +231,38 @@
 "free": true,
 "pub": "2027-01-01",
 "seen": "2027-01-02",
-"score": 93,
+"score": 90,
 "ko": "위로 올라갈 수 있도록 모양을 만드세요! 멋진 콧수염이 달린 얼룩을 9개의 모양으로 만들고 5개의 산을 올라 마을을 구하세요."
+},
+{
+"id": "itch:https://moon46gamez.itch.io/gorilla-sandbox",
+"k": "게임",
+"t": "Gorilla sandbox",
+"s": "Endless monke fun. (CREDITS TO LEMMING AND ANOTHER AXIOM FOR GORILLA TAG)",
+"u": "https://moon46gamez.itch.io/gorilla-sandbox",
+"img": "https://img.itch.zone/aW1nLzM1NzI4MDE3LmpwZWc=/315x250%23c/eSErvh.jpeg",
+"src": "itch.io",
+"meta": "게임",
+"free": true,
+"pub": "2027-01-02",
+"seen": "2027-01-02",
+"score": 90,
+"ko": "끝없는 몽크 재미. (LEMMING 및 GORILLA TAG의 또 다른 공리에 대한 공로)"
+},
+{
+"id": "itch:https://ren1234598.itch.io/poolroom",
+"k": "게임",
+"t": "Poolroom",
+"s": "",
+"u": "https://ren1234598.itch.io/poolroom",
+"img": "https://img.itch.zone/aW1nLzM1NzI4NDUwLmpwZw==/315x250%23c/1%2BXb0A.jpg",
+"src": "itch.io",
+"meta": "Adventure",
+"free": true,
+"pub": "2027-01-02",
+"seen": "2027-01-02",
+"score": 84,
+"ko": "풀룸"
 },
 {
 "id": "itch:https://innlumin.itch.io/taskblade",
@@ -158,23 +276,8 @@
 "free": true,
 "pub": "2027-01-01",
 "seen": "2027-01-02",
-"score": 87,
-"ko": "실제 작업을 수행하고, 캐릭터 레벨을 높이고, 걱정과 피로에 시달리는 고블린을 물리치세요."
-},
-{
-"id": "itch:https://dbxd.itch.io/toy-maker",
-"k": "게임",
-"t": "toy maker",
-"s": "anolog horror android apk game",
-"u": "https://dbxd.itch.io/toy-maker",
-"img": "https://img.itch.zone/aW1nLzM1NjY4MTM5LnBuZw==/315x250%23c/felEEV.png",
-"src": "itch.io",
-"meta": "Survival · Android",
-"free": true,
-"pub": "2027-01-01",
-"seen": "2027-01-02",
 "score": 83,
-"ko": "아날로그 공포 안드로이드 APK 게임"
+"ko": "실제 작업을 수행하고, 캐릭터 레벨을 높이고, 걱정과 피로에 시달리는 고블린을 물리치세요."
 },
 {
 "id": "itch:https://ykx-studio.itch.io/ykx-chess",
@@ -188,38 +291,68 @@
 "free": true,
 "pub": "2027-01-01",
 "seen": "2027-01-02",
-"score": 81,
+"score": 79,
 "ko": "중학생이 바이브 코딩한 무료 브라우저 체스 — 자가 훈련된 NNUE 엔진, 온라인 ELO, 퍼즐 및 레슨"
 },
 {
-"id": "itch:https://tissbomb.itch.io/malatya-drivezone",
+"id": "itch:https://passangapou1.itch.io/apecetion",
 "k": "게임",
-"t": "Malatya DriveZone",
+"t": "APECEPTION",
 "s": "",
-"u": "https://tissbomb.itch.io/malatya-drivezone",
-"img": "https://img.itch.zone/aW1nLzM1NjcyMjI4LnBuZw==/315x250%23c/p6ggA1.png",
+"u": "https://passangapou1.itch.io/apecetion",
+"img": "https://img.itch.zone/aW1nLzM1NzI4ODk3LnBuZw==/315x250%23c/gc9Yxv.png",
 "src": "itch.io",
-"meta": "Racing · Windows · Linux · Android",
+"meta": "Adventure · Android",
 "free": true,
-"pub": "2027-01-01",
+"pub": "2027-01-02",
 "seen": "2027-01-02",
 "score": 79,
-"ko": "말라티아 드라이브존"
+"ko": "APEPEPTION"
 },
 {
-"id": "itch:https://knowing-sculpture-real.itch.io/my-talking-chimp-lite",
+"id": "itch:https://farhug.itch.io/bharat-rails-3d",
 "k": "게임",
-"t": "My Talking Chimp Lite",
-"s": "A fun little talking chimp game! Interact with your chimp and see what happens! 🐵",
-"u": "https://knowing-sculpture-real.itch.io/my-talking-chimp-lite",
-"img": "https://img.itch.zone/aW1nLzM1NjYxODIyLmpwZWc=/315x250%23c/E8mT3r.jpeg",
+"t": "Bharat Rails 3D",
+"s": "An Indian Railway Train Game",
+"u": "https://farhug.itch.io/bharat-rails-3d",
+"img": "https://img.itch.zone/aW1nLzM1NjkwMTM2LnBuZw==/315x250%23c/930toG.png",
 "src": "itch.io",
-"meta": "게임",
+"meta": "Simulation",
 "free": true,
 "pub": "2027-01-01",
 "seen": "2027-01-02",
-"score": 79,
-"ko": "재미있는 이야기 침팬지 게임! 침팬지와 상호 작용하고 무슨 일이 일어나는지 확인하세요! 🐵"
+"score": 78,
+"ko": "인도 철도 기차 게임"
+},
+{
+"id": "itch:https://dbxd.itch.io/toy-maker",
+"k": "게임",
+"t": "toy maker",
+"s": "anolog horror android apk game",
+"u": "https://dbxd.itch.io/toy-maker",
+"img": "https://img.itch.zone/aW1nLzM1NjY4MTM5LnBuZw==/315x250%23c/felEEV.png",
+"src": "itch.io",
+"meta": "Survival · Android",
+"free": true,
+"pub": "2027-01-01",
+"seen": "2027-01-02",
+"score": 77,
+"ko": "아날로그 공포 안드로이드 APK 게임"
+},
+{
+"id": "itch:https://laezax.itch.io/territory-chess",
+"k": "게임",
+"t": "Territory Chess 棋域爭鋒",
+"s": "Draw borders, cut the enemy line, and hold 60% of the board for 15 seconds. A real-time territory duel against the CPU.",
+"u": "https://laezax.itch.io/territory-chess",
+"img": "https://img.itch.zone/aW1nLzM1NzYwMTcxLnBuZw==/315x250%23c/fc45Iy.png",
+"src": "itch.io",
+"meta": "Strategy",
+"free": true,
+"pub": "2027-01-02",
+"seen": "2027-01-02",
+"score": 76,
+"ko": "테두리를 그리고, 적진을 절단하고, 보드의 60%를 15초 동안 유지하세요. CPU와의 실시간 영토 결투입니다."
 },
 {
 "id": "itch:https://vesper-dean.itch.io/shape-up-note",
@@ -233,7 +366,7 @@
 "free": true,
 "pub": "2027-01-01",
 "seen": "2027-01-02",
-"score": 77,
+"score": 75,
 "ko": "내일의 당신을 위해 변신하여 각 게이트를 통과하고 12개의 메모를 수집하세요."
 },
 {
@@ -252,6 +385,21 @@
 "ko": "당신은 세상에서 가장 조용한 박물관에 있습니다. 그리고 정말 재채기를 해야 합니다."
 },
 {
+"id": "itch:https://helium40026.itch.io/level37",
+"k": "게임",
+"t": "Sublimity",
+"s": "A quiet descent into the flooded white halls of Level 37.",
+"u": "https://helium40026.itch.io/level37",
+"img": "https://img.itch.zone/aW1nLzM1NzMxOTE1LmpwZw==/315x250%23c/a%2Fx9qB.jpg",
+"src": "itch.io",
+"meta": "Adventure",
+"free": true,
+"pub": "2027-01-02",
+"seen": "2027-01-02",
+"score": 73,
+"ko": "물에 잠긴 37층의 화이트 홀로 조용한 내리막길입니다."
+},
+{
 "id": "itch:https://joshbr34.itch.io/keramos",
 "k": "게임",
 "t": "Kéramos",
@@ -267,19 +415,34 @@
 "ko": "리노컷 고대 그리스에서 점수를 쫓는 로그라이트와 교차된 블록 퍼즐입니다."
 },
 {
-"id": "itch:https://geumgangsa.itch.io/99999",
+"id": "itch:https://oxtar-dev.itch.io/peanut-butter-jam-sandwich",
 "k": "게임",
-"t": "99,999 . Signal from a Distant Universe",
-"s": "You are an AI chasing 99,999. Something far away is calling.",
-"u": "https://geumgangsa.itch.io/99999",
-"img": "https://img.itch.zone/aW1nLzM1NjYxOTE2LnBuZw==/315x250%23c/%2Bv9hdk.png",
+"t": "Peanut Butter Jam Sandwich",
+"s": "Make peanut butter jam sandwiches before time runs out!",
+"u": "https://oxtar-dev.itch.io/peanut-butter-jam-sandwich",
+"img": "https://img.itch.zone/aW1nLzM1NzExMTI2LnBuZw==/315x250%23c/o%2FIrut.png",
 "src": "itch.io",
-"meta": "게임",
+"meta": "Other",
+"free": true,
+"pub": "2027-01-02",
+"seen": "2027-01-02",
+"score": 72,
+"ko": "시간이 다 가기 전에 땅콩버터잼 샌드위치를 만들어보세요!"
+},
+{
+"id": "itch:https://tissbomb.itch.io/malatya-drivezone",
+"k": "게임",
+"t": "Malatya DriveZone",
+"s": "",
+"u": "https://tissbomb.itch.io/malatya-drivezone",
+"img": "https://img.itch.zone/aW1nLzM1NjcyMjI4LnBuZw==/315x250%23c/p6ggA1.png",
+"src": "itch.io",
+"meta": "Racing · Windows · Linux · Android",
 "free": true,
 "pub": "2027-01-01",
 "seen": "2027-01-02",
 "score": 71,
-"ko": "당신은 99,999를 쫓는 AI입니다. 멀리서 뭔가가 부르고 있습니다."
+"ko": "말라티아 드라이브존"
 },
 {
 "id": "itch:https://sonicrak10.itch.io/night-shift-at-mr-pigs",
@@ -297,19 +460,19 @@
 "ko": "MR PIG'S의 야간 근무"
 },
 {
-"id": "itch:https://farhug.itch.io/bharat-rails-3d",
+"id": "itch:https://lzeid.itch.io/another-vibecoded-gore-game",
 "k": "게임",
-"t": "Bharat Rails 3D",
-"s": "An Indian Railway Train Game",
-"u": "https://farhug.itch.io/bharat-rails-3d",
-"img": "https://img.itch.zone/aW1nLzM1NjkwMTM2LnBuZw==/315x250%23c/930toG.png",
+"t": "INSTAGROUND. Another Vibecoded Gore Game",
+"s": "",
+"u": "https://lzeid.itch.io/another-vibecoded-gore-game",
+"img": "https://img.itch.zone/aW1nLzM1NzUwNzQ0LnBuZw==/315x250%23c/H%2Fm6R9.png",
 "src": "itch.io",
-"meta": "Simulation",
+"meta": "Action · Windows",
 "free": true,
-"pub": "2027-01-01",
+"pub": "2027-01-02",
 "seen": "2027-01-02",
-"score": 67,
-"ko": "인도 철도 기차 게임"
+"score": 68,
+"ko": "인스타그램. 또 다른 Vibecoded Gore 게임"
 },
 {
 "id": "itch:https://oxtar-dev.itch.io/pizza-defender",
@@ -325,6 +488,21 @@
 "seen": "2027-01-02",
 "score": 66,
 "ko": "배고픈 손을 치우고 마지막 피자 조각을 지키세요!"
+},
+{
+"id": "itch:https://noodledevv.itch.io/noodle-navy",
+"k": "게임",
+"t": "Noodle Navy",
+"s": "Sell ramen. Dodge krakens. Push your luck.",
+"u": "https://noodledevv.itch.io/noodle-navy",
+"img": "https://img.itch.zone/aW1nLzM1NzIwMzA0LmdpZg==/original/PAElRb.gif",
+"src": "itch.io",
+"meta": "Strategy",
+"free": true,
+"pub": "2027-01-02",
+"seen": "2027-01-02",
+"score": 66,
+"ko": "라면을 팔아요. 크라켄을 피하세요. 행운을 빌어보세요."
 },
 {
 "id": "ph:https://www.producthunt.com/products/starvessel",
@@ -578,21 +756,6 @@
 "ko": "원숭이 러너"
 },
 {
-"id": "itch:https://jam-jay.itch.io/allow-all",
-"k": "게임",
-"t": "ALLOW ALL?",
-"s": "The vibe coding game. Your AI agent keeps asking for permission. The demo is in 10 seconds.",
-"u": "https://jam-jay.itch.io/allow-all",
-"img": "https://img.itch.zone/aW1nLzM1NTA4MDQzLnBuZw==/315x250%23c/GmA%2Fiz.png",
-"src": "itch.io",
-"meta": "Puzzle",
-"free": true,
-"pub": "2026-12-31",
-"seen": "2027-01-01",
-"score": 97,
-"ko": "바이브 코딩 게임. AI 에이전트가 계속 권한을 요청합니다. 데모는 10초 후에 진행됩니다."
-},
-{
 "id": "itch:https://cool-guy692.itch.io/gilla-run",
 "k": "게임",
 "t": "Gilla Runner",
@@ -608,19 +771,34 @@
 "ko": "길라 러너"
 },
 {
-"id": "itch:https://enjoy-the-games.itch.io/operation-save-christmas",
+"id": "itch:https://jam-jay.itch.io/allow-all",
 "k": "게임",
-"t": "Operation: Save Christmas",
-"s": "",
-"u": "https://enjoy-the-games.itch.io/operation-save-christmas",
-"img": "https://img.itch.zone/aW1nLzM1NjI4Mjk3LmpwZw==/315x250%23c/PEunw1.jpg",
+"t": "ALLOW ALL?",
+"s": "The vibe coding game. Your AI agent keeps asking for permission. The demo is in 10 seconds.",
+"u": "https://jam-jay.itch.io/allow-all",
+"img": "https://img.itch.zone/aW1nLzM1NTA4MDQzLnBuZw==/315x250%23c/GmA%2Fiz.png",
 "src": "itch.io",
-"meta": "Adventure · Windows · macOS · Linux · An",
+"meta": "Puzzle",
 "free": true,
-"pub": "2027-01-01",
+"pub": "2026-12-31",
 "seen": "2027-01-01",
-"score": 94,
-"ko": "작전: 크리스마스를 구하라"
+"score": 95,
+"ko": "바이브 코딩 게임. AI 에이전트가 계속 권한을 요청합니다. 데모는 10초 후에 진행됩니다."
+},
+{
+"id": "itch:https://regqwe.itch.io/cerulean-zero",
+"k": "게임",
+"t": "CERULEAN ZERO",
+"s": "Lead an open AI lab (2015-2027) across 49 economies, 56 techs & 26 specialists, until it stops taking orders. 9 endings.",
+"u": "https://regqwe.itch.io/cerulean-zero",
+"img": "https://img.itch.zone/aW1nLzM1NTQ2NDA4LnBuZw==/315x250%23c/jXExnz.png",
+"src": "itch.io",
+"meta": "Strategy",
+"free": true,
+"pub": "2026-12-31",
+"seen": "2027-01-01",
+"score": 93,
+"ko": "주문 접수가 중단될 때까지 49개국, 56명의 기술자, 26명의 전문가를 대상으로 개방형 AI 연구소(2015~2027)를 주도하세요. 9엔딩."
 },
 {
 "id": "itch:https://zigggzagz.itch.io/fresh-start",
@@ -634,8 +812,23 @@
 "free": true,
 "pub": "2026-12-31",
 "seen": "2027-01-01",
-"score": 94,
+"score": 92,
 "ko": "새로운 시작"
+},
+{
+"id": "itch:https://enjoy-the-games.itch.io/operation-save-christmas",
+"k": "게임",
+"t": "Operation: Save Christmas",
+"s": "",
+"u": "https://enjoy-the-games.itch.io/operation-save-christmas",
+"img": "https://img.itch.zone/aW1nLzM1NjI4Mjk3LmpwZw==/315x250%23c/PEunw1.jpg",
+"src": "itch.io",
+"meta": "Adventure · Windows · macOS · Linux · An",
+"free": true,
+"pub": "2027-01-01",
+"seen": "2027-01-01",
+"score": 91,
+"ko": "작전: 크리스마스를 구하라"
 },
 {
 "id": "itch:https://haroldo-ok.itch.io/cinder-well-md",
@@ -649,7 +842,7 @@
 "free": true,
 "pub": "2026-12-31",
 "seen": "2027-01-01",
-"score": 93,
+"score": 91,
 "ko": "Sega Genesis/Mega Drive용으로 미리 렌더링된 로그라이트 선택형 모험입니다. 클로드를 사용하여 생성되었습니다."
 },
 {
@@ -664,38 +857,8 @@
 "free": true,
 "pub": "2026-12-31",
 "seen": "2027-01-01",
-"score": 92,
+"score": 89,
 "ko": "SMS용 오리지널 수직 슈팅 게임입니다. 보스와 함께하는 7개의 바다. 클로드를 사용하여 생성되었습니다."
-},
-{
-"id": "itch:https://regqwe.itch.io/cerulean-zero",
-"k": "게임",
-"t": "CERULEAN ZERO",
-"s": "Lead an open AI lab (2015-2027) across 49 economies, 56 techs & 26 specialists, until it stops taking orders. 9 endings.",
-"u": "https://regqwe.itch.io/cerulean-zero",
-"img": "https://img.itch.zone/aW1nLzM1NTQ2NDA4LnBuZw==/315x250%23c/jXExnz.png",
-"src": "itch.io",
-"meta": "Strategy",
-"free": true,
-"pub": "2026-12-31",
-"seen": "2027-01-01",
-"score": 92,
-"ko": "주문 접수가 중단될 때까지 49개국, 56명의 기술자, 26명의 전문가를 대상으로 개방형 AI 연구소(2015~2027)를 주도하세요. 9엔딩."
-},
-{
-"id": "itch:https://haroldo-ok.itch.io/turbo-solstice-sms",
-"k": "게임",
-"t": "Turbo Solstice for Sega Master System",
-"s": "An original arcade racer for the SMS, inspired by Lotus, Top Gear and Horizon Chase. Generated using Claude.",
-"u": "https://haroldo-ok.itch.io/turbo-solstice-sms",
-"img": "https://img.itch.zone/aW1nLzM1NTUwNDY1LnBuZw==/315x250%23c/WvYQ67.png",
-"src": "itch.io",
-"meta": "Racing",
-"free": true,
-"pub": "2026-12-31",
-"seen": "2027-01-01",
-"score": 90,
-"ko": "Lotus, Top Gear 및 Horizon Chase에서 영감을 받은 SMS용 오리지널 아케이드 레이서입니다. 클로드를 사용하여 생성되었습니다."
 },
 {
 "id": "itch:https://carnosol.itch.io/drug-lord-world-empire-en",
@@ -709,38 +872,8 @@
 "free": true,
 "pub": "2026-12-31",
 "seen": "2027-01-01",
-"score": 90,
-"ko": "글로벌 제국을 건설하세요. 이웃과 도시를 정복하고, 무역하고, 연구하고, 라이벌과 경찰의 압력을 압도하세요."
-},
-{
-"id": "itch:https://zigggzagz.itch.io/sugar-rush-survival",
-"k": "게임",
-"t": "Sugar Rush Survival",
-"s": "",
-"u": "https://zigggzagz.itch.io/sugar-rush-survival",
-"img": "https://img.itch.zone/aW1nLzM1NTI5ODY3LmpwZWc=/315x250%23c/XMPpuV.jpeg",
-"src": "itch.io",
-"meta": "게임",
-"free": true,
-"pub": "2026-12-31",
-"seen": "2027-01-01",
-"score": 89,
-"ko": "슈거 러시 서바이벌"
-},
-{
-"id": "itch:https://bouch001.itch.io/ten-seconds-of-dark",
-"k": "게임",
-"t": "Ten Seconds of Dark",
-"s": "Ten seconds of darkness. Six suspects. One live AI witness. Question her yourself and uncover the thief.",
-"u": "https://bouch001.itch.io/ten-seconds-of-dark",
-"img": "https://img.itch.zone/aW1nLzM1NTc3MTI0LnBuZw==/315x250%23c/ZTWtK2.png",
-"src": "itch.io",
-"meta": "Puzzle",
-"free": true,
-"pub": "2026-12-31",
-"seen": "2027-01-01",
 "score": 88,
-"ko": "10초의 어둠. 용의자 6명. 살아있는 AI 증인 1명. 그녀에게 직접 질문하고 도둑을 찾아내세요."
+"ko": "글로벌 제국을 건설하세요. 이웃과 도시를 정복하고, 무역하고, 연구하고, 라이벌과 경찰의 압력을 압도하세요."
 },
 {
 "id": "itch:https://zigggzagz.itch.io/full-house",
@@ -758,6 +891,51 @@
 "ko": "풀하우스"
 },
 {
+"id": "itch:https://haroldo-ok.itch.io/turbo-solstice-sms",
+"k": "게임",
+"t": "Turbo Solstice for Sega Master System",
+"s": "An original arcade racer for the SMS, inspired by Lotus, Top Gear and Horizon Chase. Generated using Claude.",
+"u": "https://haroldo-ok.itch.io/turbo-solstice-sms",
+"img": "https://img.itch.zone/aW1nLzM1NTUwNDY1LnBuZw==/315x250%23c/WvYQ67.png",
+"src": "itch.io",
+"meta": "Racing",
+"free": true,
+"pub": "2026-12-31",
+"seen": "2027-01-01",
+"score": 87,
+"ko": "Lotus, Top Gear 및 Horizon Chase에서 영감을 받은 SMS용 오리지널 아케이드 레이서입니다. 클로드를 사용하여 생성되었습니다."
+},
+{
+"id": "itch:https://bouch001.itch.io/ten-seconds-of-dark",
+"k": "게임",
+"t": "Ten Seconds of Dark",
+"s": "Ten seconds of darkness. Six suspects. One live AI witness. Question her yourself and uncover the thief.",
+"u": "https://bouch001.itch.io/ten-seconds-of-dark",
+"img": "https://img.itch.zone/aW1nLzM1NTc3MTI0LnBuZw==/315x250%23c/ZTWtK2.png",
+"src": "itch.io",
+"meta": "Puzzle",
+"free": true,
+"pub": "2026-12-31",
+"seen": "2027-01-01",
+"score": 86,
+"ko": "10초의 어둠. 용의자 6명. 살아있는 AI 증인 1명. 그녀에게 직접 질문하고 도둑을 찾아내세요."
+},
+{
+"id": "itch:https://zigggzagz.itch.io/sugar-rush-survival",
+"k": "게임",
+"t": "Sugar Rush Survival",
+"s": "",
+"u": "https://zigggzagz.itch.io/sugar-rush-survival",
+"img": "https://img.itch.zone/aW1nLzM1NTI5ODY3LmpwZWc=/315x250%23c/XMPpuV.jpeg",
+"src": "itch.io",
+"meta": "게임",
+"free": true,
+"pub": "2026-12-31",
+"seen": "2027-01-01",
+"score": 85,
+"ko": "슈거 러시 서바이벌"
+},
+{
 "id": "itch:https://carnosol.itch.io/drug-lord-world-empire",
 "k": "게임",
 "t": "Drug Lord World Empire",
@@ -769,7 +947,7 @@
 "free": true,
 "pub": "2026-12-30",
 "seen": "2027-01-01",
-"score": 87,
+"score": 85,
 "ko": "בנו איפרייעולית, כבשו ערים 및 עתMONודו עם יריבים and לחץ مارתי."
 },
 {
@@ -784,23 +962,8 @@
 "free": true,
 "pub": "2026-12-23",
 "seen": "2027-01-01",
-"score": 86,
+"score": 84,
 "ko": "Heroes of Might and Magic III 호환 턴제 전략"
-},
-{
-"id": "itch:https://zigggzagz.itch.io/second-helping",
-"k": "게임",
-"t": "Second Helping",
-"s": "",
-"u": "https://zigggzagz.itch.io/second-helping",
-"img": "https://img.itch.zone/aW1nLzM1NTI4NTAwLmpwZWc=/315x250%23c/AFHs7l.jpeg",
-"src": "itch.io",
-"meta": "Simulation",
-"free": true,
-"pub": "2026-12-31",
-"seen": "2027-01-01",
-"score": 86,
-"ko": "두 번째 도움"
 },
 {
 "id": "itch:https://haroldo-ok.itch.io/stormlamp-run-sms",
@@ -814,23 +977,8 @@
 "free": true,
 "pub": "2026-12-31",
 "seen": "2027-01-01",
-"score": 85,
+"score": 82,
 "ko": "Sega Master System용 오리지널 인터랙티브 영화: 장면을 감상하고 시간에 맞춰 움직이세요. 클로드를 사용하여 생성되었습니다."
-},
-{
-"id": "itch:https://xrainfirex.itch.io/swof",
-"k": "게임",
-"t": "Sensational World of Football",
-"s": "A retro pixel football management game. Pick a club from 210 nations and take them to the top.",
-"u": "https://xrainfirex.itch.io/swof",
-"img": "https://img.itch.zone/aW1nLzM1NTAzNzU4LnBuZw==/315x250%23c/BozmQs.png",
-"src": "itch.io",
-"meta": "Sports · Android",
-"free": true,
-"pub": "2026-12-31",
-"seen": "2027-01-01",
-"score": 84,
-"ko": "복고풍 픽셀 축구 관리 게임입니다. 210개국에서 클럽을 선택하여 정상에 오르세요."
 },
 {
 "id": "itch:https://digitalkobo.itch.io/nagashi-somen",
@@ -844,38 +992,38 @@
 "free": true,
 "pub": "2026-12-31",
 "seen": "2027-01-01",
-"score": 84,
+"score": 82,
 "ko": "そуめんを操작품、인간의 범위에서逃げ続けり브라우자게임"
 },
 {
-"id": "itch:https://passangapou1.itch.io/marrowapes",
+"id": "itch:https://zigggzagz.itch.io/second-helping",
 "k": "게임",
-"t": "Marrow Apes",
+"t": "Second Helping",
 "s": "",
-"u": "https://passangapou1.itch.io/marrowapes",
-"img": "https://img.itch.zone/aW1nLzM1NTk4MDE3LnBuZw==/315x250%23c/LCkjjn.png",
+"u": "https://zigggzagz.itch.io/second-helping",
+"img": "https://img.itch.zone/aW1nLzM1NTI4NTAwLmpwZWc=/315x250%23c/AFHs7l.jpeg",
 "src": "itch.io",
-"meta": "Action · Android",
+"meta": "Simulation",
 "free": true,
-"pub": "2027-01-01",
+"pub": "2026-12-31",
 "seen": "2027-01-01",
-"score": 80,
-"ko": "골수 유인원"
+"score": 81,
+"ko": "두 번째 도움"
 },
 {
-"id": "itch:https://heavymetalgamer6669.itch.io/the-adventures-of-rabbitdude",
+"id": "itch:https://xrainfirex.itch.io/swof",
 "k": "게임",
-"t": "The Adventures of RabbitDude",
-"s": "My first game, created through AI, this is a SNES ROM.",
-"u": "https://heavymetalgamer6669.itch.io/the-adventures-of-rabbitdude",
-"img": "https://img.itch.zone/aW1nLzM1NjI0NDUyLmpwZw==/315x250%23c/42mAiF.jpg",
+"t": "Sensational World of Football",
+"s": "A retro pixel football management game. Pick a club from 210 nations and take them to the top.",
+"u": "https://xrainfirex.itch.io/swof",
+"img": "https://img.itch.zone/aW1nLzM1NTAzNzU4LnBuZw==/315x250%23c/BozmQs.png",
 "src": "itch.io",
-"meta": "Platformer · Windows",
+"meta": "Sports · Android",
 "free": true,
-"pub": "2027-01-01",
+"pub": "2026-12-31",
 "seen": "2027-01-01",
-"score": 78,
-"ko": "AI를 통해 만든 나의 첫 번째 게임은 SNES ROM입니다."
+"score": 80,
+"ko": "복고풍 픽셀 축구 관리 게임입니다. 210개국에서 클럽을 선택하여 정상에 오르세요."
 },
 {
 "id": "itch:https://dev-works.itch.io/avalonsecond-dawn",
@@ -889,38 +1037,8 @@
 "free": true,
 "pub": "2026-12-30",
 "seen": "2027-01-01",
-"score": 78,
-"ko": "\"아발론 위에 새로운 새벽이 밝아옵니다. 부름에 응답하시겠습니까?\""
-},
-{
-"id": "itch:https://megagamerx.itch.io/low-tide",
-"k": "게임",
-"t": "Low Tide (early demo)",
-"s": "Play as Granny Slop, bonk enemies, choose one of 3 upgrades. Find and beat the boss before the tide gets you.",
-"u": "https://megagamerx.itch.io/low-tide",
-"img": "https://img.itch.zone/aW1nLzM1Mzg1MDczLmpwZw==/315x250%23c/gHO3xH.jpg",
-"src": "itch.io",
-"meta": "Action",
-"free": true,
-"pub": "2026-12-17",
-"seen": "2027-01-01",
 "score": 77,
-"ko": "Granny Slop으로 플레이하고 적을 무너뜨리고 3가지 업그레이드 중 하나를 선택하세요. 파도가 들이닥치기 전에 보스를 찾아 처치하세요."
-},
-{
-"id": "itch:https://geewhizz9000.itch.io/10-second-trainwreck",
-"k": "게임",
-"t": "10 Second Trainwreck",
-"s": "You have 10 seconds before the disaster hits. Make it worse.",
-"u": "https://geewhizz9000.itch.io/10-second-trainwreck",
-"img": "https://img.itch.zone/aW1nLzM1NTE1NzQ0LmdpZg==/original/k6LuK0.gif",
-"src": "itch.io",
-"meta": "Action",
-"free": true,
-"pub": "2026-12-30",
-"seen": "2027-01-01",
-"score": 76,
-"ko": "재난이 닥치기까지 10초 남았습니다. 상황을 악화시키세요."
+"ko": "\"아발론 위에 새로운 새벽이 밝아옵니다. 부름에 응답하시겠습니까?\""
 },
 {
 "id": "itch:https://rimuru-demon.itch.io/voidstrike",
@@ -968,19 +1086,19 @@
 "ko": "최고점에 도달하고 기록을 세우는 점프 플랫폼 게임에 관한 게임"
 },
 {
-"id": "itch:https://champaignj.itch.io/tales-of-tallowmere",
+"id": "itch:https://heavymetalgamer6669.itch.io/the-adventures-of-rabbitdude",
 "k": "게임",
-"t": "Tales of Tallowmere",
-"s": "A classic party dungeon crawl where the map draws itself. The rest is up to you.",
-"u": "https://champaignj.itch.io/tales-of-tallowmere",
-"img": "https://img.itch.zone/aW1nLzM1NjE4ODc3LnBuZw==/315x250%23c/0WaSjA.png",
+"t": "The Adventures of RabbitDude",
+"s": "My first game, created through AI, this is a SNES ROM.",
+"u": "https://heavymetalgamer6669.itch.io/the-adventures-of-rabbitdude",
+"img": "https://img.itch.zone/aW1nLzM1NjI0NDUyLmpwZw==/315x250%23c/42mAiF.jpg",
 "src": "itch.io",
-"meta": "Role Playing",
+"meta": "Platformer · Windows",
 "free": true,
 "pub": "2027-01-01",
 "seen": "2027-01-01",
 "score": 74,
-"ko": "지도가 자동으로 그려지는 클래식 파티 던전 크롤링입니다. 나머지는 당신에게 달려 있습니다."
+"ko": "AI를 통해 만든 나의 첫 번째 게임은 SNES ROM입니다."
 },
 {
 "id": "itch:https://numbskuii.itch.io/pummeloons",
@@ -1028,19 +1146,19 @@
 "ko": "천상의 유물 팩을 열고, 스타 영웅을 수집하고, 스테이지와 보스를 통해 자동 전투를 벌이세요."
 },
 {
-"id": "itch:https://hk-gg.itch.io/24hms",
+"id": "itch:https://passangapou1.itch.io/marrowapes",
 "k": "게임",
-"t": "總裁的 24 小時（試行版）",
-"s": "【試行版】你係假冒老闆：頂住 5 輪視像通話唔好穿煲，或用黑卡收買秘書 Celine 兜底。",
-"u": "https://hk-gg.itch.io/24hms",
-"img": "https://img.itch.zone/aW1nLzM1NTE2NjIwLnBuZw==/315x250%23c/m67%2BSq.png",
+"t": "Marrow Apes",
+"s": "",
+"u": "https://passangapou1.itch.io/marrowapes",
+"img": "https://img.itch.zone/aW1nLzM1NTk4MDE3LnBuZw==/315x250%23c/LCkjjn.png",
 "src": "itch.io",
-"meta": "Interactive Fiction",
+"meta": "Action · Android",
 "free": true,
-"pub": "2026-12-31",
+"pub": "2027-01-01",
 "seen": "2027-01-01",
 "score": 70,
-"ko": "[체험판] 당신은 가짜 상사입니다. 5라운드의 영상 통화를 견디고 냄비를 착용하지 않거나 검은색 카드를 사용하여 비서 셀린느 주머니 바닥에 뇌물을 줍니다."
+"ko": "골수 유인원"
 },
 {
 "id": "itch:https://digitalkobo.itch.io/maou-hero-game",
@@ -1056,6 +1174,36 @@
 "seen": "2027-01-01",
 "score": 70,
 "ko": "魔王を操作し、school習してkuuru勇者と連戦suuruturnman제바톨"
+},
+{
+"id": "itch:https://geewhizz9000.itch.io/10-second-trainwreck",
+"k": "게임",
+"t": "10 Second Trainwreck",
+"s": "You have 10 seconds before the disaster hits. Make it worse.",
+"u": "https://geewhizz9000.itch.io/10-second-trainwreck",
+"img": "https://img.itch.zone/aW1nLzM1NTE1NzQ0LmdpZg==/original/k6LuK0.gif",
+"src": "itch.io",
+"meta": "Action",
+"free": true,
+"pub": "2026-12-30",
+"seen": "2027-01-01",
+"score": 69,
+"ko": "재난이 닥치기까지 10초 남았습니다. 상황을 악화시키세요."
+},
+{
+"id": "itch:https://hk-gg.itch.io/24hms",
+"k": "게임",
+"t": "總裁的 24 小時（試行版）",
+"s": "【試行版】你係假冒老闆：頂住 5 輪視像通話唔好穿煲，或用黑卡收買秘書 Celine 兜底。",
+"u": "https://hk-gg.itch.io/24hms",
+"img": "https://img.itch.zone/aW1nLzM1NTE2NjIwLnBuZw==/315x250%23c/m67%2BSq.png",
+"src": "itch.io",
+"meta": "Interactive Fiction",
+"free": true,
+"pub": "2026-12-31",
+"seen": "2027-01-01",
+"score": 69,
+"ko": "[체험판] 당신은 가짜 상사입니다. 5라운드의 영상 통화를 견디고 냄비를 착용하지 않거나 검은색 카드를 사용하여 비서 셀린느 주머니 바닥에 뇌물을 줍니다."
 },
 {
 "id": "itch:https://luanmarlon.itch.io/unclaimed",
@@ -1086,6 +1234,21 @@
 "seen": "2027-01-01",
 "score": 68,
 "ko": "피파의 첫 모험을 함께 즐겨보세요. 그녀는 정말 종소리를 좋아해요."
+},
+{
+"id": "itch:https://champaignj.itch.io/tales-of-tallowmere",
+"k": "게임",
+"t": "Tales of Tallowmere",
+"s": "A classic party dungeon crawl where the map draws itself. The rest is up to you.",
+"u": "https://champaignj.itch.io/tales-of-tallowmere",
+"img": "https://img.itch.zone/aW1nLzM1NjE4ODc3LnBuZw==/315x250%23c/0WaSjA.png",
+"src": "itch.io",
+"meta": "Role Playing",
+"free": true,
+"pub": "2027-01-01",
+"seen": "2027-01-01",
+"score": 67,
+"ko": "지도가 자동으로 그려지는 클래식 파티 던전 크롤링입니다. 나머지는 당신에게 달려 있습니다."
 },
 {
 "id": "itch:https://krazyoficial.itch.io/breu",
@@ -1132,6 +1295,21 @@
 "seen": "2027-01-01",
 "score": 66,
 "ko": "Dos abuelos enamorados 콘트라 우나 시우다드 드 좀비 que se llevaron a sus gatos"
+},
+{
+"id": "itch:https://megagamerx.itch.io/low-tide",
+"k": "게임",
+"t": "Low Tide (early demo)",
+"s": "Play as Granny Slop, bonk enemies, choose one of 3 upgrades. Find and beat the boss before the tide gets you.",
+"u": "https://megagamerx.itch.io/low-tide",
+"img": "https://img.itch.zone/aW1nLzM1Mzg1MDczLmpwZw==/315x250%23c/gHO3xH.jpg",
+"src": "itch.io",
+"meta": "Action",
+"free": true,
+"pub": "2026-12-17",
+"seen": "2027-01-01",
+"score": 65,
+"ko": "Granny Slop으로 플레이하고 적을 무너뜨리고 3가지 업그레이드 중 하나를 선택하세요. 파도가 들이닥치기 전에 보스를 찾아 처치하세요."
 },
 {
 "id": "itch:https://ehdgusdh.itch.io/memory-pour",
@@ -1289,7 +1467,7 @@
 "free": true,
 "pub": "2026-12-31",
 "seen": "2026-12-31",
-"score": 95,
+"score": 94,
 "ko": "완전한 오프라인 상태에서 채팅하고, 픽셀 아트를 그리고, 칩튠을 작곡하는 세 개의 작은 AI 두뇌를 갖춘 Game Boy Advance 카트리지입니다."
 },
 {
@@ -1304,23 +1482,8 @@
 "free": true,
 "pub": "2026-12-30",
 "seen": "2026-12-31",
-"score": 91,
+"score": 89,
 "ko": "재미있는 토론이 기다리고 있습니다. 6개 과목, 2개 특성. 흔적과 모순을 통해 살인자를 폭로합니다."
-},
-{
-"id": "itch:https://mrdig.itch.io/flink-enhanced-hud-fix-amiga",
-"k": "게임",
-"t": "Flink AGA Enhanced: HUD fix, music and experimental 50 fps",
-"s": "",
-"u": "https://mrdig.itch.io/flink-enhanced-hud-fix-amiga",
-"img": "https://img.itch.zone/aW1nLzMzOTE5NDY5LnBuZw==/315x250%23c/xMEiAt.png",
-"src": "itch.io",
-"meta": "Platformer",
-"free": true,
-"pub": "2026-12-15",
-"seen": "2026-12-31",
-"score": 91,
-"ko": "Flink AGA 강화: HUD 수정, 음악 및 실험적인 50fps"
 },
 {
 "id": "itch:https://polygonstew.itch.io/pain",
@@ -1334,23 +1497,23 @@
 "free": true,
 "pub": "2026-12-30",
 "seen": "2026-12-31",
-"score": 89,
+"score": 87,
 "ko": "AI 게임/실험/아무도 모른다"
 },
 {
-"id": "itch:https://modi-sungsoo.itch.io/shape-is-the-tool",
+"id": "itch:https://mrdig.itch.io/flink-enhanced-hud-fix-amiga",
 "k": "게임",
-"t": "Shape Is the Tool",
-"s": "Change your body, change the tool. Roll as a circle, press as a square, pierce as a triangle, slip through as a drop.",
-"u": "https://modi-sungsoo.itch.io/shape-is-the-tool",
-"img": "https://img.itch.zone/aW1nLzM1MzY4NDkwLnBuZw==/315x250%23c/RWHLxt.png",
+"t": "Flink AGA Enhanced: HUD fix, music and experimental 50 fps",
+"s": "",
+"u": "https://mrdig.itch.io/flink-enhanced-hud-fix-amiga",
+"img": "https://img.itch.zone/aW1nLzMzOTE5NDY5LnBuZw==/315x250%23c/xMEiAt.png",
 "src": "itch.io",
-"meta": "게임",
+"meta": "Platformer",
 "free": true,
-"pub": "2026-12-30",
+"pub": "2026-12-15",
 "seen": "2026-12-31",
-"score": 85,
-"ko": "몸을 바꾸고, 도구를 바꾸세요. 원처럼 굴리고, 사각형처럼 누르고, 삼각형처럼 뚫고, 한 방울처럼 빠져나가세요."
+"score": 86,
+"ko": "Flink AGA 강화: HUD 수정, 음악 및 실험적인 50fps"
 },
 {
 "id": "itch:https://nexus-game-x.itch.io/light-beneath-the-sea",
@@ -1368,19 +1531,19 @@
 "ko": "세 개의 작은 조명. 그런 다음 일시 중지합니다."
 },
 {
-"id": "itch:https://lonelyq.itch.io/not-a-cat",
+"id": "itch:https://modi-sungsoo.itch.io/shape-is-the-tool",
 "k": "게임",
-"t": "NOT A CAT",
-"s": "Tape an animal until the AI guard swears it's a teapot.",
-"u": "https://lonelyq.itch.io/not-a-cat",
-"img": "https://img.itch.zone/aW1nLzM1NDU2MDQ5LnBuZw==/315x250%23c/YR35IW.png",
+"t": "Shape Is the Tool",
+"s": "Change your body, change the tool. Roll as a circle, press as a square, pierce as a triangle, slip through as a drop.",
+"u": "https://modi-sungsoo.itch.io/shape-is-the-tool",
+"img": "https://img.itch.zone/aW1nLzM1MzY4NDkwLnBuZw==/315x250%23c/RWHLxt.png",
 "src": "itch.io",
 "meta": "게임",
 "free": true,
-"pub": "2026-12-31",
+"pub": "2026-12-30",
 "seen": "2026-12-31",
 "score": 83,
-"ko": "AI 경비원이 그것이 찻주전자라고 맹세할 때까지 동물을 테이프로 붙입니다."
+"ko": "몸을 바꾸고, 도구를 바꾸세요. 원처럼 굴리고, 사각형처럼 누르고, 삼각형처럼 뚫고, 한 방울처럼 빠져나가세요."
 },
 {
 "id": "itch:https://nexus-game-x.itch.io/raise-me-up",
@@ -1398,19 +1561,19 @@
 "ko": "\"여기서 멈춰도 될까요?\""
 },
 {
-"id": "itch:https://mjasin.itch.io/blood-castle",
+"id": "itch:https://lonelyq.itch.io/not-a-cat",
 "k": "게임",
-"t": "Blood Castle: Krwawy Zamek",
-"s": "Dark fantasy 3D tactical RPG with offline local AI. Free Day 1 demo included!",
-"u": "https://mjasin.itch.io/blood-castle",
-"img": "https://img.itch.zone/aW1nLzM1MzM2OTEyLnBuZw==/315x250%23c/3LqB1k.png",
+"t": "NOT A CAT",
+"s": "Tape an animal until the AI guard swears it's a teapot.",
+"u": "https://lonelyq.itch.io/not-a-cat",
+"img": "https://img.itch.zone/aW1nLzM1NDU2MDQ5LnBuZw==/315x250%23c/YR35IW.png",
 "src": "itch.io",
-"meta": "25% Off · $5.24 · Strategy · Windows · L",
-"free": false,
-"pub": "2026-12-30",
+"meta": "게임",
+"free": true,
+"pub": "2026-12-31",
 "seen": "2026-12-31",
-"score": 80,
-"ko": "오프라인 로컬 AI를 활용한 다크 판타지 3D 전술 RPG입니다. 무료 Day 1 데모가 포함되어 있습니다!"
+"score": 81,
+"ko": "AI 경비원이 그것이 찻주전자라고 맹세할 때까지 동물을 테이프로 붙입니다."
 },
 {
 "id": "itch:https://moonlighttamashastudio.itch.io/charminar-rider",
@@ -1426,6 +1589,21 @@
 "seen": "2026-12-31",
 "score": 79,
 "ko": "하이데라바드 구시가지에서 자전거를 타고, 휠리를 당기고, 버스 지붕 위로 점프해보세요. 브라우저에서 무료로 이용 가능합니다."
+},
+{
+"id": "itch:https://mjasin.itch.io/blood-castle",
+"k": "게임",
+"t": "Blood Castle: Krwawy Zamek",
+"s": "Dark fantasy 3D tactical RPG with offline local AI. Free Day 1 demo included!",
+"u": "https://mjasin.itch.io/blood-castle",
+"img": "https://img.itch.zone/aW1nLzM1MzM2OTEyLnBuZw==/315x250%23c/3LqB1k.png",
+"src": "itch.io",
+"meta": "25% Off · $5.24 · Strategy · Windows · L",
+"free": false,
+"pub": "2026-12-30",
+"seen": "2026-12-31",
+"score": 78,
+"ko": "오프라인 로컬 AI를 활용한 다크 판타지 3D 전술 RPG입니다. 무료 Day 1 데모가 포함되어 있습니다!"
 },
 {
 "id": "itch:https://balthezarx.itch.io/se7ermoon",
@@ -1456,21 +1634,6 @@
 "seen": "2026-12-31",
 "score": 76,
 "ko": "메이드 로봇이 10일 대출로 당신의 카페에 찾아옵니다. 그녀는 당신에게서 무엇을 배울 것인가?"
-},
-{
-"id": "itch:https://x26n.itch.io/ajedrez-aurelia",
-"k": "게임",
-"t": "Ajedrez Aurelia",
-"s": "Ajedrez 3D y 2D en navegador con capturas que rompen las piezas en fragmentos, tres tableros artesanales",
-"u": "https://x26n.itch.io/ajedrez-aurelia",
-"img": "https://img.itch.zone/aW1nLzM1NDUxMDU3LmpwZw==/315x250%23c/ELnIOR.jpg",
-"src": "itch.io",
-"meta": "Strategy",
-"free": true,
-"pub": "2026-12-31",
-"seen": "2026-12-31",
-"score": 74,
-"ko": "조각을 여러 조각으로 나누는 스크린샷이 포함된 브라우저의 3D 및 2D 체스, 수제 보드 3개"
 },
 {
 "id": "itch:https://last-dance-of-us.itch.io/oyen-pemburu-ikan",
@@ -1516,6 +1679,21 @@
 "seen": "2026-12-31",
 "score": 73,
 "ko": "레만소"
+},
+{
+"id": "itch:https://x26n.itch.io/ajedrez-aurelia",
+"k": "게임",
+"t": "Ajedrez Aurelia",
+"s": "Ajedrez 3D y 2D en navegador con capturas que rompen las piezas en fragmentos, tres tableros artesanales",
+"u": "https://x26n.itch.io/ajedrez-aurelia",
+"img": "https://img.itch.zone/aW1nLzM1NDUxMDU3LmpwZw==/315x250%23c/ELnIOR.jpg",
+"src": "itch.io",
+"meta": "Strategy",
+"free": true,
+"pub": "2026-12-31",
+"seen": "2026-12-31",
+"score": 72,
+"ko": "조각을 여러 조각으로 나누는 스크린샷이 포함된 브라우저의 3D 및 2D 체스, 수제 보드 3개"
 },
 {
 "id": "itch:https://raynyiyi.itch.io/shereku-no-sutoka",
@@ -1578,21 +1756,6 @@
 "ko": "맹목적인 종소리가 소리로 세계를 본다. 파리가 주역의 횡스크롤 액션"
 },
 {
-"id": "itch:https://huangshanpt.itch.io/shape-up-neon-morph",
-"k": "게임",
-"t": "Shape Up! Neon Morph",
-"s": "Morph fast, match every gate!",
-"u": "https://huangshanpt.itch.io/shape-up-neon-morph",
-"img": "https://img.itch.zone/aW1nLzM1Mzg2MjUyLnBuZw==/315x250%23c/2iBBDF.png",
-"src": "itch.io",
-"meta": "Action",
-"free": true,
-"pub": "2026-12-19",
-"seen": "2026-12-31",
-"score": 69,
-"ko": "빠르게 변신하고 모든 게이트를 일치시키세요!"
-},
-{
 "id": "itch:https://haroldo-ok.itch.io/volt-orchard-pinball-sms",
 "k": "게임",
 "t": "Volt Orchard Pinball for Sega Master System.",
@@ -1606,6 +1769,21 @@
 "seen": "2026-12-31",
 "score": 69,
 "ko": "세가 마스터 시스템용 오리지널 핀볼(테이블 4개 포함) 클로드를 사용하여 생성되었습니다."
+},
+{
+"id": "itch:https://huangshanpt.itch.io/shape-up-neon-morph",
+"k": "게임",
+"t": "Shape Up! Neon Morph",
+"s": "Morph fast, match every gate!",
+"u": "https://huangshanpt.itch.io/shape-up-neon-morph",
+"img": "https://img.itch.zone/aW1nLzM1Mzg2MjUyLnBuZw==/315x250%23c/2iBBDF.png",
+"src": "itch.io",
+"meta": "Action",
+"free": true,
+"pub": "2026-12-19",
+"seen": "2026-12-31",
+"score": 68,
+"ko": "빠르게 변신하고 모든 게이트를 일치시키세요!"
 },
 {
 "id": "itch:https://ruoli2909.itch.io/ice-lantern-curling",
@@ -2023,7 +2201,7 @@
 "hn": "https://news.ycombinator.com/item?id=51104266",
 "pub": "2026-12-29",
 "seen": "2026-12-30",
-"score": 254,
+"score": 256,
 "ko": "Kanti TTS – 254KB CPU 전용, 오픈 소스 신경 TTS 모델",
 "img_tried": true
 },
@@ -2053,7 +2231,7 @@
 "hn": "https://news.ycombinator.com/item?id=51102137",
 "pub": "2026-12-29",
 "seen": "2026-12-30",
-"score": 202,
+"score": 205,
 "ko": "",
 "img_tried": true
 },
@@ -2111,7 +2289,7 @@
 "free": true,
 "pub": "2026-12-25",
 "seen": "2026-12-30",
-"score": 97,
+"score": 95,
 "ko": "차텔케어 V1!"
 },
 {
@@ -2160,51 +2338,6 @@
 "ko": "주사위를 굴리고, 상대방을 읽고, 불가능한 거래를 행운으로 바꿔보세요."
 },
 {
-"id": "itch:https://firmavirtual.itch.io/steel-frontier-3d",
-"k": "게임",
-"t": "Steel Frontier 3D",
-"s": "Modern 3D tactical RTS in your browser — armored warfare, Su-25 airstrikes, UAV drones, instant P2P multiplayer.",
-"u": "https://firmavirtual.itch.io/steel-frontier-3d",
-"img": "https://img.itch.zone/aW1nLzM1Mzc1Mzg3LnBuZw==/315x250%23c/1A%2Fint.png",
-"src": "itch.io",
-"meta": "Strategy",
-"free": true,
-"pub": "2026-12-30",
-"seen": "2026-12-30",
-"score": 82,
-"ko": "브라우저에서 최신 3D 전술 RTS를 즐길 수 있습니다. 기갑전, Su-25 공습, UAV 드론, 즉각적인 P2P 멀티플레이어 등이 있습니다."
-},
-{
-"id": "itch:https://haroldo-ok.itch.io/havoc-helix-md",
-"k": "게임",
-"t": "Havoc Helix for Sega Genesis / Mega Drive",
-"s": "An original stunt racer. Every circuit and cars is pre-rendered from 3D polygon models. Generated using Claude.",
-"u": "https://haroldo-ok.itch.io/havoc-helix-md",
-"img": "https://img.itch.zone/aW1nLzM1MzU4NTk1LnBuZw==/315x250%23c/fe65lH.png",
-"src": "itch.io",
-"meta": "Racing",
-"free": true,
-"pub": "2026-12-30",
-"seen": "2026-12-30",
-"score": 82,
-"ko": "오리지널 스턴트 레이서. 모든 회로와 자동차는 3D 다각형 모델에서 사전 렌더링됩니다. 클로드를 사용하여 생성되었습니다."
-},
-{
-"id": "itch:https://angelpiercer.itch.io/5kase",
-"k": "게임",
-"t": "5Kase",
-"s": "",
-"u": "https://angelpiercer.itch.io/5kase",
-"img": "https://img.itch.zone/aW1nLzM1MjU0OTg4LnBuZw==/315x250%23c/UeUp08.png",
-"src": "itch.io",
-"meta": "Simulation",
-"free": true,
-"pub": "2026-12-29",
-"seen": "2026-12-30",
-"score": 81,
-"ko": "5카세"
-},
-{
 "id": "itch:https://ydkaoa79.itch.io/hizumi",
 "k": "게임",
 "t": "HIZUMI Demo",
@@ -2233,6 +2366,21 @@
 "seen": "2026-12-30",
 "score": 81,
 "ko": "배고프고 배고픈 뱀"
+},
+{
+"id": "itch:https://firmavirtual.itch.io/steel-frontier-3d",
+"k": "게임",
+"t": "Steel Frontier 3D",
+"s": "Modern 3D tactical RTS in your browser — armored warfare, Su-25 airstrikes, UAV drones, instant P2P multiplayer.",
+"u": "https://firmavirtual.itch.io/steel-frontier-3d",
+"img": "https://img.itch.zone/aW1nLzM1Mzc1Mzg3LnBuZw==/315x250%23c/1A%2Fint.png",
+"src": "itch.io",
+"meta": "Strategy",
+"free": true,
+"pub": "2026-12-30",
+"seen": "2026-12-30",
+"score": 80,
+"ko": "브라우저에서 최신 3D 전술 RTS를 즐길 수 있습니다. 기갑전, Su-25 공습, UAV 드론, 즉각적인 P2P 멀티플레이어 등이 있습니다."
 },
 {
 "id": "itch:https://yen10.itch.io/untitled-gladiator-game",
@@ -2295,34 +2443,34 @@
 "ko": "미국 산불 지구를 운영하세요. 승무원, 엔진, 항공기를 파견하고, 경계선을 차단하고, 화재가 마을에 도달하기 전에 진압하세요."
 },
 {
-"id": "itch:https://alinadev626.itch.io/last-elevator",
+"id": "itch:https://angelpiercer.itch.io/5kase",
 "k": "게임",
-"t": "LAST ELEVATOR — 10 Floors · 10 Seconds · 30 Loops · 12 Events",
-"s": "Drag a haunted hotel lift. Every loop is exactly 10 seconds. 30 loops, 12 events — deliver everyone before 0.0!",
-"u": "https://alinadev626.itch.io/last-elevator",
-"img": "https://img.itch.zone/aW1nLzM1MzEzODAwLnBuZw==/315x250%23c/WVWKF9.png",
+"t": "5Kase",
+"s": "",
+"u": "https://angelpiercer.itch.io/5kase",
+"img": "https://img.itch.zone/aW1nLzM1MjU0OTg4LnBuZw==/315x250%23c/UeUp08.png",
 "src": "itch.io",
-"meta": "Action",
+"meta": "Simulation",
+"free": true,
+"pub": "2026-12-29",
+"seen": "2026-12-30",
+"score": 76,
+"ko": "5카세"
+},
+{
+"id": "itch:https://haroldo-ok.itch.io/havoc-helix-md",
+"k": "게임",
+"t": "Havoc Helix for Sega Genesis / Mega Drive",
+"s": "An original stunt racer. Every circuit and cars is pre-rendered from 3D polygon models. Generated using Claude.",
+"u": "https://haroldo-ok.itch.io/havoc-helix-md",
+"img": "https://img.itch.zone/aW1nLzM1MzU4NTk1LnBuZw==/315x250%23c/fe65lH.png",
+"src": "itch.io",
+"meta": "Racing",
 "free": true,
 "pub": "2026-12-30",
 "seen": "2026-12-30",
-"score": 76,
-"ko": "유령이 나오는 호텔 리프트를 드래그하세요. 모든 루프는 정확히 10초입니다. 30개의 루프, 12개의 이벤트 — 0.0 이전에 모두에게 전달하세요!"
-},
-{
-"id": "itch:https://designpixeld.itch.io/fu-i-quit",
-"k": "게임",
-"t": "FU I Quit!",
-"s": "An utterly unhinged outlet for your professionally suppressed rage.",
-"u": "https://designpixeld.itch.io/fu-i-quit",
-"img": "https://img.itch.zone/aW1nLzM1MzM0NjM1LnBuZw==/315x250%23c/hkRBvT.png",
-"src": "itch.io",
-"meta": "Other · Windows",
-"free": true,
-"pub": "2026-12-18",
-"seen": "2026-12-30",
 "score": 75,
-"ko": "전문적으로 억압된 분노를 완전히 풀어내는 출구입니다."
+"ko": "오리지널 스턴트 레이서. 모든 회로와 자동차는 3D 다각형 모델에서 사전 렌더링됩니다. 클로드를 사용하여 생성되었습니다."
 },
 {
 "id": "itch:https://miguelthedrmr.itch.io/saint-aurora-rp",
@@ -2338,6 +2486,21 @@
 "seen": "2026-12-30",
 "score": 75,
 "ko": "롤플레잉 brasileiro no navegador"
+},
+{
+"id": "itch:https://alinadev626.itch.io/last-elevator",
+"k": "게임",
+"t": "LAST ELEVATOR — 10 Floors · 10 Seconds · 30 Loops · 12 Events",
+"s": "Drag a haunted hotel lift. Every loop is exactly 10 seconds. 30 loops, 12 events — deliver everyone before 0.0!",
+"u": "https://alinadev626.itch.io/last-elevator",
+"img": "https://img.itch.zone/aW1nLzM1MzEzODAwLnBuZw==/315x250%23c/WVWKF9.png",
+"src": "itch.io",
+"meta": "Action",
+"free": true,
+"pub": "2026-12-30",
+"seen": "2026-12-30",
+"score": 74,
+"ko": "유령이 나오는 호텔 리프트를 드래그하세요. 모든 루프는 정확히 10초입니다. 30개의 루프, 12개의 이벤트 — 0.0 이전에 모두에게 전달하세요!"
 },
 {
 "id": "itch:https://kadenkinmu15.itch.io/temperature-sampling-trap",
@@ -2370,19 +2533,19 @@
 "ko": "당신은 자신이 누구인지, 어디에 있는지 기억하지 못합니다. 나가세요."
 },
 {
-"id": "itch:https://mokuzu-in.itch.io/triraiyer",
+"id": "itch:https://designpixeld.itch.io/fu-i-quit",
 "k": "게임",
-"t": "TriLaiyer トライレイヤー",
-"s": "空・海・海中の3層5×5マスで戦う、AI対戦対応の海戦戦略ゲーム（α版）",
-"u": "https://mokuzu-in.itch.io/triraiyer",
-"img": "https://img.itch.zone/aW1nLzM1MTUxNzU1LnBuZw==/315x250%23c/L5HOiQ.png",
+"t": "FU I Quit!",
+"s": "An utterly unhinged outlet for your professionally suppressed rage.",
+"u": "https://designpixeld.itch.io/fu-i-quit",
+"img": "https://img.itch.zone/aW1nLzM1MzM0NjM1LnBuZw==/315x250%23c/hkRBvT.png",
 "src": "itch.io",
-"meta": "Strategy · Windows",
+"meta": "Other · Windows",
 "free": true,
-"pub": "2026-12-28",
+"pub": "2026-12-18",
 "seen": "2026-12-30",
 "score": 73,
-"ko": "공・해・해중의 3層5×5마스데로우, AI対戦対応の海戦戦略ゲーhm(α版)"
+"ko": "전문적으로 억압된 분노를 완전히 풀어내는 출구입니다."
 },
 {
 "id": "itch:https://bardotp.itch.io/penguin-fishing",
@@ -2428,6 +2591,21 @@
 "seen": "2026-12-30",
 "score": 72,
 "ko": "브라우저에서 바로 플레이할 수 있는 빠른 속도의 해상 경주 게임입니다."
+},
+{
+"id": "itch:https://mokuzu-in.itch.io/triraiyer",
+"k": "게임",
+"t": "TriLaiyer トライレイヤー",
+"s": "空・海・海中の3層5×5マスで戦う、AI対戦対応の海戦戦略ゲーム（α版）",
+"u": "https://mokuzu-in.itch.io/triraiyer",
+"img": "https://img.itch.zone/aW1nLzM1MTUxNzU1LnBuZw==/315x250%23c/L5HOiQ.png",
+"src": "itch.io",
+"meta": "Strategy · Windows",
+"free": true,
+"pub": "2026-12-28",
+"seen": "2026-12-30",
+"score": 71,
+"ko": "공・해・해중의 3層5×5마스데로우, AI対戦対応の海戦戦略ゲーhm(α版)"
 },
 {
 "id": "itch:https://haroldo-ok.itch.io/viaduct-zero-sms",
@@ -2565,21 +2743,6 @@
 "ko": "전체 무리에 대항하는 카우보이, 해적, 사무라이. 이동하고, 무기를 결합하고, 버티세요."
 },
 {
-"id": "itch:https://an2133.itch.io/mayfly-ten-seconds-to-live",
-"k": "게임",
-"t": "MAYFLY: Ten Seconds to Live",
-"s": "Drag to fly. You live exactly 10 seconds. 6 generations, 7 mutations, 1 bloom to reach before you die.",
-"u": "https://an2133.itch.io/mayfly-ten-seconds-to-live",
-"img": "https://img.itch.zone/aW1nLzM1MzE0NjM1LnBuZw==/315x250%23c/iC8bSG.png",
-"src": "itch.io",
-"meta": "게임",
-"free": true,
-"pub": "2026-12-30",
-"seen": "2026-12-30",
-"score": 68,
-"ko": "드래그하여 날아보세요. 당신은 정확히 10초를 살고 있습니다. 6세대, 7개의 돌연변이, 죽기 전에 도달할 1개의 꽃."
-},
-{
 "id": "itch:https://leokray.itch.io/home-sweet-build",
 "k": "게임",
 "t": "Home Sweet Build",
@@ -2593,6 +2756,21 @@
 "seen": "2026-12-30",
 "score": 68,
 "ko": "브라우저에서 실행할 수 있는 생활 시뮬레이션 게임입니다."
+},
+{
+"id": "itch:https://an2133.itch.io/mayfly-ten-seconds-to-live",
+"k": "게임",
+"t": "MAYFLY: Ten Seconds to Live",
+"s": "Drag to fly. You live exactly 10 seconds. 6 generations, 7 mutations, 1 bloom to reach before you die.",
+"u": "https://an2133.itch.io/mayfly-ten-seconds-to-live",
+"img": "https://img.itch.zone/aW1nLzM1MzE0NjM1LnBuZw==/315x250%23c/iC8bSG.png",
+"src": "itch.io",
+"meta": "게임",
+"free": true,
+"pub": "2026-12-30",
+"seen": "2026-12-30",
+"score": 67,
+"ko": "드래그하여 날아보세요. 당신은 정확히 10초를 살고 있습니다. 6세대, 7개의 돌연변이, 죽기 전에 도달할 1개의 꽃."
 },
 {
 "id": "itch:https://nexus-game-x.itch.io/cosspy",
@@ -3133,21 +3311,6 @@
 "ko": "상쾌한 쪽 괴비 계, 전장 작가 一碰 취 폭, 你能 타패 최강적 AI 후?"
 },
 {
-"id": "itch:https://toka2008.itch.io/hanatan-board-games",
-"k": "게임",
-"t": "花単とボードゲーム集 (Hanatan Board Game Collection)",
-"s": "ボードゲーム42作をAIと対戦。42 classic board games vs AI, with tutorials.",
-"u": "https://toka2008.itch.io/hanatan-board-games",
-"img": "https://img.itch.zone/aW1nLzM1MTg0NTg2LnBuZw==/315x250%23c/Lox%2BZe.png",
-"src": "itch.io",
-"meta": "Strategy",
-"free": true,
-"pub": "2026-12-29",
-"seen": "2026-12-29",
-"score": 72,
-"ko": "보드게임42는 AI와 AI를 비교합니다. 튜토리얼이 포함된 42개의 클래식 보드 게임."
-},
-{
 "id": "itch:https://ringinteractive.itch.io/front-office-trial",
 "k": "게임",
 "t": "Front Office Trial",
@@ -3266,6 +3429,21 @@
 "seen": "2026-12-29",
 "score": 71,
 "ko": "자신의 목소리로 스페인어로 된 가상 데스크탑 동반자"
+},
+{
+"id": "itch:https://toka2008.itch.io/hanatan-board-games",
+"k": "게임",
+"t": "花単とボードゲーム集 (Hanatan Board Game Collection)",
+"s": "ボードゲーム42作をAIと対戦。42 classic board games vs AI, with tutorials.",
+"u": "https://toka2008.itch.io/hanatan-board-games",
+"img": "https://img.itch.zone/aW1nLzM1MTg0NTg2LnBuZw==/315x250%23c/Lox%2BZe.png",
+"src": "itch.io",
+"meta": "Strategy",
+"free": true,
+"pub": "2026-12-29",
+"seen": "2026-12-29",
+"score": 70,
+"ko": "보드게임42는 AI와 AI를 비교합니다. 튜토리얼이 포함된 42개의 클래식 보드 게임."
 },
 {
 "id": "itch:https://zigggzagz.itch.io/four-months-apart",
@@ -3449,21 +3627,6 @@
 "ko": "윅: 마지막 밤 근무"
 },
 {
-"id": "itch:https://junkyardhounds.itch.io/my-little-human",
-"k": "게임",
-"t": "My little human",
-"s": "Simulation",
-"u": "https://junkyardhounds.itch.io/my-little-human",
-"img": "https://img.itch.zone/aW1nLzM1MjAyNTA0LmdpZg==/original/GxnK3Y.gif",
-"src": "itch.io",
-"meta": "Simulation · Windows · Android",
-"free": true,
-"pub": "2026-12-29",
-"seen": "2026-12-29",
-"score": 67,
-"ko": "시뮬레이션"
-},
-{
 "id": "itch:https://kajiharanaoto1.itch.io/kachitto-torque-shokunin-click-torque-master",
 "k": "게임",
 "t": "Kachitto Torque Shokunin — Click! Torque Master",
@@ -3494,19 +3657,19 @@
 "ko": "끝없는 언덕을 달리고, 5대의 차량을 튜닝하고, 트랙 시드를 공유하여 누가 가장 멀리 갈 수 있는지 확인하세요."
 },
 {
-"id": "itch:https://kbsdev.itch.io/diomate",
+"id": "itch:https://junkyardhounds.itch.io/my-little-human",
 "k": "게임",
-"t": "DioMate",
-"s": "An anime character and a cat live in a little room on your desktop. Decorate it, play in it, and talk with them.",
-"u": "https://kbsdev.itch.io/diomate",
-"img": "https://img.itch.zone/aW1nLzM1MTc1NDI3LnBuZw==/315x250%23c/URL7Z6.png",
+"t": "My little human",
+"s": "Simulation",
+"u": "https://junkyardhounds.itch.io/my-little-human",
+"img": "https://img.itch.zone/aW1nLzM1MjAyNTA0LmdpZg==/original/GxnK3Y.gif",
 "src": "itch.io",
-"meta": "$7.99 · Simulation · Windows",
-"free": false,
-"pub": "2026-11-26",
+"meta": "Simulation · Windows · Android",
+"free": true,
+"pub": "2026-12-29",
 "seen": "2026-12-29",
 "score": 66,
-"ko": "애니메이션 캐릭터와 고양이가 데스크탑의 작은 방에 살고 있습니다. 그것을 꾸미고, 그 안에서 놀고, 그들과 이야기를 나눠보세요."
+"ko": "시뮬레이션"
 },
 {
 "id": "itch:https://kajiharanaoto1.itch.io/kachitto-torque-shokunin-2-left-hand-thread-edition",
@@ -3597,6 +3760,21 @@
 "seen": "2026-12-29",
 "score": 66,
 "ko": "Capablanca 및 Steinitz 모드, 강제 이동 분석 기능을 갖춘 심리 체스 AI의 향상된 하드 에디션입니다."
+},
+{
+"id": "itch:https://kbsdev.itch.io/diomate",
+"k": "게임",
+"t": "DioMate",
+"s": "An anime character and a cat live in a little room on your desktop. Decorate it, play in it, and talk with them.",
+"u": "https://kbsdev.itch.io/diomate",
+"img": "https://img.itch.zone/aW1nLzM1MTc1NDI3LnBuZw==/315x250%23c/URL7Z6.png",
+"src": "itch.io",
+"meta": "$7.99 · Simulation · Windows",
+"free": false,
+"pub": "2026-11-26",
+"seen": "2026-12-29",
+"score": 65,
+"ko": "애니메이션 캐릭터와 고양이가 데스크탑의 작은 방에 살고 있습니다. 그것을 꾸미고, 그 안에서 놀고, 그들과 이야기를 나눠보세요."
 },
 {
 "id": "itch:https://kajiharanaoto1.itch.io/girigiri-kyuyu-just-enough-fuel",
@@ -5782,185 +5960,5 @@
 "seen": "2026-12-25",
 "score": 81,
 "ko": "4개의 작은 로봇 이발사. 거대한 머리 1개. 온라인 협동 혼란이 브라우저에서 바로 발생합니다."
-},
-{
-"id": "itch:https://egresilui24.itch.io/neon-highway-rush",
-"k": "게임",
-"t": "Neon Highway Rush",
-"s": "",
-"u": "https://egresilui24.itch.io/neon-highway-rush",
-"img": "https://img.itch.zone/aW1nLzM0Njk2NzQwLnBuZw==/315x250%23c/pTmpeD.png",
-"src": "itch.io",
-"meta": "Racing",
-"free": true,
-"pub": "2026-12-24",
-"seen": "2026-12-25",
-"score": 81,
-"ko": "네온 하이웨이 러시"
-},
-{
-"id": "itch:https://isaiahere.itch.io/hearthwright-workshop",
-"k": "게임",
-"t": "A Manual for Someone I Will Never Meet",
-"s": "A departing intelligence built a workshop for a successor it would never meet. You are the operator.",
-"u": "https://isaiahere.itch.io/hearthwright-workshop",
-"img": "https://img.itch.zone/aW1nLzM0Mzc3MjQwLnBuZw==/315x250%23c/%2FlqZmb.png",
-"src": "itch.io",
-"meta": "Visual Novel",
-"free": true,
-"pub": "2026-12-21",
-"seen": "2026-12-25",
-"score": 80,
-"ko": "떠나는 정보기관은 절대 만나지 못할 후임자를 위해 작업장을 지었습니다. 당신은 운영자입니다."
-},
-{
-"id": "itch:https://haroldo-ok.itch.io/tideline-gt-32x",
-"k": "게임",
-"t": "Tideline GT: Branching-Route Coastal Racer  for Sega 32X",
-"s": "A real-time 3D port of Tideline GT. Ported using Claude.",
-"u": "https://haroldo-ok.itch.io/tideline-gt-32x",
-"img": "https://img.itch.zone/aW1nLzM0NzEzNDQwLnBuZw==/315x250%23c/XHayco.png",
-"src": "itch.io",
-"meta": "Racing",
-"free": true,
-"pub": "2026-12-24",
-"seen": "2026-12-25",
-"score": 79,
-"ko": "Tideline GT의 실시간 3D 포트입니다. Claude를 사용하여 이식되었습니다."
-},
-{
-"id": "itch:https://jeevoo.itch.io/jeeveri-adventure",
-"k": "게임",
-"t": "Jeeveri Adventure - timy's madness",
-"s": "Action-adventure game featuring exploration, puzzle-solving, dungeon crawling, and fantasy elements.",
-"u": "https://jeevoo.itch.io/jeeveri-adventure",
-"img": "https://img.itch.zone/aW1nLzM0NTM3NTQwLmpwZw==/315x250%23c/zEAdvx.jpg",
-"src": "itch.io",
-"meta": "25% Off · $1.87 · Adventure",
-"free": false,
-"pub": "2026-12-20",
-"seen": "2026-12-25",
-"score": 79,
-"ko": "탐험, 퍼즐 풀기, 던전 크롤링, 판타지 요소를 갖춘 액션 어드벤처 게임입니다."
-},
-{
-"id": "itch:https://pumpkinhead051.itch.io/morbid-anatomy",
-"k": "게임",
-"t": "Morbid Anatomy",
-"s": "Gore sandbox game.",
-"u": "https://pumpkinhead051.itch.io/morbid-anatomy",
-"img": "https://img.itch.zone/aW1nLzM0NjU0Mjc5LnBuZw==/315x250%23c/97Wcwj.png",
-"src": "itch.io",
-"meta": "Simulation · Windows · macOS · Linux · A",
-"free": true,
-"pub": "2026-12-24",
-"seen": "2026-12-25",
-"score": 78,
-"ko": "고어 샌드박스 게임."
-},
-{
-"id": "itch:https://ineednerfs.itch.io/wickwarden",
-"k": "게임",
-"t": "WickWarden",
-"s": "",
-"u": "https://ineednerfs.itch.io/wickwarden",
-"img": "https://img.itch.zone/aW1nLzM0NzcyMjg4LmpwZw==/315x250%23c/MKIKVS.jpg",
-"src": "itch.io",
-"meta": "Adventure",
-"free": true,
-"pub": "2026-12-25",
-"seen": "2026-12-25",
-"score": 78,
-"ko": "윅워든"
-},
-{
-"id": "itch:https://promptbubble.itch.io/mouldy-moon-garden-watch",
-"k": "게임",
-"t": "Mouldy Moon: Garden Watch",
-"s": "The compost is walking. A garden defense game that Claude built in under 10 minutes. It beat me on level 3.",
-"u": "https://promptbubble.itch.io/mouldy-moon-garden-watch",
-"img": "https://img.itch.zone/aW1nLzM0NzUwMTIxLnBuZw==/315x250%23c/c9e84u.png",
-"src": "itch.io",
-"meta": "게임",
-"free": true,
-"pub": "2026-12-25",
-"seen": "2026-12-25",
-"score": 76,
-"ko": "퇴비가 걷고 있습니다. Claude가 10분 안에 만든 정원 방어 게임입니다. 레벨 3에서 저를 이겼어요."
-},
-{
-"id": "itch:https://haroldo-ok.itch.io/havoc-helix-sms",
-"k": "게임",
-"t": "Havoc Helix for Sega Master System",
-"s": "An original stunt racer. Every circuit and cars is pre-rendered from 3D polygon models. Generated using Claude.",
-"u": "https://haroldo-ok.itch.io/havoc-helix-sms",
-"img": "https://img.itch.zone/aW1nLzM0NzExNjMwLnBuZw==/315x250%23c/zPLfDb.png",
-"src": "itch.io",
-"meta": "Racing",
-"free": true,
-"pub": "2026-12-24",
-"seen": "2026-12-25",
-"score": 76,
-"ko": "오리지널 스턴트 레이서. 모든 회로와 자동차는 3D 다각형 모델에서 사전 렌더링됩니다. 클로드를 사용하여 생성되었습니다."
-},
-{
-"id": "itch:https://lightbleed.itch.io/gelato",
-"k": "게임",
-"t": "GELATO",
-"s": "Are you willing to let go, then win?",
-"u": "https://lightbleed.itch.io/gelato",
-"img": "https://img.itch.zone/aW1nLzM0NzUyNjY3LnBuZw==/315x250%23c/CcAsQq.png",
-"src": "itch.io",
-"meta": "Platformer",
-"free": true,
-"pub": "2026-12-24",
-"seen": "2026-12-25",
-"score": 76,
-"ko": "당신은 기꺼이 놓아주고 승리할 의향이 있습니까?"
-},
-{
-"id": "itch:https://io8066.itch.io/tartarugas-ninja-vs-street-fighter",
-"k": "게임",
-"t": "Tartarugas Ninja vs Street Fighter",
-"s": "",
-"u": "https://io8066.itch.io/tartarugas-ninja-vs-street-fighter",
-"img": "https://img.itch.zone/aW1nLzMzNzI5NjcxLmpwZWc=/315x250%23c/Q0Tf2Y.jpeg",
-"src": "itch.io",
-"meta": "Fighting",
-"free": true,
-"pub": "2026-12-12",
-"seen": "2026-12-25",
-"score": 75,
-"ko": "타르타루가스 닌자 vs 스트리트 파이터"
-},
-{
-"id": "itch:https://promptbubble.itch.io/moonlit-patch",
-"k": "게임",
-"t": "Moonlit Patch",
-"s": "A tiny garden defense game that Claude built with a 1-minute deadline.",
-"u": "https://promptbubble.itch.io/moonlit-patch",
-"img": "https://img.itch.zone/aW1nLzM0NzUwMDQyLnBuZw==/315x250%23c/buFGXP.png",
-"src": "itch.io",
-"meta": "게임",
-"free": true,
-"pub": "2026-12-25",
-"seen": "2026-12-25",
-"score": 75,
-"ko": "클로드가 1분의 기한을 가지고 만든 작은 정원 디펜스 게임입니다."
-},
-{
-"id": "itch:https://qeshion2105.itch.io/fjord",
-"k": "게임",
-"t": "FJORD",
-"s": "Ski or snowboard above Icelandic fjords. Race the clock, carve through fresh powder or ride under the northern lights.",
-"u": "https://qeshion2105.itch.io/fjord",
-"img": "https://img.itch.zone/aW1nLzM0NzQzNzc5LnBuZw==/315x250%23c/uSzXhv.png",
-"src": "itch.io",
-"meta": "Action",
-"free": true,
-"pub": "2026-12-25",
-"seen": "2026-12-25",
-"score": 75,
-"ko": "아이슬란드 피요르드 위에서 스키나 스노보드를 즐겨보세요. 시계를 질주하고, 신선한 가루를 깎고, 북극광 아래서 달리세요."
 }
 ]

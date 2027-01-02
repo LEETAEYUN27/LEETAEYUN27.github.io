@@ -1,11 +1,835 @@
 [
 {
+"t": "페블러스·드래프타입, 연말 벤처투자 유치 잇따라",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14S25OOE41aDBCaU8zYU51TjdxSWpJS19oVlNRZW9ZaHJfenp6YktEdE1HY2JIRllmUmVPZ0E3Zi1wdlE2MkJ1UExDc1AzdkNvMms5cjJxem5ENlhJdjl0WFJJa3F2MkMt?oc=5",
+"src": "동행일보",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2027-01-02T11:07+09:00"
+},
+{
+"t": "지난해 암호화폐 벤처투자 40% 감소...투자사들, AI로 눈 돌려",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfRXFCa0JXYTFfczdjX1l5MW1uckRnUHF3cEJVTjdCOGhNblFuVnpwajBsZ1VGaWkxWVh0NlFyNU5sbEkwMjdvVGxjaXRNRFp6aHM1RFV5SzNYUDNLQ0diS2N2YlV3V2ExMkVCd0NMUWluU2s?oc=5",
+"src": "디지털투데이",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2027-01-02T11:04+09:00"
+},
+{
+"t": "[이번주생태계] 4.6조 프론티어AI 기업 선정‧기업성장정책실 신설",
+"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuNE5jWFVGd29ZdlczbG5VTk43em5LZWRhbmJKZG9OVFdBY3l6LWllMzdZVFRzekZINVE2S2JhS0hEMWxZYThJYzRCc2M2Z3pOSWt1cVJzZw?oc=5",
+"src": "스타트업레시피",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2027-01-02T11:00+09:00"
+},
+{
+"t": "곽노정 \"AI보다 빠른 변화\"…SK하이닉스 체질 전환",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DcDNUY2JsRlc4U3ZZU2RmNjZNQmQ3N0JtTVZvNXZtVlBnLUwwaU45WkVQRDdKMlhrZkZwSmVvejhfSXFzQ243bmVhM1VqdHFaVWNWTjJBbHJhMW5ZOGktbGR3Yw?oc=5",
+"src": "포쓰저널",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T10:47+09:00"
+},
+{
+"t": "Show GN: BeeHerd – AI 비서들끼리 대화하고, 위험한 건 제가 승인하는 협업 보드",
+"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56UDhWQ3NZU3BDUVQzaEJBdDRXdzJNSXRrb0tBVldfMVVobUphTUV1NENHdTVnUkNORmtvSnNQdnVUb3ZDYzhpUUtuUQ?oc=5",
+"src": "GeekNews",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T10:34+09:00"
+},
+{
+"t": "증권사 센터장 24명, 2027년 AI·반도체 전망 엇갈려",
+"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DRC1IZzlVMFd5eWctSHNuYTgtS1g2a1Y2MlppOWJaajNpM215M01VaWo3UWpQYUF0dGRLeFEtdURRZlBXTERLUkdDbw?oc=5",
+"src": "재경일보",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T10:14+09:00"
+},
+{
+"t": "반도체 수퍼사이클에도 ‘거안사위’ 꺼낸 곽노정 “AI보다 빠르게 변해야”",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSN3JsUUctVmROLWlGR1RHOWM0SV9TQ1g1VW5IU0o0RC03WTB1VUVsVFcxLWRiT1ppVFVyQUNRdW1Yc2RmVmF1R0xObFd3TFgxV2Q0bHlB?oc=5",
+"src": "중앙일보",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T10:07+09:00"
+},
+{
+"t": "결제·계약 전 ‘사람 승인’…카카오 AI에 멈춤선",
+"u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JaUFlSkFfQzVqRHdCbTBLU2RvZ3BkSGo5aFRhMjNNQVFaVFlFSlBRM3dPZ2NVeGMxOXlTeEZMN2hLbVV5V2NncU9n?oc=5",
+"src": "코인리더스",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2027-01-02T10:01+09:00"
+},
+{
+"t": "US startups raised a record $618.5bn in 2026, with AI taking 80% of the money",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVmF2czhhcVczU2xDWDVxd3JqOF9uLUdabmpYSEF1NFB1U0ZxYVJ3UkZEQmNTR1NnOE9wS0ZVUm5rR3dwSHc5YnBHOFVfQS12ODdnNVNOSFZ1VXRlVlRrYXEzSGlVdVRuMHlpS090eDJOWm44b0RaNGE0ekhPdlVVTGkyYTBDXzY2NDZKSERfTW1YSllNa011TjdHcW1lSktlTWFn?oc=5",
+"src": "Arageek",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2027-01-02T09:41+09:00"
+},
+{
+"t": "하남시, ‘AI비서 전화’ 지침 수도권 첫 마련",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1M0w4QUJCZDA1MGRYbHE3MEZMSWxqY0VQLWkySkNKb2xUZF9Kc0o2TDF6TnVVMUxmQXpISUNIelN2cXRWQzJPc1AyQ3h6bFlObmI0Ymx2cDJBSmc1bVJPb19oSkVxUTVv?oc=5",
+"src": "하남 Times",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T09:32+09:00"
+},
+{
+"t": "[신년기획 / 건설업 현주소②] 반도체·AI 인프라로 보폭 넓히는 건설사···주택 의존도 낮춘다",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GWFVtVnRVdzFfVENrbWNxbER6NmwxeTktRVM2UzRNRXQwZDJRQ1BaQ1FHN2ZuQy1DZVUyVjRVR2txbkdIM0pubmUyT0RpZ01hRjVLVG9tMldOZUxIU0F2UGhsU3BtWTh2RHc?oc=5",
+"src": "서울파이낸스",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T09:30+09:00"
+},
+{
+"t": "美 스타트업, 6185억달러 조달…AI에 80% 집중",
+"u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyZ0VndFNhaDVkTUpkQnJEeG5wT0tycDhhcEdvR1JIZTJPTHkyVzVDNGNONERCcjVFX2RfdGJQSktEUUU3VUd5VlprN1VBV1Nf0gFWQVVfeXFMTVNucE1tNEU1bXN0dEp0aS1zV1RWU1hlX25CTjRrZ2xqemd4bVN3V2oxX29QNFA1RUJYc1VGaXFIUk00QVJPWnNTMi1zLTdkY0NDUlk0Y1E?oc=5",
+"src": "토큰포스트",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2027-01-02T09:25+09:00"
+},
+{
+"t": "AI Companies Took 80% of Record $618.5 Billion in US Startup Funding",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54d2xEYWNLeVl2bkhaTTFyTGJqQTR0WXBMejI0eXVISHJ2Tll1eWQ0NlVySU9tZnZrOHU1SXlSZXpwbUZBZ09DSWhpT3JXQi00enA4Z0RaV3E?oc=5",
+"src": "TOKENPOST",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2027-01-02T09:23+09:00"
+},
+{
+"t": "[VC's Pick]연말에도 계속된 투자 행렬…2026 마지막 주인공은",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaXNpMzFGZjJUNDlpQlpuZE1LM3F2UWpjM2ltMm5ucmxiX2kyTVAxc2I0Tk1xb2pjTnFCZl84WUhncGtKQk9QaFNsazZEX0U1bWZwSThqajc4SGpDZ1FtaUhTSVVNVTN3WkRlV2NGYVhDcC16SVp2RGtIWU9mZDM4Tw?oc=5",
+"src": "이데일리",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2027-01-02T09:21+09:00"
+},
+{
+"t": "AI가 만든 기업, 기관들의 AI 에이전트 대리 전화 응대 전환 이미지",
+"u": "https://news.google.com/rss/articles/CBMisgZBVV95cUxPT0NsQkV3REREVklIZ0dIdXhQcUVnM3poeWNLOWswdTJDajk4OWlUTVJVRzdpazRhWVVvcm9SYlhNMmlwTU04ZXhFUUNEVDRLYzJOcjJKeEFQdHZ0LWwyYzJUX2Vkb1hIZTl4eE1uemVEeHpEMlZqTE8yU0hid2VuSm10NkNKTVRUUnk3OEVKMVJNVUkwSVVLa0h6dVBYQjJSOVF3S2JYdzhqcFZqdFhVS0NRQndiNVpYdlBUNWpTOUFEYzZvT3FXVWJKU0YtODZmZXdOaEJGTlhZVUdmdjg0TXJtbUdtZU1FTVVBVkpiLVJzRDdXNFp3eDVPSWQzLUpYYkdwT3hMbzlra1d6dzhWM2loT0hQYVNvWkVlYzcyN0U2T2pDS1FyOFpVUTVleVVJaFFPa3dtZzROVzNxUWlWb0wzZzhBYlVRVnVfOVJFRkZpZm9YZXZPdmhGU2I3ZnpTbG4tYUI3T2FFckZkeDdtVjg3MWNydTZ6Zl9BZjZLUEFXdWZQa2JfZUk1clBnYWN5NmplTkNxczg4Q2hLaEVQaTNlc0ZzeUZEZUJZR1RoWWtEaVoyUmZibHdad0dTQm5GVXdnVEpUNFQ5eWprX2xpSEFZUGNiNjRpUlhvb0dMMHZ0ek92ejlQWTBoWEo1bG9kUmdUbkdsR3lHUUFnd0ZXdWNpbW9ZZlZwLUpoRUJrS0p4RkY1aHZ0dkpiQkt4MlY5dGx1TlkxMmZlaFVTRGhOcjNVeDRZcnotNWtPelU4eXRGem9jUk1kTmlNR3cwS2YwWDBRcVlaQV80ZWM0WWF3QmRCTEhkd2xWSWhRYlRicEpoV1FudXl3OUFSVGIzQUVtb3JiWVMxZzJyR3Z2cmdpMkxzeVpXTFN1MWM3Y0RpMlRfVGZJSlQwUk10c3FnWmFKWkJkV3ZrTnpBN1VWcDdodUcxaGxyTXdlVXdHb1NBbDZDXzZUck9tb21lbTJ2N3NRU0hYYWd1cWtqXzhpVGhXOGlTc2l5RXJRX2dxNm9BMVhNNmJQdm1kM2QwNHoyVDFRRURvZHBtUDFxNGFrYXVGV3N0b1Q3TW41VzdKMWNXZWlrUQ?oc=5",
+"src": "전자신문",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T09:20+09:00"
+},
+{
+"t": "농축임수산업 6차산업인, 생성형AI·AI에이전트로 판로 연다",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zZjRmNmE3M29WN3d3QldMX1dtUDUwVFE2M3RVRVpDb0tCbnZYRUgtSmxxb2g3Ti1HMnJ6WmdIYklIQmJEVTVyZUQyQUNTeUJwMnUzZUljN3FyQ21LaHRpcGtReU5JZDFLUWw5dA?oc=5",
+"src": "파이낸스투데이",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2027-01-02T09:14+09:00"
+},
+{
+"t": "맞춤형 AI 반도체, 올해 GPU 출하량 첫 추월 전망…엔비디아 독주 흔들리나",
+"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMFZwbzRwUEdiME1kRl90alQ0RjVkU2U0R05HdWc0TnBnSDQwQnJ1WktTNUd3aDNaZzl6SHdfQlZuY1c4MnFOX0JobVVOYURCRWhUc0F6RkFiNU9Ib3ZQaW1kTnprQ0xfUzJEOXBDb000UUFVMXl6ODdyYkpZMVhpTw?oc=5",
+"src": "이데일리",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T09:13+09:00"
+},
+{
+"t": "마벨, AI 통신 반도체 성장 가속…데이터센터 매출 75% 급증",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42WWt2WDFkcXRHQzNDV0F4M3NkMThxNTlOOFVFNDdWdjB5cFBSd0JYd2taZjZDNkg3Z01VTGZ5ZXFoaVFndG9qMGhyVjRMMDNBUjRuY0RZXzluWktYdnlyd0llc0tkR2M?oc=5",
+"src": "제민일보",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T09:13+09:00"
+},
+{
+"t": "Google readjusts Antigravity's Gemini quotas for 2027",
+"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQajJQWU1TSW9CRXBwU0FhVVozQ2hDTk5JbEFzTkhvR0VNQ3kxMnY1X0lobjFacFNOYy1pQnNVUGxGMk1OY1pFd3RFMFlGek8weEM1RVl1LUQyVzJra19uQTM4ZGFZQ05lYjhoMHBzWGU3aE5xckhhVEtxbFpmOEFBOHhBa2tSRkxvN2xaR3BiQzBXYmhwdmc?oc=5",
+"src": "Brief IA",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2027-01-02T09:04+09:00"
+},
+{
+"t": "AI 투자에 반도체 ‘맑음’, 기계·철강 등은 ‘흐림’",
+"u": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9lRzhnSnpHUGM5b2ZKbTZncHNkLVh6aG1BcEdvQ2dtWHVQMmt6UVdQc0ZFUDl1MGlLaVlPT0NkSUVGNUVt?oc=5",
+"src": "산업일보",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T09:02+09:00"
+},
+{
+"t": "말 못 할 고민까지 털어놨는데…AI는 법적 비밀 보장해줄까",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01aTVBeHRqUHNUT0tBVmtabDJoUGNzcUdUdUlJc3czXzJiYWJERjJYX2hvVWwwaFF4THA3X3ZPR1I5Rm1pYmlZVktiVkxzLV8zYTh4M082T1Q0LUNmTTlxaUFSUjhfNjBBQjNOeXVzQXhMTWV6TTlKUdIBeEFVX3lxTE01aTVBeHRqUHNUT0tBVmtabDJoUGNzcUdUdUlJc3czXzJiYWJERjJYX2hvVWwwaFF4THA3X3ZPR1I5Rm1pYmlZVktiVkxzLV8zYTh4M082T1Q0LUNmTTlxaUFSUjhfNjBBQjNOeXVzQXhMTWV6TTlKUQ?oc=5",
+"src": "뉴시스",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2027-01-02T09:00+09:00"
+},
+{
+"t": "‘왕의 귀환’ 젠슨 황, CES 무대 오른다…AI 반도체 패권 경쟁 더 뜨거워진다 [CES 2027]",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oazlMVzlwOXdZNlVxV21PZHk3UWlBdzZLRFhWekgzaVNlNXNoY3RHYm5uT0FPRUpqd1lEMnFoWi1BVHBIV1JrcWR4UHU0Tl9nUXhaQ0hB?oc=5",
+"src": "헤럴드경제",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T09:00+09:00"
+},
+{
+"t": "[4만달러 시대②]반도체 다음 단계로…미래 먹거리 키워야",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PbW02WWZkZXlqWVZxc0ZOOHo2SmNhRGJRUG1STDVmd1BSdmZXeGMzM2RyN2VqWUctRXI0X3R1OXlZbHlJWnY4Qk8tclczNTJjMGdsVXMyTGFxWUNjZDFFM0FVYU9XQQ?oc=5",
+"src": "PRESS9",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T09:00+09:00"
+},
+{
+"t": "AI에이전트 하루는 인간의 1년…AI, 사람 배제할 것",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93MmpVR0lPM0phVW1DNWRVSmM1Y2ZkdjRJckphQUV4WWEwaW5lM3pEek9YSE1LcHd6eG56ZFFQUmN4ZkhydVBzVS15N0NrTHg3RDBr0gFYQVVfeXFMUE1QcGdxS0dwLW1KRTgwSnkyVVFSY2hhdUtQbEFUS0VXblBYYXJpaG9ycVM2LWZyM1dnT3RGZlpHTXkycEJzY0toYXBZUEZGdm5pa2ozTGJWRw?oc=5",
+"src": "SBS Biz",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T08:59+09:00"
+},
+{
+"t": "마이크로소프트, 자체 AI 반도체 마이아300 올해 대규모 배치…엔비디아 의존도 낮춘다",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QYk40T2VRcEVrUnhjMVBGUk1LWGJEVkxVMmF0WmpTVW1ZUmpkZ29DNWtqSEZmOW9WOVBpYjVHZ2s4M21lWm1CaF8tRzR1S1ZCRzBnR0lSTmpCR0NNYnJlYU5xcWxtWWs?oc=5",
+"src": "제민일보",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T08:55+09:00"
+},
+{
+"t": "브레인크루, 25억 원 시리즈A 유치…폐쇄망 AI로 금융사 3곳 확보",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kQXZ1NGdjeUhxZFJERmUyaWlya2x5bl8tUXh2dDJvd2h3b3F3VmhBNGRKMHdSMkdDc3doTVliY3NYaXlyemFWd3VObmxoSTVfZ2RkRTFEdjRBMFBSMGlpYnhNVnA?oc=5",
+"src": "위런치",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2027-01-02T08:52+09:00"
+},
+{
+"t": "美 리버 AI, 4명·60일 학습…2.66조 매개변수 AI 무료 공개",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4Y252aWhfZFljVF9fVGxLbUNEWWFpUG53dEwtcU1ib2dHMkFYR3psWDA4bkhYeWVGeFdKSnFyVmdCVkU1R0FPMWFoemUwekVOSWNYQllTR1Z4YzBKdGhYX1Z3Z3A?oc=5",
+"src": "위런치",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2027-01-02T08:52+09:00"
+},
+{
+"t": "“AI로 취약점 발견 쉬워져…보안시장 승부처는 '조치·복구'”",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0OTY5QnZlb2lxWGswZ1N6V2h2Zk5qUW9ZcmJkQUJTMWJ0dWlMS0VqYlNsbUF0TXNYTUV6TkllY3JpMS1qODlVbEd1dHNKUQ?oc=5",
+"src": "전자신문",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T08:50+09:00"
+},
+{
+"t": "플리토가 인공지능(AI) 에이전트 성능 검증 리더보드를 공개했다. 플리토",
+"u": "https://news.google.com/rss/articles/CBMi1gZBVV95cUxPY1M2b0wweW1JdENJNVZLLW04MVFhS0lYdlZOTHFUVFRTUE9pbGxrWXZublM3bXpJNXBrZXlMRUdYMFlmZkhQckZZUjdMdEVNRC1za1JFV2dlZHZKTnJIUTBjYko1ZlJIRnlwSlNGaE8zcWxhbnB2MUdZblhJTUhxQUtlVmQ3c0k5ejlianlxTkdjQnFnNGV0QTFlRlZNLVIwMWwzNzU3MmdZdEVZam04MnpLa3ZNc2dOam9LQ3VRSVJuSkFoVVZpYVZnTlI2MTNyLXd5SUlmU2JFVE5ELWZZQlRrbkNPUV9sYjZGS2VJUUl5LVdNSTg3Nms2aTYwUVhhaTBRbmpLLVV2dUw2aWlqeG1MbnNyeXdjMkRfRVVyUDk4RWlBd25VVS02OHpfN0R6SXotcXhkVFNFekIzVVQ5dnpTb3h5VlNPOTJXNHlUdzFmZW9sdzdfN2xhd2dSRTcxZEt0U2szSlgwM21ZM01pQnJrT1hWODNBQ2FXeHFLaGFyVXpYcEVIVEUxX0V4TXRYaklUcTNLcGlmNVRndlFQZzF2ZGw1a09wN3FiYzZXV21rX1pfcEtxcGRyemJMTmtfdFc2LTdRZnpiLW1vZi12VG9CN21vd3lrX3M5RUppbHpUdV9jRGdNMzNXbnpfZVJSUHZPQjluS2J1RFk2TDhUV1hlMThWRWJyX0ZhWExWUUpLc2NGQkl2THVaeGdPZTRaQ1B1R1VHTFl1cWM4dzJDR2RHZjRpTmFIRmp1M01yQkdVU2ZEZUlIclJjTzR0QmdVQ3dSQk5ZbXJRMWZFOG1Td0RvOFZ4RktvWnpRbnFfdVlDYlZtcWdQOGVDYXNZWXM4MC1tV0p2cE1qMDVZaE1rVEJGTU1wd1E3a1ZJSENTNzBnbFdHVHZJVXMyZVJZcnJqdUZZYndEbnNkZDdIeGF1STJKWlcySThkbU1nU19xelhhMWFIQk45QUNDNWZ5aWRhSmpES3JRdWFpc1l6dkN0RlhqemVIdnlEV1g3NW14djgyWkZIM1paazBEbmh5NmRQX1Q0N0hBT2o1bXBndnkyQ1dnRFEyWEkwZ0ladW5HX1phem54WnMzVTRQbWhKTDY1aUpSYmhSQ1BWaE5BUWllaG9kUGM0Zw?oc=5",
+"src": "전자신문",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T08:47+09:00"
+},
+{
+"t": "중국차 막고 AI 칩 조이는 미국…中 “보복 조치 발표",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XdXdQdWkyMG8wUVExelRhbG5FLTdQcVdSZmJWbElyUlNXSm5ucGp1U19TaWZjQUpLWlEzNVNYYmpXLVROb3ZzS3VESG84T00ydHpjWVpMUjhGbEF4UW5PN2lfUHdobXNwR0NEb1hmVVJRMEM3aUY4?oc=5",
+"src": "AMEET MEDIA",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T08:46+09:00"
+},
+{
+"t": "AMD, 차세대 MI450 앞세워 AI 반도체 시장 공략…오픈AI 협력 주목",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Bc0J6YzZmQ2dtSXJTNmxTSVpKUWRfTV85UlljM1pES25jb3pEbFZLNU9jajc5YnNBRTJqZS1UVTNLOVlfd1dQdWVib3FndlgtNTNCeTJ2Wlg2UGtuR3k1SjN1WElfMDg?oc=5",
+"src": "제민일보",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T08:41+09:00"
+},
+{
+"t": "中, AI 자율 해킹 통제 의무화 추진…위반 시 AI 폐기까지",
+"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lc04xcEZYLXczaENpZmczTFlhd2YwanJzejR0elR2Vml3dHZHUDY0VmpVb0xGVHlYZXpsWDlfWEhYVzhzUFhyN2h3Y1EwQQ?oc=5",
+"src": "전자신문",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2027-01-02T08:38+09:00"
+},
+{
+"t": "`탄핵 철회 vs 헌재 승복` AI에 물은 김민석…주진우 `논리 없는 민주당 현주소`",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RU2lnN3lMRVQwWmFDdVVfT0ZoWks0ZHBoamN1aWVCd3hkWFB5LS1NNVZ4Wm5MYUJCOU5ZQnF6SG9QSGtWdFVaLVByUWl4VmRNamNSQWR0VVc3OG90MnVtWFBB?oc=5",
+"src": "매일신문",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2027-01-02T08:38+09:00"
+},
+{
+"t": "LG전자, CES서 자동차 AI '온스파이어' 공개...엔비디아·퀄컴·구글과 협력",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CX3ZwZVU4OVdFaDV1QTF1OUNLSVpqc1JVWmVHbExmbGRqWTlRUG9lR0JvckluUUpTdlFlZjVJc180Y0UzS3BDbURadmRSNzJVSFdzVno4NnVTMV9tMi13VlIxVmlKZWkyYkE?oc=5",
+"src": "AI타임스",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T08:35+09:00"
+},
+{
+"t": "Google Gemini could soon send up to 10 files straight over Quick Share",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLXozOEJiZHJ1Z0M1WFY3aVltc3NCM2hZU0c5LV9zVE1Ma081SFRMQm5pdTdsYVZUVU52bVVQbTc5ZEVGaWdfZG9NZlBQeXJIWlV6Uk9OeGhNaWZBS3FTenlsRFZ5My1KQXlZaUlEaVQ1MXlhaEk5MV9MdkMycEdFU19qVWpyWjVTS2Frc1hKNWxDTURlZG9mek1uZUZTQQ?oc=5",
+"src": "Chrome Unboxed",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2027-01-02T08:28+09:00"
+},
+{
+"t": "Samsung, Google, Gentle Monster AI Glasses: One Month In — Hands-Free, but External App Integration Remains a Challenge",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DNDR6d2x3NFFwVUs5WXhhQ3kxRDlfclFrdXo5NHU4VUI0cEtHcHEweERaaHcxeXRCaG9MaklOdkJqSmlWUHNiclkwZkpLWGI3eGU3M1hNV1RFUXpzYzRaZDF0UF9jSW4zcmhtbWktVTU1Ni15MXc?oc=5",
+"src": "BigGo Finance",
+"g": "해외",
+"q": "generative AI launch",
+"at": "2027-01-02T08:25+09:00"
+},
+{
+"t": "Gemini CLI Install: 12 Steps, 60 Min on v0.74.1",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRk5zSVF2LWJ3ZGVSUl9vWXZEems0Sy1ZWUhWeGZGOVNsd3YyYTk1eWtJQnhFNy1saWlKTGwweTVCUjJKeFFuOVdWZl9Hd1c2bGNyVDNXVnpkN2Y2dGVJeWtfaHpjTlFGeHZMMTRnTkZ6bTlCOENCejE1Y3lzenlpdFNrVQ?oc=5",
+"src": "shattered.io",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2027-01-02T08:25+09:00"
+},
+{
+"t": "[윤성임 AI에이전트] 카카오 '프로젝트 단골' AI 교육…동네 가게 매출 3.7배가 말하는 것",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01UDVKY19wWlhleG9hdUZ6NEtNMFMwTmNoOVZRc1BWVDVoMXRZVFJhWFJKWkJXT29URUEzRG4tc3I3aGpJZEdGYTRvOGU1c3lJcExfcGI1TEdOV0N2ajRkam9rNF94aVE?oc=5",
+"src": "파이낸스투데이",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T08:24+09:00"
+},
+{
+"t": "“송금·결제는 AI가, 최종 승인은 소비자가”···금융위, 금융거래 대행 실증 나선다",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYcU15c09Va25GYzNJR2NXbHNaa281VkQ4VE9SMzN0OENSX2NxM28ydF80YTduaHhwa1VJNUs0T0l1WWRUVG5wR3FXaGpLNnBsTU9DTWxoYnpTbi1GMzJ3ejZQV0xyVDZxekxZNDJZWnZVd9IBdkFVX3lxTE1NQmk3U1l6ZWdPZDRwRVljdGRSRlctd01ka0kxVDRNSUZMYy1rYlBwYm52anNwNWR5dGIyRC12djJoYnU0MkFPZVNOMHotaFRZLWRPQ21qSDM2MW1TUlByd0ZOWUUxeGJ2a3ZuZm5NWXN5cnZfYWc?oc=5",
+"src": "시사저널e",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T08:20+09:00"
+},
+{
+"t": "신중한 GPT·열혈 제미나이…AI 9종에도 ‘성격’ 있었다",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiX3JqSnBFbWJaN2RGZlhFMmVUajRGWDg0TGJxelRVNVJzRmNYUlh1RW03Qk5lbW10QUhPdVBRQlJlVF9rMEUzalpfTmJKNks1dlZrNDEwelJRdw?oc=5",
+"src": "경북매일",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2027-01-02T08:18+09:00"
+},
+{
+"t": "브로드컴, 구글 AI 반도체 증산에 성장 기대감…올해 AI 매출 1,250억 달러 전망",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVV0dvRDd2RU9ZSWt4ZzVMOE9JaTdJYm00SExrY21RMXczSFVmMHhmTUM5a1NjbUhaZ0NqcjljM1J5ajRXTE5oUDRRSVJYTm1PUHQ0OWdzWlRHVDlHc0dveFhHaVpPcEU?oc=5",
+"src": "제민일보",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T08:17+09:00"
+},
+{
+"t": "Android Circuit: Galaxy S27 Ultra Leaks, Firefox Browser’s Success, Google Removes Gemini AI Features",
+"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON09Dai1NTFhwLXpCX0FDVTAtMm9lRVhlSF9jSEY5TkxDNzExSGhtMzhVU3licnpwSE1BQnQ1U0oxZzd2SFhqX2VYcDQ4YjVpX0NXc3hpZjdOc0JHY2w4TWM2SEgwWTFWVDY0NzNBU09UZ0tHT1g3b1k2Y1RxYmFsZW0xYVI0bVVQeU5zaC1ZUXJESEFGOE1oTkJWYnp4SU9yY1NGd2ZJYjRQU3BCNVlEYVR0ZWZxaV9waTZRaklHZVVaa1VxbUhNYlg0VU85VnVQcEZRZGV6ODJRQQ?oc=5",
+"src": "Forbes",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2027-01-02T08:15+09:00"
+},
+{
+"t": "Google Antigravity kicks off 2027 with Gemini quota reset",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zN1c2V3p6LUMtWmRLZ21zekc4NGlqRFhsMlVLQXYwcFNqOGpnR0lYbXZpSGJ1TGVhZlk4amt6Sk1leWREVE9ucFc4LVN1b0Q0bmR2NURoU2pDeU5UZS1XWGxhbno5cWE1Z2x4Yl9Xd2ViX1hyMjlYYi13?oc=5",
+"src": "9to5Google",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2027-01-02T08:13+09:00"
+},
+{
+"t": "Google Antigravity kicks of 2027 with Gemini quota reset",
+"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONXVDV3dJOUV1NkgwOTlGWmlLeFEyUDRHTnl6dGFZVjhUamVGMy1HMFR5eXJVYXpjY2d3eERXQXZEdmFQb0FYZHhIWE14Y1pSUlNDcS1TWmhEenBpWF85TkR4cDlqZnVpTzBUUmZvMnVfeHA2NWI1Tk9qYldPN3NlSS1qdS1GQUM2bnhLUG9RakN6WTFp?oc=5",
+"src": "9to5Google",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2027-01-02T08:13+09:00"
+},
+{
+"t": "메타 AI 리서치, 에이전트 보안 해법 '수학적 증명' 제시",
+"u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jTndBaXM3YlRET3g2aGF2cGIxNG5JMnhvYlVTT1RLTU9GanJrTXFUb3ZieVhKVFdsZUtfM3gyangwYWdlUVU3cTc3REQ?oc=5",
+"src": "한국AI부동산신문",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T08:12+09:00"
+},
+{
+"t": "함평군, 직원 AI 활용 챌린지로 업무 혁신 사례 발굴",
+"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YaEpDZHcwMmFXb0k1SHhqWGt5Wl9DRndMTWlmU3pXV01jc3FUMDhSdkpYQjBfN0RYNWdYeF9naFVCa1RwbGJZVWVzVWFFMmM?oc=5",
+"src": "조이뉴스24",
+"g": "국내",
+"q": "인공지능 활용 사례",
+"at": "2027-01-02T08:06+09:00"
+},
+{
+"t": "뉴욕주, 프런티어 AI 안전법 전면 시행…중대 안전 사고 72시간 보고",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qZEx2YzJrNVhXcVpEcFVMQ2t5SEJuLU1MRUhaZGxLZENMR1VqRG5EUWk4ZVBCc3FaZnlaMlVVcFo2TjlRWDZvSmp0YTlmQ1FieVRiVThqS0JmWEthdUpHVnZhTG4?oc=5",
+"src": "위런치",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2027-01-02T08:05+09:00"
+},
+{
+"t": "미국, 2026년 신규 유니콘 183곳…AI 기업 주도 비상장 투자 열기",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vUTZXbm9RSW5oYmxPUnhkeW9iOFZnU0FCOTA3RC10S0pKWDdkMXFUQnpvUWJQMWJscjlacTQ3SXplNlkwX1pjU3BFVlZEcnh0MWhjSHdmVjhFaDZWSjR4MkYwLXU?oc=5",
+"src": "위런치",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2027-01-02T08:04+09:00"
+},
+{
+"t": "[DailyRecipe] 더 벌고 덜 뽑았다…2,104조 중소기업의 역설",
+"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kaUpMV1ZTUTJjYkxrS3BWQnpkM2s0bENsR01PdHU4VUVfeldzc0c3dkk5UFlvSnVPMGkycVdQZ0FrV3IzdWhXZmlkajB1dmk2RUUyU3A4LTZkLWZUbmlmRmp2cFZNZnRFV1UwdjNKaw?oc=5",
+"src": "스타트업레시피",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2027-01-02T08:00+09:00"
+},
+{
+"t": "[사이언스영상] 역대급 속도로 발전한 AI, 2026년 총정리",
+"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSZ1hpaE9xSVNOb0o4YUVsNGc1bjdvM3d6Vl80MXVhS1dzYjNrUjR0YU9zLW1RWk14NU5GallfNjAyb2VmRmFtakhwV0phc2pnRzRYdw?oc=5",
+"src": "DongA Science",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T08:00+09:00"
+},
+{
+"t": "Toymaker: Threads of Joy Launches With 1910s Toy Shop",
+"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FaW5lQ2lkN2xvNmNiU3R6WUxZOGpEbm1aNmdKaXEycjZEU2U1TWVwQ3BJeDFNeXZjT2haOVRSOGRKQnBvb0pFdk42MTNRNXhfYXpIajNJOXpIVXZIcDR0YkFISlZkRXZSSFJZNkZ5Rnkwc2lVVXBTNw?oc=5",
+"src": "TechnoSports Media Group",
+"g": "해외",
+"q": "generative AI launch",
+"at": "2027-01-02T07:55+09:00"
+},
+{
+"t": "경기도의회사무처 부서장, 생성형 AI 업무 활용 직접 실습 > 뉴스",
+"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIY05ZWURaeC1scFg1WHF2XzI4RUgwelJYRWFFZU95TzhKRkNSc3J0N05qdVBOT3dtbGoyWnRadk5tejJibGE1LW9NSQ?oc=5",
+"src": "더코리아",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2027-01-02T07:53+09:00"
+},
+{
+"t": "인간과 '디지털 직원' 함께 일한다…美 AI 기업의 성장 공식",
+"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByeDNzTjVTYmpVb3VSWVNDQzQySTNMVTlEdnhhbEtxckVaemdGR2NlWEpxRVh6OFFOMGJtM3VPa3FpVkNJanFPajVwMV9CTmhLZ0E5ZklCNkZfOXdTQjF2TzBJZnlWSnE4ZS1aOdIBckFVX3lxTE9ZdnlsNlM1OVdzejJ3alJsNVNVVGVFRlh6RWl1MjhDZWdVQVQ5R0wxSndNVnlUNlA1S3JRSEh6TnRwaVZBOWRRTGZ3QTB0Wkc4cGo1RVZwQ3ZWOU1OTzJId3JvOV83VTMxUmlMX1lSX1Jodw?oc=5",
+"src": "머니투데이",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T07:45+09:00"
+},
+{
+"t": "\"올해는 시험관 한번에\"…AI활용하는 '이 의사'[새해엔 부모로②]",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53VFVBMHBoRnc0Qm1NZjFvWnk1UTEzanJBVHdWUUxYNTJmOVJOS25Wb2pPRXBoRXJBd3NMcktXUmJYd2dMZXMxNUZUYVplOFpnQml4cnZNSGduenRHZXRWNtIBeEFVX3lxTE5KZ3JNWlNoVVZ0UzhzZzc1RnNJYkh0TjBmVUVBWmZ6Z0N0ZzNNSTZuMU5xOG04WWlET181U09HT0xzOElTNEhoSW94bktfOEE5V01MRVE1QTJXRElLd3psVEIyZXh4Q19nRkhNRmZxbFg2WF9pU2JZVA?oc=5",
+"src": "뉴시스",
+"g": "국내",
+"q": "인공지능 활용 사례",
+"at": "2027-01-02T07:30+09:00"
+},
+{
+"t": "US startups raised a record $618.5B in 2026, and AI took 80% of it",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdDRxaWw5d29hREVTekJwdTNHTEtxS0xRLW9NMFVpcmhPcnh4eWs4OHE4cVpBRlNzX2xWOUtlYkR6ZU5JOGRXLV9kaXh5ZXhIWVBHOVRiLWdITjJnYUZoX3RZWk9mVGlKb041RGRCX3FNUUZITzZ5S0V3Z0NjRUZNNFpEVk4wT0U3bDRkN20zYzd1elE?oc=5",
+"src": "The Next Web",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2027-01-02T07:30+09:00"
+},
+{
+"t": "당근이 사업자의 가게 운영을 돕는 AI 에이전트 '두리' 애플리케이션을 출시했다. 현재는 사전 예약을 받는 단계로 일부 사업자를 대상으로 순차 오픈할 계획이다. /사진=구글플레이 갈무리",
+"u": "https://news.google.com/rss/articles/CBMipAxBVV95cUxPOHJlYXF3aFpKWWQ1c0JoNkxKVGN6ZGdpTFQzbnc3T2loRVNyMVdKd19PcWV1WVl0bUM5TmpKcEFieFk0NzNwYmVTNzRMOWVRbGhvYjRIUDVYX2pOS1VRWVZ3NXRZV2xaV01HWlFfbEw2OWI0WFBENlZuUVo3RXl1dGJHSGc4OFdTVm5XdXhCSzJUMXFXUkN2eWlYVmlpRHp2QUllcVlBc1BRTTd6QmhNdXZLWHpvODRiZzFqYTd6Wmpia1lSaFYydXNDTW5fUE0wdDFxM1MzckFYNkhLY2FVWjJRMy1Pa2ladERqU0dQVGNRd1ZRbFVoUExvMGVfNUNYYV9MX1psbEhkeGRhVUhZZUFHbGxTNGk1S2tSS1NlUlNseWZFWjlMQ1JieXItWjRhbFQzbE0wOU95SFp2VElhVVdlMzRNRkZWbVF1X3JOOHBTc0Z2dGQ0NG9nOVZDaWJsV05DTDRVdVN3SFctWGQzWXVENkpqUWdvWm9iZUlwR2RmZ3ZtaG5fd25YaVpYOGlMVEx5U2ZHX1ZRMEVBOGtIVnhncUM0bE53akJxZU13Z1NEZjE0YWgyRVdwVjVvLUVzanFvdDVDOC0zVlNuVTRKWWZvTlNXcWdoSU14a21oSW5SMEpyTW5rbkR0UWFHeERhYXBpQV9WaXg4X0Z1N0RjazB1aEpRWVZKdGg1X0tjYl95cUxHT0txR29QamRwNDJFck41a0dkZFhRNzBxX1NYREZESkVtRVpyWS16VGRwemxBTUtkb2FyVFlFOWV2X3c2OFJib3gzWHJjcmUzZUpwakNTR3JaQzA5SzF3STFUVHVNRGpKTjI5NlR5VndLSUc0eGNRakhDUnZmdUV0bVl4Rm5lazIwNFZYYUxyeU1TekdJRFRfWEU0NTQyekZxNkk1X3dvcVVJelZ0SVRUUVBVUU9TaGRqeHNWQTc3dnhWQTVQNTQyUG53SUluZ3NsT1h0T2hvdi1JS01tb0djbzkxOWlwOGFjZ0FUTzRDeHZ3VFF1bTB4a3BIOGF0WEFMSTlReF9OUXBaNUFGWHhMZnIyRlFlMEtIeUhoN3lzcGltT2pRRTJoXzhkMDBtTllsaHJBS2dRbDlPWkxUQ1JMN0oybUR3cXFRSWNUd0JRZEZxbWF2aGY0Mnd3TDFqdERmTHg2a0UxQnp4LVMxRTdDOG0yeXdMTDZlTnRveGxPRmdFcmQ0N2Jia0hVSU9IY3VTczRjNVdLWWdnQ2UwbjBIdkYzcWtSNjNOWl9pMlhtckVqelBaOHNvN09Jb3NrcHNkVU1fUEhCaUdMbnZaM3FIaWY0bEtUU2FVOGpoQmxWcVkwYjJ5MEtZSkpxMU5wcFY4Q0xoLWlPQXhpMkE4bS1BdHNpbGdMQXlRS294TVlVU1VHTm93MlhGVEpXTlFyYlhBaHJtY29NYmdDS3dqcGNiSjJKX1ZLNS1TcW1NMmYwTVl4TkpTRXpndUdHMDhIbE94NXRZcmhjQ3pjZ3hUUzczTS1xVF9Rc2NDWTN4RVUyeEFObVhzVEJWb0V0UkliLV9iZU1OMWtfQXZkZWpFY18wNHBlLXo1SnpJeDFNU2gwRmJ6alA3MG94MlVTSGFLMTRWVENFUkhnRjJwc29hYlFjbVhCRWRrUndNQUZMTWE4ZVpEOExKMWcxc1hzaDd0YVJSQ1JLUUFSaF92N29SMGNlaGlCZVlzd1hBN1B0Ung0SktYMGtEYkhyMXFnN0ZzalFxeXo4aGxlczY3Z3lSa0YwQTU4UzZvQWdmWnR0Yk10TjY2dm41a2JPcDJhalJNaXpWbzRiUVg2T0daU19xLXFMbnVodElKVXRtM20wOUhwbHBnS0J5MDBuY2JLTmd2M1VsOWp4cUN6NDAwaWxEUWptWWtRY2RzWTAtRW5HQmRHMUt2OGFEdDltUy01eVVmMlpITG9EekllakpvY0J3akt3NjR6YWJlaHVjT0JXU1JtLXZLRlNRZUhNcWllQmlKMDFJZ0tTbnFUY3FoWEdOYkFaTW1VeFdBWlJLSy1MQ1VXYmFxaFpkaTliSTdveXlJbGZLemVCbFhhVFBHaXM0cjIzQktVa3VKUXA?oc=5",
+"src": "전자신문",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T07:23+09:00"
+},
+{
+"t": "중소벤처기업부, 비수도권 창업도시 10곳 확대…이전 기업 평균 5억 지원",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zYkxmanhKM2hrVFQwcUdRMjdTNDhSaUZfMl9zMXhZQ2dHUXlCdHFybFBNVlVMVU5nSC1HME9kZzdzeEZGOHpFOFY4aFF4NENPYnV0ME1VOWt3NDg3YUhSTGNFS1g?oc=5",
+"src": "위런치",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2027-01-02T07:21+09:00"
+},
+{
+"t": "[인생2막, 실버 블루오션-②이통3사 ‘AI돌봄’] IT로 시니어 일상 파고든다",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45ZjBpZF9Jc1JrcDNYR1Q3cnF6c19xd1lKUHNfeVhFRmk1YzBZdDRDUjM4QjkwaElsM3F4X3BEVlQ2QXV4THY3RGpKRGVIWEE5VVhQZEg1bllvcXYzX095ZmFmWU9Vd2FDRWplT2xlS0k?oc=5",
+"src": "신아일보",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2027-01-02T07:15+09:00"
+},
+{
+"t": "[테크2027] 일상에서 공장까지…AI가 바꾸는 대한민국",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfS0NqajRvdmZpNkdPRzk3VWJtUXNYdVVJRDZBVG9hQUhyMVpSTmF0RG05VjA0Y1ZvNFVVT2xFMVVkczUzYUdDdVRNY1RjdmU1YllGUFU5dzFrY1JXdVhiM0hWbEVIMy11akdwRDRHbG7SAXRBVV95cUxOcG9BU0E5UklhZTZIOGZOYnJfbzZneHh1VjRIMzd1ZlNTV1pPb1F2MjNIYW9UYjdUeWhQM0FzVlYyN1BkYmIxZEg4eG5NS2FENms1VW5sZm1VemwwUVBvcmk1ME0wbTladEZ5NHBpMXk2TUNOWQ?oc=5",
+"src": "IT조선",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2027-01-02T07:00+09:00"
+},
+{
+"t": "“4000만원으로 SUV 사려면?”…AI에 견적 물어보니",
+"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wb191UGRWcV84cThINXp4aHE0MFlGVEJRTjhBWGRWMUg2ZG1ONlhfZTEzczdaUGZtbGg3a1lLTVhWZTlwNUYxeDhXdmF2LUsxS3fSAVNBVV95cUxPYWw2Qzg1RkhIcWYzOTZKWW45eTVZVFoxZEZQUTZPczZiZHkyMnNWZXMwNFBrMmRkYmdqRlllT1VNOGFtcHNJa2dWeGFHcHVzaFlPNA?oc=5",
+"src": "서울경제",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2027-01-02T07:00+09:00"
+},
+{
+"t": "무료 포스트그레스 DB, 서비스 중단 막는 출시 전 5대 점검 전략",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14YlBMZENUWkZaamlteG9heU9sUEp0RVIzN1RKSkVoaE05NHF6cDlQN3JyS0tMQmpoWkQ4ekpYMFBHWXFYVDcyMVEzanhZMTlmY1VTT1A5eG1FUEFfRUMwMjVlSmcxSVg0bXc?oc=5",
+"src": "지티티코리아",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2027-01-02T07:00+09:00"
+},
+{
+"t": "네이버·엔비디아가 주목한 ‘촉각장갑’···오픈그래프랩스, 설립 1년 차에 투자 잇따라",
+"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tdVprZExVb0sxa0FIM2ZLeVNaYXg5cHV3enVwcERjbFNKVXI5eENBTEhCZG4tdkdYNDRVSC1jVWhRdzUtYXJoemdRVGUzOWNwVGtkV3Z5V3l2aDZzbGE3WmFXZHZIWHdtWlp5OXZyR3JCd9IBdkFVX3lxTE5oTWh4NXRGU1ZGYVdxTnJjcTEtXzUyU3NZWGRmTHBFZEYycC1XaEhKUFJRZWtuS3NvZmVEYkUtTlNNSXh6MWdWZ1hrNXBTYkRHYUlmZmh3QlF1T3kxQ0hhY19pUndTX2VrNW1EaXBVekpLZVIxVmc?oc=5",
+"src": "시사저널e",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2027-01-02T07:00+09:00"
+},
+{
+"t": "AI 에이전트가 해킹하는 시대, 기업은 무엇을 준비해야 하는가 [린 AI 리포트]",
+"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwbXRUOXYwdXpSanpGT2Njb3hPaEo0LXlMZ0dTQ05oWG1vSmdENHdDVzNNZ0pzaFNVY3VocE5Cb2dTWTZNekxuM2d2bE52WWV3cVVncA?oc=5",
+"src": "매일경제",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T07:00+09:00"
+},
+{
+"t": "\"인류가 지능을 남길 리 없다\"…반도체 고점론에 반기 든 사장님 [이광식의 칩코노미]",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82RmRSMGtzZ3E5ZFN5WHdlRTdzMGxlbXpsMjhvV0xLc2lVdTJGelFlclpqcWZMWXRBZkphY3dCRElyaUpKNGRLQjBoZ0xDdWp2MjBnaVBzUmNFdw?oc=5",
+"src": "한국경제",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T07:00+09:00"
+},
+{
+"t": "AI가 일할수록 폰·노트북값 뛴다…현실이 된 ‘칩플레이션’ [트랜D]",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzaDBMN3NvaVVuajJFNHl1QTYwOUwzeWtPRjVnMVQzZUM4V3BMMUg1dGRnNTRuTXhQZkxPazB1eFNobG9qTFpLM0NvMzVxWXBlWDJIX0x3?oc=5",
+"src": "중앙일보",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T07:00+09:00"
+},
+{
+"t": "美가 빗장 걸수록 웃는 화웨이…그런데 웃지 못할 이유가",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5M1VkbDRXSFVwNmNwZWFxcFA1c1JIZzhOUmJMY25WVi1IZlpmUm9tcE11VjQ0M180NERZTkZHMHhCYm5pWjhoekVpemFDOVlmWVZJUXNB?oc=5",
+"src": "헤럴드경제",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T07:00+09:00"
+},
+{
+"t": "Google Gemini could soon let you chat offline using a 2.6GB Gemma 4 model",
+"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTWZQclFUNjVrYlZjTW9KekF0VG04YktGWUE3T0oxay1aTWh2RWphOG1xbHFuYjVHZEF5dFVjc0d3bERvMU1qZjRDVG1JVlFaUDV1ZUFFZmcyVU9YOU9iNjZLdGpCNmwzaU82YURlN0xqcWpIUFA2QVlvMlplNWhxR0dwb3lZTlJjdC1FSjZnaWd3S0EwZEswVGxYRGkxYzdsQ3c?oc=5",
+"src": "Chrome Unboxed",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2027-01-02T06:58+09:00"
+},
+{
+"t": "[2026년 하반기 혁신상품 대상]“AI 에이전트·제로트러스트·피지컬AI”…현장에서 증명하는 실행의 시대",
+"u": "https://news.google.com/rss/articles/CBMiughBVV95cUxOZFBQVlBOSUxCWTAzNTJtV0hmcEtSUVlKS0IzZXU0T2l2cnZlX09RZklPVGpiTEhHQUpWa01pNm5kY1RuV3ZGd1pJZXB5djU0RGhnazVucnJlcVF0b3NTWlpsSWd4NTMzYUpEaDM4TzZKdHI2Y1kxWmM0aUUzMVVIVUlWOXpVVmhIU2pyRFhuYXZaX2ZUVld4X1Z2dUVaX3J6aVJla0d2RDhZSWptdzJMYmVMeEtfYkJXLUVrRXY3UnVFR0h6OS1jMlRZdDY4OFZsalhqQ0hRZldPX3N5NGctbEFjUTd4dk1xbTQzd1pMdmlVdTVVVjFfUl9VMmtBZGlJbWtBRW1Fd2t2NV9YbnJNTzFSVmp0b21HRGNNTS0yak95amdlaFZseGRVMlpqd1RTUmRhU3R0NklRTHBYbWJZc3JrSFNyeWUwNEdtTk05QVFERVhMOEJuU2QyNkV4X3AyV0t5MTBTdTNaYmdQa3dhLTYwOFVsUV9oa1UwbEsyVk1SR2t0TkNMRk43SUE0SThRYkFlaGxBeDNBQnppLW50dGhoYVB4Vms5dGpvdGhZZXhqdjA0ZllrTjMta2JTcXFpNDVNTEJFUkctODBWS0poWG54bzFfbHVsbzgydmxhSE9BazQxZXFIU2c2bW1VQ0FQOTV0U2RfNm5QSG1zQnQyemRIN09GcnVFZ1RZc1dScVRJdkVlaWRuRkg4a2VBb0ZuREtLbWZMNjdMRkRucG9KVjJIajA2Z2k5dGhWdUtjNmk3OW15XzJzeVpFUTFfRVo3NWtJY21wTUZVdzRpRWdaZWxld0pwWW80Mm9Xbjg0cXF4Z0FvbEoyb2ZCaEFKQmI4UmlzUkRNZGFhdEhyeTRsLTJVN3A0dHZDQ3U5MVFXS0d1V2JjUjVfZjdFTjYxcmFJM2tFZ2JHT2pNTlVzMGpvWXVSRnl0QUJpbHdCaTlDSU1hX1o1T2lpUTR3ZE5LZUs2STN5d1ZQWEoyckJGN1poU0FaMFV6SEcxTk9YZzJ1aHhoM0c1WGhrWER5SjBVbUkyOThvSThuRkh2RmlRRzZrd0EtOHhHVjNvUHEyb3NHazBhby1uZnhTelppZ01uQWk1V1psTmhpTUlINmoycy1hVkxXSmdPY2ZhcWtncXBvYnZQM1Jud0NELVJCOWUyZDh3Ukdqb1hDeVFpTE5TeHk4b1MxWE4zekZTWmp3cXp2V3dSTjI4cXJkQ1VtVkUyTXhjazBNOXoxb1FIeW1MRm9CMVcxODM4N0pFTThpWkl2ZHdELVVyNXEtRGxTcEZpNGZBVjNvYXprZU51bEJLUU04dEI0Mkk3RW5fdXhyNEwtWWJCMHE4a295MEFmYTBTWFhhbURjcGZVSzk0QkNlVzRxQTAtX0gtWTN6R0E4R2RBc214S0pRN3VHd0hnNUlvTzVIRHY2MXNhNGR4UQ?oc=5",
+"src": "전자신문",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T06:33+09:00"
+},
+{
+"t": "Blue Origin’s $10B round drove more than half the growth in U.S. venture funding in Q4",
+"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUjVPNGxKdUNvVE9kQ2k3aEtqMzFmcG5QRDJTY2FkblVYdjlsOWdwUEpsb09jVzJKRE1NOVVmM2FKekJQdmRKTEVVanBJemZYanYzS3dCQTRyVnJvSzY3aXVWUmU1VzMyMnpRV0VlM0tJVXpLWWx6akluRDFRWEh2N3EzbHI1TUREVUU3a0xoTDkwUUZObi04RHB2b3gwTDFGYXdsU01qY0ZPYXd2U2htTjZ1RnU?oc=5",
+"src": "GeekWire",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2027-01-02T06:31+09:00"
+},
+{
+"t": "Harlem Capital",
+"u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8zM2dKWUh3SlRnM0tkTUxKVTBOckdWS3ZRel90RXBIYWR4SGhtX0JfanlvRElOSUFnRGgxUEplTXdkazJnLUF2Tnl3?oc=5",
+"src": "yespress.io",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2027-01-02T06:29+09:00"
+},
+{
+"t": "Builders with Blockchain",
+"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hVV9PbzNocFBHYl80cU92RlMwX1hlZFJNZDdfZjQwZllZa0k5X2RkSzU4V2ZTZ2JkTjdWR0NaSE9mR3FIbUVUMmxnSTZCN1J4ajloclRkbw?oc=5",
+"src": "yespress.io",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2027-01-02T06:29+09:00"
+},
+{
+"t": "09화 AI Agent ‘피클’과 함께 쓰는 가계부 ‘머니랩’",
+"u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1tOHZSVjJzN3g5WW5Bd3FYTkcwLURpa25adXVFT2o4SGxXYkhEbzVVMjRyOElUNHlfemVRbWZIN1lQOEtGaUFUYw?oc=5",
+"src": "브런치",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T06:23+09:00"
+},
+{
+"t": "새해에도 반도체·AI 산업 기대감 ↑…순풍 이어지나",
+"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUh5ZHg2NGs3ZTdudV9SUjNWZW5CeUgxQkxOd0Y4c2hWbjdyT3JIXzN4eDQwSVUxNGFTR21VeUpCb1BVX1lIRHVhc0ZXaFgyN1Q0aVZ0RHZnN0hYMHpuTjU1X2xvaE9PcHNuX21hWlEwTXlPLVJOZ3EyVkpZQVFnX2hFZy0wUdIBZkFVX3lxTE5fT1ltUUJoRzY2SnhZWDZTeW9FVEVTd2dYUFRTdUgxaHdqcjNocXg3ellCeGc2VWlsUXZwQVc0Q2RQS1hnYVF5WjBHZXUxUUZhVktVNWJiV3k3alR3NldOdjZ4ejloZw?oc=5",
+"src": "SBS 뉴스",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T06:21+09:00"
+},
+{
+"t": "'Indifference Is More Frightening': Naver's Rebound Key Is 'AI Factory'",
+"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pZUFDNjNoNElhUDg1VVBQdHZqSDh4R21DaEh6OTJiVmtXTnkzcFRvQm9uLWwxTWM1TlJMYTJiLVZra3psM1YyeVRMWE0talJMUnpVZw?oc=5",
+"src": "뉴스1",
+"g": "해외",
+"q": "generative AI launch",
+"at": "2027-01-02T06:04+09:00"
+},
+{
+"t": "초등생도 빠져든 챗GPT…겨울방학 부모가 알아야 할 AI 사용법",
+"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUdlUzU0JrZkktVzdCdWd3RWNZUDNvRW44eVBkeGptdjZSUlRvdjRUVXMzdEdJbmE0ckZMQ0FfT2xncS1mV2ZIanF0NTdXRzdCZ1FB0gFTQVVfeXFMUFR2VTNTQmtmSS1XN0J1Z3dFY1lQM29Fbjh5UGR4am12NlJSVG92NFRVczN0R0luYTRyRkxDQV9PbGdxLWZXZkhqcXQ1N1dHN0JnUUE?oc=5",
+"src": "서울경제",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2027-01-02T06:00+09:00"
+},
+{
+"t": "[AI 쇼핑 전쟁] ② 피부 고민 털어놓고 코디 상담까지… 쇼핑몰마다 ‘AI 점원’",
+"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYTE5QlVQUjV0NGVoUVVVUERhZmZCWmZKU0lQdW9KQjRJMjUyZWQ4OUdhSS1LZm11VDFtUThUb2NUNmlPZGZITDZqSTFCQUpUbVpDRVhaUThGY0MtTVRpV0JoUkNuLTRXU09rM3pKYmttWmdBT016UEFORDFudTRCdXF3VWdZcmZDaGfSAZ4BQVVfeXFMT2dQUG5hbFJndlFJdWMzYjEyTDU3UkE5R3BpZ3JSbFR3RjVwVnZLT0FhVmZRcVFCRmtTZ01tdXRjT3FBdDlDdmRySThYZW0zVlFMaVUxTjRtWFU4V0xxNENsUGpfRWdWTEp4OFpRU2VLeG5qZTdNTktzZUpWWHN2SDRYTnNwQVI0VVJOUV9SLVRNbnJsTjNZWlRSdVZPY3c?oc=5",
+"src": "Chosunbiz",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2027-01-02T06:00+09:00"
+},
+{
+"t": "\"무관심이 더 무섭다\"…네이버, 반등 키워드는 'AI팩토리'[종목현미경]",
+"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfR0c2V0w4QXFxTDRMZklQTDdtSWlxWGt4QUtxMmRuX1RyMFdaRDVjWmZ1b3FXMjFQM29YYndiRng1bVpuY3RNOG1LY3FobDRLTXZtczFaZXhNX1k?oc=5",
+"src": "뉴스1",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T06:00+09:00"
+},
+{
+"t": "'1인 군단' AI 해킹 시대…'자율형 공격' 공포 덮친다[사이버 보안 비상①]",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6MzNsa29fNTZtdlNpa21MN0tDcUdHMmE0V1VpRlJUSFhrMktBM21BTnJ4OUMtMGxGcGEtcE9HNFZlRWl3MjdrYWhDaTNKM3FHcjIzLWpSZUlkZzZubXFDT9IBeEFVX3lxTE9SLXpicnRGa2VJM05ncEIyS1BqaHByN2hyeWlPOGhSemlWSk1OdW9tMW1YcktXbjMtMjE5c3NtYU9IY0h1RG5pa1RlY1d1d29NQ09kWDZzaVV6U1pTMmFRTFJUZVVHeFpYMWhFMTFiU3lMSjZ1cnBkNA?oc=5",
+"src": "뉴시스",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T06:00+09:00"
+},
+{
+"t": "리서치센터장 24인이 꼽은 '올해 빗나갈 전망'…AI·반도체 엇갈린 시선",
+"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EeFBtTGZ2cmtJQlVvTnp4RU56MVpRUG9qQmZYUTVzWUdVelhEV2ZrSmZTX0ZhbW1zakxCTmU1TjdJQlRjOGExU011UDBjNVZqbktfTnZFbVpYNExrMVE4?oc=5",
+"src": "뉴스1",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T06:00+09:00"
+},
+{
+"t": "[직썰 2027 전망] AI 투자 확대, 공장 증설까지…K반도체·전력기기, 고공행진 이어간다",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JWGhqbkJjRFl0Z1RZNGw1UW15V1JzbXNGa0lqUXRxaTRwZHF3VVlsQWhTUW1jODNnYkdFR2lHbHI5MGRwMDZEOGlBWXI2VEI5UlVQVnpmd2d0RDVhd3FyTFVQaHBYeU5q0gFsQVVfeXFMTVNxTUNLYVg3WHlSNlVnckNZbjhZakFWQkFNYURTUXd6RHdiRWNJMEp5VG5NYTAxWU5tTXRESTVMNlBTQTJDWk5QWVhFSDFzdkdDTUZPX2dUUmFIX2RnbmNtbXdEVDVsRlA0VTR4?oc=5",
+"src": "직썰",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T06:00+09:00"
+},
+{
+"t": "AI 호황 속 갈린 신용 성적표…LG전자 '맑음'·SK실트론 '흐림'",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aOGR0cFVObFdNRU1PN09oYkFPMWdDclY5Tl8wZzBkTzNuR25GQTNNZU9lSlc0TzZYZWVaWlpLYUVpdFAwQlM2d1hTV3pFc2xWemtrNlIxMTBIWnhDM19BMC16Z3dZZzJL?oc=5",
+"src": "www.ebn.co.kr",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T06:00+09:00"
+},
+{
+"t": "삼성전자·SK하이닉스, 연초부터 美라스베이거스서 반도체 '물밑 영업전' 치열 [CES 2027 프리뷰②]",
+"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JN1Zia1B2X1pnUW9Lbjd0T2phd0Z6cFFzNlhHUmR6aHBFN3UwUDJWUzhIMzd3QThOdFRydF9zaXU2RENjN0QzZ2F5M0t6eFJkOGY3bXRocHhaSlBBZXJLV9IBeEFVX3lxTE1LTmFHdE5GSzVaLWxsRTVOS2hkampJMHZKQnpjYlUzSkxCX21udDB6a2o1bW1DdHpnV2tsd0V4cWNlZGVVTTZxSlR6RzZzcmpRZWdZVnJxSFJ0RWxkb3pRV3NqNHdPcUFPdjk4OWVqTE51YmZfMVNXVQ?oc=5",
+"src": "뉴시스",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T06:00+09:00"
+},
+{
+"t": "[직썰 2027 전망] 아파트 넘어 AI·원전으로…건설업계, 성장판 넓힌다",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Mb0pEOWFuaXlrTDluZ3NBcHFBMHNSSEJ2WE5DNFJfLS1CTEM1TzkxeTh0SlFEN2ZLT2NBM2trMHVPRXVzYmhSSnN5SXZkbTdwQWhzZUwydnA3TDZhazhxOGdIeVpTTmNr0gFsQVVfeXFMTW1NekotRVZ1cF9raVlZMzktNGhzRHVYa3Fmc3lieEVhQXNmblJ1a0pXX3hUNGJ4b2E2NWNubFZfOUxQR3c2ZVJMR1NUT0gtNnFrX29JZTFDZHRpNndvQWZPV1NNaHNMWlR2Vm1t?oc=5",
+"src": "직썰",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T06:00+09:00"
+},
+{
+"t": "Gemini Sees Solana at $63.50 by Jan. 31, Barely Above Current Levels",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40c2hXZ2tIcU5RQUZxMVpjTjl2V0kxTUNaOExYa015X1hocDNBMnpBbExVeTdpSDJIVThHNnZyMmkzSURGUGNJRUpsaEpoYV8zbUdLVVdxMzJ3R3dJejIwTEZmOEY0ZVpsQ1NlVmwwc0EycmZ0SFE?oc=5",
+"src": "BigGo Finance",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2027-01-02T05:25+09:00"
+},
+{
+"t": "AI, 과학논문 넘어 수사·재판검증할까",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jWUlZM0FIcUlwREk1alkzY29ocUJVS0s5aGZMdFVnZkZ1QnhEaXN0VnlFVGE3X3pienNoSDlSUUI2aXpvSFIyaUl0M1NFal9PTUNZQjNnbklUemVFbTF2YWpTQy1rT0QxaDhqZ2Jn0gFyQVVfeXFMTllWSDZfOUhKaExxNlBXNElkZldER05JTUV3UEdOOGprQU56TjBjVEJzajl6NjFCa0tBcC1Ic0p1eEo4SlF3WVViczhCX1NGZ2NWQ2hpY0Iyd2FyeUlpQWlMbjd3dHBKZWU0aE9NR25EOHNB?oc=5",
+"src": "법률신문",
+"g": "국내",
+"q": "인공지능 활용 사례",
+"at": "2027-01-02T05:00+09:00"
+},
+{
+"t": "대형로펌으로 확산하는 변호사 주도 AI 코딩",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOSzFJb2hJeGRKUXFDQTNMZXJqZGJCV3oxSHhEY3dPekU2bVVEdEwxd1FiQXBaVDg2ejJyUlg1TWp1cWhlYlR0UkRUQ1JpU2V4TmNwUmgxZExYc2RmMkNINVVMRU5MazFGTXRtcFFn0gFyQVVfeXFMT1NFRlJUWjB4QVNLbDRudUxiZDMzeWJnTTdlZ0xfYU5xeHlXMHp6OUZhc2QzTkNoZVNweHJ0RlowYlBpQzZnZXFJcmZPRXpCZEJFTFZjLWZXZ0tiTjZEUVBLbmdUaEx1ak83aEJXV1dtUDNB?oc=5",
+"src": "법률신문",
+"g": "국내",
+"q": "인공지능 활용 사례",
+"at": "2027-01-02T05:00+09:00"
+},
+{
+"t": "라인플러스, 실행형 AI 에이전트 플랫폼 '액트엔진 AI(ActEngine AI)' 〈자료 라인플러스〉",
+"u": "https://news.google.com/rss/articles/CBMi-gZBVV95cUxNVzlvUzRvYXhfRFNXS2tXYmtfaHo3eWV3emtvSWw3NGhKMV9DV2p6MFduWWRMR3RPNXU1S2Q3b0VVS3ZtaVBfUVN1SHcxdkx5NmR2SkVuMTlubTdpdHhYN0VHZWxwMG9DbXJhQU14aXhndV82eVByemxSMHBBSm9kZ0R2S0pMcE1YY2NhSHB5SjBaVlMwTjlIVEYtUG1YSVRyZ3JhWUZFb3A5SUNzX1N6SE9BSWJwcFNUUjJFWnc2OThhNV9CWThkNWItbVZuRWNIdkkwY0luT0FhcGpqUllDWW51Z2NXdldVdzF4eTRqOXN2eUp5TEh2ZVFSREFidVUwaU1oZkEweW1aX1laWDB3WUd3QV8tWERrczRZel8tZzJiaW1sZ0lld2NvNnZJVUhQSjVzYk5seUtZX294cDBhQkM4NXZ4LXVUSFpDTGs5bmdKb3ZBcHdoNVR1bkpVU2NId01rMHlFaXBBaTlGVWpYTkVEOGVoaHhNYmJaQjhRMXpnNDdNYmNHU2dBbEh4czBwT05hald6WEQ5NnZqVUxjWjNyMzRiU0l3MjVySnVjaGlGR2pOYXRnT1Y0ODNYM1RnWDk3eGVxZ3lMbWdRLW43WW1UUktlNlp4X1QxaVpDdS1Uc190RnNqVl9PNWs1UXc5R3RLU0RXYm5iZGQ4T3h1eDZEcDktaWowVWtJNFBmZlNxRllUTUhxWVNJd0lpZ1hOOEpQOG1SX183YmJaa2dUYjBlSVVvcG9xVVBtM0owTFNyTmhVYXp4MjdHNWpQZ0lUT3BPdXRlY3pFQWhldEtscHNEcWdsTkRtUENvV0UtZnZkRWszQzc1NEFJbG5JNlltZmFSRnBWVkxZTG1ONlo3aWlBMjhEVVpCcnp1VGU2Mnl3ZDRHbTgxQWpNMDlCcHQ4dFFRWFVTRzhiRlRYdFI1UGhxOWphTHlPdklpOWQ1d1V2TV90WlZ1ZkRNM1EtRzhITzdKcHBmOWx1Q3ZzODNtTENsblRkalFrcWlqMW1qX2ltUlhBM3I1dnVNV2h3V1Z3MW1JeHdJWXNpU0JuOHhTcXJLNFBNX2hxZlktMmtwT1ZHRkpLM0tDVXRhblFvYWdhYlNDVXZ6TjRmdWxuc2FZNU1MYURSNk5PcENPX2ROcGp3WnBEM3h2eElnOGcxaHMtbGNGSEl4QXYzUQ?oc=5",
+"src": "전자신문",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T04:57+09:00"
+},
+{
+"t": "제조기술에서 피지컬 AI까지… 한국폴리텍대학 청주캠퍼스, 미래 기술인재 진로 탐색 지원",
+"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuWWdMcUtHM2Y2TXJTWVdXZVFucjZhc1VzcDZOOHh5NzRpOXJPTnZJRk9xdUJEMVdrTE9scmVEcGdMcDdsTUFsbG1qaG9Qdk9PY01TRG0zSFI?oc=5",
+"src": "경충일보",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-02T04:57+09:00"
+},
+{
+"t": "Gemini Predicts Where Solana Could Be by the End of January",
+"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcGFmaW5CUlpWWWtvRWN1TlliTk1HS0paZGM4eTRQYWxsdklKSFR4RzhYWFVMWk13T2hvY0NzajgtQWVWVngyWTdjeUJ0WGZhb3QxRzhCd19EU2xreS1fSUlqbFlhOExQY0ZsLXEtVUF1VXRmelBjNVV4U1FjcFktX1B4QVg3VDc0RUVvN0VXNFpVZWo2dHhlUHZRcVZHbUQyLTE5NktCNmkydzhSSGxYQ0xBWVhNQUdkUkE?oc=5",
+"src": "24/7 Wall St.",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2027-01-02T04:46+09:00"
+},
+{
+"t": "마이크로소프트, AI 에이전트가 3D 모델을 만들고 스스로 수정하는 TRELLIS.3 공개",
+"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FQ29ibkJCeTN5dmJ5U0J2NmRhcFhhZUg4Nl9OUFRrYmRVdTdjem0taXd4X3FOU19Ed3paXy15d3pvT0NFUU9tRzNqbw?oc=5",
+"src": "GeekNews",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T04:36+09:00"
+},
+{
+"t": "UAE Startup Funding 2026: $2.8B Raised",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50aDdXYTlMbXhqMGNFbllBSmFTS2lnTUdFMlpsYnlXMGt1VFJrS3BGOUl2VElkY25GU0tfTkJlMzQwRnBKVDYta1dpcDZsNEZ2NU9WbzRB?oc=5",
+"src": "Arageek",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2027-01-02T04:36+09:00"
+},
+{
+"t": "생성형 AI 이미지",
+"u": "https://news.google.com/rss/articles/CBMipARBVV95cUxQZnNob1VnR3RQQTNqTnQwaDFSM0JDWjQ0LWI4bFlNTEdJejdzZ0ZSbmlNa0g3elh4R0hUT0ZCZ25rMHdPaHdVYUVnRzUyMm42Qmtxa3pqdjl5LTFpNURsS1NLNkEtazRaaFIxR1N6RW45MUxqQUd4MFNWakROMTRObnZOUXVrU2dCRDhGTUltcHNBbF8zVnQtQW1halU4MldPSzZoYlRiM3ZUbjhJWnp4V1doMUY1c3hDcnVEelROMm1LdE95TE03RElYandqMGlDVUNRT3lOU00tVElNdjh1MEk4bl9DeW9LeHZmYXM1dEpRSDFuY2FITHZlLWhXdlV5aVUzNDdYSU9rYWdMN2FucHg3QV9ZMU42MFhXTmpEZ29EWnBMV2tISC15ZWs1X28yd0lmalQyY3Jmay01WGN6Uzl4Ty1QTHRXSnNnOW50MV9RendNdG9acVY2bzhHSC15U2xvRWR0Mk1SdWo3bVc0TFk2RmJXUDdCRTZMZ0F6RWt0eWNwZmRpUnRtUkpUYmxpZ1EtMWdpaUp3dzBoei1nYXlUVkF2VDJpSE8xVHhfVTUyRXJzRW0wMmdDU2JFd3dDR2pXS19RR3Zfa3pwQmE2RFhJcFdGUjJWUWE0X2FPT1hVaXVEM3FxT0lGMFhGRGFTZHc3REFZa2xkMmFIRHRJUFVfV1N3V3NadVJLck9wTEx6NGkyTmt5NmozbHZTRXlKMmMzaw?oc=5",
+"src": "전자신문",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2027-01-02T04:35+09:00"
+},
+{
+"t": "Gemini API Pricing Doubles for Flash",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Ya0VVcmpoa08zTWw4UFpYTng2NFVWV2JIQlRTZEpLQWYwUFRqTmtNa1dHTHBUa0Nfc090QkFjUmM4NTRaOXRWVW1KRVo3TTFKUlRzcHNkWXc1dmZxWDVmQnVMVThCYTNtZjR0X2FWZDBONFN1UFhpd1Z3?oc=5",
+"src": "App Developer Magazine",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2027-01-02T04:30+09:00"
+},
+{
+"t": "AI 악용 해킹 거세지자 기업들 보안 예산 확대",
+"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51VXh4VU1KMk1Dbm9qcFg0X0lGNXd4T1c0Smt3cmdQcGxlTV9Kb2s4dENUcm5MaWVmWHVpSlpGdE8yQUZlYnR2VHppTGRaRDFNYUFxbWw2Z0wtTGJTUVpBV0lnMi1LU2tISkVxZEw4Sy1mOEZpVFJ3?oc=5",
+"src": "AMEET MEDIA",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2027-01-02T04:28+09:00"
+},
+{
+"t": "(김정환AI칼럼)AI 미디어 경계 허물어",
+"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PUzBhZVRtRWRrRmNhTldSRkZPMzk2M01OWnJmQUd0Vk45QXk4Z1lOc1JNTHFqcU9QcHgtTjVoMExPRmhNbzZxdWk5VVU3OW95bTZCUmxrSFVvTHdpZmctRUE2cjUtUjNPZ1RRLUQtaEhRcnpW?oc=5",
+"src": "글로벌뉴스통신GNA",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2027-01-02T03:56+09:00"
+},
+{
+"t": "Apple Rewind: AirPods eating storage, AirDrop on Android, and Siri AI limits",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUEd4b1NuU3pMa1FId2VyeUxYU3RCLTRSYkYzbWoxZHFteGkyQmZ2dnJFUXVqWExsSTI2RzFIaHV1cS1Pbmx5RlFiTndHcHZ3UWZ6N3YzRGl4VWNDa2U0NEpJdEI3Q2ZWeExqYTZQejVwZnp6N2gyZWRyOFd0UUVPY1J0UTlxWlBSYW5weF9jTEE1b2E0U2l3WmxaZlQ4d28zRG9EaA?oc=5",
+"src": "Neowin",
+"g": "해외",
+"q": "generative AI launch",
+"at": "2027-01-02T03:42+09:00"
+},
+{
+"t": "Google confirms a holiday break-in, hacker manages to steal code for two Gemini AI models",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMUZZR0t1b3dCVlRJYnZCLWZ0bUxGODRYSlEwV1JkODVDTmdRaEFXd3J1aHVfb3NBRkhfVTZmbURNMXdHTjhtY2pIRUFLU1N4R251QVBGMVdIZnY1LTdNTjRPRGtyZEZlTUgzVjd6S0VRX0d6bkdlM3ptZTRkMTE0UTluMmxqZjFxRHZ0X0ZxaUQ4cUhkWkVjbw?oc=5",
+"src": "Yahoo Tech",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2027-01-02T03:39+09:00"
+},
+{
+"t": "Fans hope for GTA 6 PC or Online news from Take-Two CEO at CES 2027 keynote",
+"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTGpKcWtqQzlqV3dJR0ktaGhvUDk0NEFpMm5MMF9HLXQ2RU40bmJKWUJXUVM0eU5VcXo2YWlPWUNjaWZWYXJqVDlsYS1hZWVvZzdtekNhTXdSWkxvanBqRW1XcHpXVEROR01EckRkbG1ySFdMUUZrSHJVWFBsN3o1OHR0N09hbDQ5OWNVT2RKVVlKMElxY0xUWUhWWlJ5THNHR0Y1WTFTV2VYSmM4cFBVYUtSNmdlRXBZUE5CMw?oc=5",
+"src": "Notebookcheck",
+"g": "해외",
+"q": "generative AI launch",
+"at": "2027-01-02T03:15+09:00"
+},
+{
+"t": "제주 농장 영농일지가 31초로… 제주미에덴팜, AI 비서 '미:팜잇'으로 소상공인 AI+ 페스타 2관왕",
+"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Tb0YzVmJiN2pkSlZRR25sVmdfekpKM2IxSjVwM3hLeVpWVGlpQjM4UHVIaHZ3bElFVUxfaDdqZWNIdWYydGtaUGlfbmdUWllBaHZkTmR3RWZkbGJUT3BMMElvR0xfLXfSAWtBVV95cUxNSlBZT0NLS244TFBhTFc1QlhjX1Q5bmFyRExfa2NJUlJ1djlUVjVscWxCd3c2VURSZi1vWUZST1A4LW5lZm1yYjlXV0gwOVFMNmhHbERabUZiX0FmMjg3bjByZTZzQ1pnN3pGaw?oc=5",
+"src": "에이빙",
+"g": "국내",
+"q": "인공지능 활용 사례",
+"at": "2027-01-02T03:05+09:00"
+},
+{
+"t": "B2BMX Insights 2027 Predictions: ContinuumGlobal’s Marie Aiello",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbXRQaWlNTzBpS2lSX0tVRFd1TmNQMFRhV3ZiSjM5X3VQYjV0cXotTm5xWUZZTnktcmdtLUk3WEhTdFNONlFSVFZBdVJuWEdmM08zQmhOZHpkQS1xODEyRXptX2xqamlvTnJTOGxHZDd1OWZ3VFMtSW9HU0lURGIyTzNkWk1YdWhyNFFHQVBNaUFvZTJreUx6dVoxdDB6SmFoVUI0?oc=5",
+"src": "Demand Gen Report",
+"g": "해외",
+"q": "generative AI launch",
+"at": "2027-01-02T03:01+09:00"
+},
+{
 "t": "Pakistan Startup Funding Falls 68% to $11.8 Million in 2026",
 "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMXo3Q2xfNWd3cGVYdmQwVV9rQm1lcFhrT2VQRmQzdmpvaVVIVkNEQUVBcGdZRWF0Ym1fcWlhZktLN0x3cW5YWldPTTl5UmpReFl2cG1wSzhMcDhnVkM3bk5vUm9zdTFWb3Fua1dOTVdFZ1VoUU9FeExxcUxDNGM0VTZEZ0tLaGExcUdV?oc=5",
 "src": "TechJuice",
 "g": "해외",
 "q": "AI startup funding",
 "at": "2027-01-02T02:45+09:00"
+},
+{
+"t": "Nissan's New Skyline Finally Has A Debut Date: December 2026",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41MHBoeURvdTlKMm5nMzNLMGlSYUZRTHNTcldFOHpDMElKWlJPaDhmblAtd1lVV1ZLdHdpQngzSHhXc1RhV0VTeVgyeEpNZmt2c25BX2pUQS1WMzUwR0lNM3g3SWFjUTNObkhfSDhBbTJMTldaa2R6a253?oc=5",
+"src": "Motor1.com",
+"g": "해외",
+"q": "generative AI launch",
+"at": "2027-01-02T02:42+09:00"
+},
+{
+"t": "Best Voice AI Startups: 10 Companies Compared by Funding and Valuation",
+"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EeVBsZUZrZ1h3N0NHMHNBYzZZdWlOekJwRlVtZE95X2U1VjdycE5HbXpkTEhOdXNpY3dXbkc2aUhMVXE2UVQ1aEhDMGtYQl9NQTliUE9zN25zd05lVVBWNHJR?oc=5",
+"src": "AI Funding Tracker",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2027-01-02T02:30+09:00"
+},
+{
+"t": "Is Google Gemini Free? Gemini AI Free Version Explained (2027)",
+"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iREpNUDN0cWl4OUk2RWJuZHU1OUp5RVlQcXhjdmVISUtlb3NwZldETExEZnc5cHJJUm9BOGpxNmFHNjZvckFhVFdJZw?oc=5",
+"src": "Fello AI",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2027-01-02T01:27+09:00"
 },
 {
 "t": "최태원 “반도체발 성장 선순환”…박정원 “AI 성장 맞춰 적기 투자”",
@@ -32,6 +856,22 @@
 "at": "2027-01-02T01:07+09:00"
 },
 {
+"t": "유라클, AI 에이전트 보안 제품 'Aegis HITL'·'ADA' 2027년 1월 출시… 'AI 에이전틱 보안' 시장 공략",
+"u": "https://news.google.com/rss/articles/CBMipAdBVV95cUxPQWZqOXBDMmFsUlpZZlJlcXJMeUhsd0VnUVFtT1RNeFdFdW9KZVBuckdJNWZSY3JWVzJleExNcVM4eWZPNEQ4aFlzRXFCaWxtMnhsRUJWVnNkeldtMWJ4SlhqOUZyOTZMcXdzV1BTLUotLVlSU0NJVTdaTm56ck9kbV9zWEJPd3V2SzgwVExpZFBZQ1pYLWJJVV93SHVtVjlVeGJ5dThHWmRXWVl4UUttd0ZjWXRWcDB1amtfTU9QZFN2c0dOX1dIUFI1blRoQnlnWGE4ekhzNnkxWGtyNDNmcy0xNmdvclVWR0h3ZlNWc08xUWh4d0JscExUUWl5aUZPYUVPQjV4UloydW5KX3BmTlRaOWMwMjFGU3I1OU4zMzF0dU1oNU5SNldtUUhrVHEzdnFsX2tfR2FGQXFTWDhBa2hXX1k2QVprc3l3R3N5T0Q4MFQwQ09OSXh4YWtxcGl1d2IycWxqcDZUUHRiYmluTzFkZHUycXZic3ZKSXFfSnc2X3ZBOEVkNkJTODRGRzJpc3JLNzZjaEpwNU1SaU5TSnJpdk9tVWJfbE9VSnNla1RVMC1IczdSaGd4alF5Q09DQW9UQ1VIVVVUVUxid29HQmF2YjVBMnozeXRUOEtkdUFGQ0tmWGxsMTZudDM4eEFsczUyVUM1Zll0NXFrMm8tY1c3ZVJ0dy1URFh0QUtZd2ZXNVc2MkNLbWxHVVFQa1prajFGeHZQeDBlMV9aOWdxZlJUX21Fdkt3djd1M0N2b0RyamZBTkxpWllIWThPcURIYTVBNDlESEVnN1pYOFdIajNzOTg2UWdCc2haQllQeVh2N0FVSUwyNWN1bFVac01IRlpnTjZBVjllTmRIcVBlc2Y5eER3T014aFVrcksyWjFWRXphZ2VsN0JpVlNrQTQtamN5NDRRaWxFMWhxMnNsejhzczQzQWR3T0twMjRYLUdHNTcyRnRYRy1ORVVwQ2ZlcjN3TU1Mc2dIdVdRSXl0d25LUGhwYm1JV2xlTHZTb2R4TmZzMWtNSF8yVE9xbkNfdjlBdUlvN0RGZXFWcGJFdnJjV21pR0NIRHZINF9PZW1lSGpxRzh4VXk2bkRhSmdaR2N4SGR6bGZYQjZ5MDRBRFIyTUhBS0ljamttY2JKaEU4UGZtTGwxRjdMTWtTbzNHWXZ3T05Yem11YWxYaEdyNHhkOTlpN1dOdFlHLVhfTW5KZFZWb3Y2WjRTWDViQlE4QklfRg?oc=5",
+"src": "전자신문",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T01:07+09:00"
+},
+{
+"t": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTJGM3FXOG1YTWVKTGl2LXE3NnplbTdRMnFMTnFpMXA1blJyN0ZRV19KLUFoaWprcWd4cjhrZmpTb00xal9QT25Xemloa1k5X2Z1V2JZaEZVN0E1MldYTjRFd1RLSXFiRkxET0ItelZSV0pfUksyVXZFV0tKeloyX1pMT2FkSjFVRC1ha1JVc1MtX1p2TzZGbVEwZWlUN3VfTlNV?oc=5",
+"src": "The Decoder",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2027-01-02T01:01+09:00"
+},
+{
 "t": "신수정 북구청장, AI·반도체 산업 육성…5대 주권도시 추진",
 "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xQ1NTTXBaSzJvc1FjWHgwZDQ0TUlld3JGY3NhU0UzLWFzVWFpOE40SWFiR3RDdUc0MUFuekVpZ1Y1amwyY2E0TlltWnFQdWpPNnFfUm91Ymx0OWN4Z2phM2dWWVc?oc=5",
 "src": "매일일보",
@@ -46,6 +886,14 @@
 "g": "국내",
 "q": "AI 에이전트",
 "at": "2027-01-02T00:47+09:00"
+},
+{
+"t": "AI 에이전트 자율 실행 전 검증...5대 통합 보안 솔루션",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiZW00NWFYS1JpbmtzWDlmYmpDaXdWQ051T0xfM1lNaUd5RkNhWlZyVDctdmZSSk13R1Fjd3A0eTEzMEFiVzJUTWJxdEcyem96eVZWN0tjaHVxVEdmb196VmVucmM1dDJOOWc?oc=5",
+"src": "지티티코리아",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T00:30+09:00"
 },
 {
 "t": "외국인들의 국내 주식 매도 이미지 (생성형 AI)",
@@ -72,6 +920,14 @@
 "at": "2027-01-02T00:01+09:00"
 },
 {
+"t": "Google Maps Is Getting Gemini AI In CarPlay",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0VGdEt2eHFIblV6MEhlYkxocGRDeTRySnNuQndZTF9qMmhUZWtPMURrV2NsbFBieEtoMWFLWjI2aHV2QXVwc3llNE5tSWx6bnktTW4zak9ZZ09sbHpfX21Jc0lhS21Sc3VEcUJn?oc=5",
+"src": "InsideEVs",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2027-01-02T00:01+09:00"
+},
+{
 "t": "中 추론용 AI 칩 스타트업 '나노트릭스' 신규 투자 유치…중국 반도체 자립 탄력",
 "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YSXAzUW40R1ZjUXlDMERuNnRjTkRtdXRWTkRpVmhiWlBpbC1UUWJDd1F1Qkd3ZnhoZng0OGt5M3gtRnQtbEVRc2pZaGt4OEsxcFJGSzhjQnE1TDZFcnliN2FjUQ?oc=5",
 "src": "더구루",
@@ -86,6 +942,22 @@
 "g": "국내",
 "q": "AI 반도체",
 "at": "2027-01-02T00:00+09:00"
+},
+{
+"t": "피클, 뮤즈, 버드, 모두아이…각축 벌이는 AI 비서들",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmODU5cWRJLVI5OG5PdUU3OHVXTXdpV0tlakVVekVXQjhtVTlHT0dENUVsaU1iMU8wN2l4Zkp0azZYaUswanBkamxkRTYzbElDYkxnYm1wRi1vU011Z0QzS2xCaU1idDdTSmc?oc=5",
+"src": "중기이코노미",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-02T00:00+09:00"
+},
+{
+"t": "마케팅·기획 직무별 AI 에이전트 활용법",
+"u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE10bmEzNUdvSk1qaEFFa1dqb2l5UURJTUhOam9YNmZCMzRRRzR3NDh3SmZnMjhHeThwQ2pyQmlydnctdC1hU1RPSg?oc=5",
+"src": "브런치",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-01T23:57+09:00"
 },
 {
 "t": "AI, 2027년 '기업 경영'까지 넘본다",
@@ -160,6 +1032,14 @@
 "at": "2027-01-01T23:33+09:00"
 },
 {
+"t": "['AI 무덤' 커지는 대한민국… 캐릭터.ai 파산부터 휴메인까지, 2026년 AI 실패 사례 총정리] 구글, 마이크로소프트, 오픈AI 같은 기술 대기업들조차 야심찬 AI 투자를 포기하거나 재고해야 했다.",
+"u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5RampReV9aNm9wc0t1M2xrVGUyZ2l4ZW03N2ZTSUhBTkQ5NWt5VWF3SlBEdkM5QmVCZG1vbjFXLTE?oc=5",
+"src": "AI넷",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2027-01-01T23:24+09:00"
+},
+{
 "t": "최태원 SK 회장, AI·반도체·에너지 연결해 성장 선순환",
 "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52cG1GY1dvZWNpUDlsRS1FaDFuc2xCclYzd0JVVTQ3ZHFManJHa2RQZGEtdEJIUWpxTnpMSVlIemJMOFZ3OV85ZGJjTQ?oc=5",
 "src": "재경일보",
@@ -194,6 +1074,14 @@
 {
 "t": "AI가 일하는 데 사람이 걸리적거린다",
 "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ka1M2TTNlZ01rbDBLaTdBcWFBU0lPbGMta3dFbl9raks1QzM1LTBRbktsWTJjb0lrZFBZa3FiSGk2bi1UU3d4ZzNmZlM0QQ?oc=5",
+"src": "브런치",
+"g": "국내",
+"q": "AI 에이전트",
+"at": "2027-01-01T23:03+09:00"
+},
+{
+"t": "\"2026년:AI가 특이점은 아니지만, 선을 넘은 해\"",
+"u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1qOUN6RFBERkFPcFR1LVRwRnE3STJTVm9NTGxDX3lTSG00T0R2Y3YxaG9HRVBJUDBsMko1ZGdEUm1CcjBBMTZUZ2x3?oc=5",
 "src": "브런치",
 "g": "국내",
 "q": "AI 에이전트",
@@ -358,6 +1246,14 @@
 "g": "해외",
 "q": "generative AI launch",
 "at": "2027-01-01T20:45+09:00"
+},
+{
+"t": "한국 수출 1조달러 시대…증가액 74% 반도체가 견인",
+"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PY3hhWnY1cFdGd3VYRy1KNm1rUF9UMDhFS181OWxrUE5KU3dvdXllb0JZNEJCcmNldUJjQkw0Qml4QW83Ql9tcWZZNG8zNVViVWVoTjRBU2tpQTRBSGFxMlJwQQ?oc=5",
+"src": "데일리환경",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-01T20:37+09:00"
 },
 {
 "t": "[전규열의 세계는 창업 중 : 북미편] 'AI 간판'의 시대는 갔다‧‧‧'27년 벤처투자, 수익성이 가른다",
@@ -528,6 +1424,14 @@
 "at": "2027-01-01T17:40+09:00"
 },
 {
+"t": "배경훈 부총리 신년사 \"올해 프론티어 AI 개발 착수…과학기술·AI로 성과 창출\"",
+"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yLXZQWHMybi01QjRWdkNtZ1JkejBfZXlpa3hyUk5US1ZrWExPXzd1TzNHQnNfMHJmVkFTdzhJc2dvVmMzZ3ZweVpUeENrWkhhN3JLYzlqOUhqY0Y5S0xkYzVlQ0E?oc=5",
+"src": "베타뉴스",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2027-01-01T17:37+09:00"
+},
+{
 "t": "\"D램칩 다음 승부처는 패키징 생태계\" [초기술강국 α 알파코리아]",
 "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uYzBlUDVXMlRjWVFlVWlPcDFVSERhTWs0TDhGdDlQcDVqcFBfS1o3YWRoNktKa2dUY1hSSUFyalg1aFlPRWxsRGRsRTlEX0JDc0NsdFR3?oc=5",
 "src": "매일경제",
@@ -598,6 +1502,14 @@
 "g": "해외",
 "q": "OpenAI OR Anthropic OR Google Gemini",
 "at": "2027-01-01T16:49+09:00"
+},
+{
+"t": "기획-AI전쟁 100년①｜2116년, 모든 직업을 기계가 할 수 있을 확률 50%",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mWVRjN2pqNG1Bc1M0MF8ycXhNM1FEcXFidWIzMmIzUUJpNVRtUjdzRGpsTUVJTHFrcjhWd081ZXY3U2huY2NhSWZGdGExSm10bWUwT0Rmal9qQ2pUbXJSQ09ad2V2M25pTHc?oc=5",
+"src": "OBC 뉴스",
+"g": "국내",
+"q": "AI 반도체",
+"at": "2027-01-01T16:44+09:00"
 },
 {
 "t": "Google and Anthropic targeted in cyber attacks: Why AI model weights, other IP are at risk",
@@ -680,12 +1592,36 @@
 "at": "2027-01-01T15:50+09:00"
 },
 {
+"t": "AI로 쓴 과제·공모전 괜찮을까…문체부·저작권위, 첫 상담사례집 나왔다!",
+"u": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBOYVVCVzBaZkxadlB4ODJWR19pMVNTWG9wSHZCM3dySGxraldfNFkxRlhPR2RaeFBCd2F0Ykl5akdWamph?oc=5",
+"src": "한국공공정책신문",
+"g": "국내",
+"q": "인공지능 활용 사례",
+"at": "2027-01-01T15:39+09:00"
+},
+{
+"t": "디티앤씨알오,‘제2회 대한민국 인공지능 혁신대상’ AI 혁신 종합대상 수상",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObXdzRUliSnZ5MjBIXzlMY2Q0WDk0RElzUk1LTVBieFp5Y2syTHpBallyYi1OWEdSQnpQY1hiYjVYQnVPNlRjdXRwNS1DOFcxbXpQX1VRSFRmM0RJekRZVW1zLWNWRWJMUU9ITHBGZkVrR2NLN0xxeS1DYjFZc0t5UE52WEd3T1V3Q3VNY0RwTnpxWG9QbW5lZkZ5c3AwcHRKMFBSamJoNS1wWm1EOUhMUFhHaUVWVGZOZkNHUHVGSQ?oc=5",
+"src": "약업닷컴",
+"g": "국내",
+"q": "인공지능 활용 사례",
+"at": "2027-01-01T15:34+09:00"
+},
+{
 "t": "[신년사]배경훈 부총리 “프론티어 AI 개발 착수…피지컬 AI 세계 1강 도전”",
 "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GdnlzUHo3U3o0ZXgxTjNBdmlFNGY4SEVvWVNOTzNEeGR5X1NxM2U5YXpic2xxRFpzVFpTT1lMdUhWZTlpU2FDS21mQXpSWkI4WUFqNGFLVG04ekFXb2M5eklwYUY?oc=5",
 "src": "매일일보",
 "g": "국내",
 "q": "AI 서비스 출시",
 "at": "2027-01-01T15:33+09:00"
+},
+{
+"t": "2026 Review: From apps to AI, healthcare bets evolve",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYXNqV0lQTFJlNFF0UXRST043SnJxeS1weFd2MjJFV0puYXFBdk1lNkJrQnBtZUd3cms3SjQxb0tkTk96M0xkbnNNc2hWN0FoLVRRSkZjZ1lkUmlxYnpKcTNka01aWmdsdmFyRm84N2o2a0NXOVc4cDJUXzFJTmw4UXZ0VlE3cld5UEdmU2RjWF9sMnZZYm5oYzhBZ3dfbUR0bFNvbVVJZ0RVblFUVzMyQURreGFXRlgzNDladjBuSnNacEh30gHKAUFVX3lxTE9sOHhHdDU5X3AyaU56Q0hVRHFENEJhQnVZTXhkX0NxdVVMajIzckUtZEFoOEptUGdva3gxcjlLNTE4OWdrRVdPMHJNZjBaQ0ltRGZReTlLUnMwRTRFS3ZuTVpWZEVyWU85Sm52SjZLUHBkS3RtelVQQUlid3A1U1ZuWUZaRklPTWFuYm9raFJDMC1VSmx1VVhKaVRWckUxZWpPaEZoYUJTVVlOR00ySno5QkZxS29oeERCWm9tMDAxNHFTWWoydVV0bHc?oc=5",
+"src": "ET Entrepreneur",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2027-01-01T15:10+09:00"
 },
 {
 "t": "[친절한 경제] 수출 사상 최대 1조1931억 달러…증가액의 74.6%는 반도체",
@@ -696,12 +1632,28 @@
 "at": "2027-01-01T15:03+09:00"
 },
 {
+"t": "Funding Wrap: Activity slows as the year comes to a close",
+"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSHd4aERtdm5HbXJxZ1JveHhGRjBsVkVfVkM4dy1saEZHaks3UUVsY1Nfcm9NQ1FYekNtc2hZdC11Ui11My1RdzEtUlhTV2lkLVlXTkN5X3Q2dURkdWtCSlZldjZCeXMyUVd4NEU2dWtyX2g5aVY1SUJ1aUgtdk1vLUNKTnFobnRFMGRibXBxMm8yOUJRTFBDZ09CTFNvUVhwRURKcEswT1ZZNjJya21sQk9Bc0VzekxmeTdMTDZGRi1pTVVwcnVscdIBzgFBVV95cUxOQlh2RFhwakxHQmxJT0c1N0Z5UkxadUNPZzAzV3RRbHRfUU1CVEs4UnFEMlBVc1Q2RkxDX1ZKRXd3dmxicUJNUFliczJJcjBYMnlaVHh0dnNPaHhnemZTZFRPTjdpb1pIeHRnRnl0a21hcy1oSnVyZmZjeWp5WFB0anlBbGwxdTVuaWNfblFkdmpoM3pZRUxwZTh6LXRYSXhBZnRFcFFiSjlUcTBadGJmSFNlb1V5R0JySDdkZk56YUh3QkpXTU55bmdaNUpOUQ?oc=5",
+"src": "ET Entrepreneur",
+"g": "해외",
+"q": "AI startup funding",
+"at": "2027-01-01T15:00+09:00"
+},
+{
 "t": "Google’s Unreleased Gemini 4 Neon 2 AI Discovers Unfixed Linux Kernel Deadlock",
 "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WVnBxSkdSaTVZcFNjbDR5RFhhdnctVWVtNlpHdGFRcUNOLUY5TEdjVnNCMDJuMWpXa3hYQXFJZWtVeGkwaUwycVdDcFhYMU9VMkg0Uy1xM1Rsdw?oc=5",
 "src": "CyberSecurityNews",
 "g": "해외",
 "q": "OpenAI OR Anthropic OR Google Gemini",
 "at": "2027-01-01T14:52+09:00"
+},
+{
+"t": "[2027 AI-DLP 솔루션 리포트] 생성형 AI 확산에 맞서는 새로운 방패 ‘AI-DLP’",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kczRsYXBsOXVhS0dDTzN1VzRGZzVMVFNubjBlYnNwME1waFNRazVXQzR4R3NMczI2VXc0bDY1UE5oVTZzTFJ1T20zeW1CTkg5TjdxeVBNZUNkWVQzMXByMDY2bXRhSnZYa2tj?oc=5",
+"src": "보안뉴스",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2027-01-01T14:44+09:00"
 },
 {
 "t": "AI 가수만 모은 음악 서비스 ‘보틀뮤직’ 출시",
@@ -750,6 +1702,14 @@
 "g": "국내",
 "q": "AI 반도체",
 "at": "2027-01-01T13:36+09:00"
+},
+{
+"t": "Anthropic Confirms Hackers Tried to Breach Its Systems Amid Google Gemini Code Theft",
+"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5T0VIT3VKODEtcDNuajRKZmZubDFHZ19ERVJBQVVUdFBSSnFmMGVrcmp1V2RUTVpITGVqNUgyR09QM0MzTVB2QjZPSk94YlRtaUlZWGYtakVBeUtfTllWRzA1cFAxVzBH0gFuQVVfeXFMUFFmMkRIWlJLYUpyUEUydU8wSUo5SmhJV2w1VlVuWXdmOGFfNG1EaU1mMDNRb2ZpMER4eXRsTkJSRWx6QllVekp0SnB0ZENWeGpRSXR4QjNJQTR1Z2UycHQzQ01QQXpta1R5OGs1RlE?oc=5",
+"src": "CyberSecurityNews",
+"g": "해외",
+"q": "OpenAI OR Anthropic OR Google Gemini",
+"at": "2027-01-01T13:33+09:00"
 },
 {
 "t": "생성형 AI 저작권 상담사례집 발간, 저작물성·침해 다뤄",
@@ -872,6 +1832,14 @@
 "at": "2027-01-01T12:13+09:00"
 },
 {
+"t": "카페24 \"AI 홈페이지 빌더, 7개월 만에 누적 가입자 1만명 돌파\"",
+"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Md0ZmTm83QjlDR2l5R2hxRkstZzVVeFNKYjIwNnVabVZ4NUI4TW1tMXg4VkhEV2ZSNFpaZ2RKSGt6V0pOQjE0c3JGRXFCLVVEUC1vN213?oc=5",
+"src": "지디넷코리아",
+"g": "국내",
+"q": "AI 서비스 출시",
+"at": "2027-01-01T12:03+09:00"
+},
+{
 "t": "최태원 SK 회장 “AI 플라이휠 힘차게 돌리자”…반도체 넘어 전기화로",
 "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wZ243SXRRdWZ4dWhJSFNIVXpvUVdoLTd5eGVOczhrUVZhaGRwbVFWX0cyWWR6M1BsQk1Db1E5Tm5ZN244WGNKZ0xkSkNpYi1OdjUxNFRnTFR5QkFLVHlSQXdSSmtzZl9vRWppTU83cGhCdw?oc=5",
 "src": "중앙이코노미뉴스",
@@ -928,6 +1896,30 @@
 "at": "2027-01-01T11:40+09:00"
 },
 {
+"t": "“며느리의 AI 비서입니다. 곰국 잘 먹었대요”…인간관계도 외주 주는 시대",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NQnd5c1lWRDNSS0FYRUR1ZmExUnVmNjZCdFlKbGVMWm9pc2kyQ280VEZBZ3JWMjFfS21MQXI5TnFtM3gyTUYxX05oVldFTEFtcEVZalVtdmVFLTEtdDc2YlRFaWdVbjA1Y2NV?oc=5",
+"src": "주간조선",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2027-01-01T11:31+09:00"
+},
+{
+"t": "검색에서 추천으로…AI가 바꾸는 산업질서",
+"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VdThzWmNTT3lBSEJmTHZnNG5qVGtUZ1NlTjAxU2sxZ1NnLWJqS25GOWRNYmpLTlBDWXVnb1hhOXRfa0hSTlk4SUFhS1lUc3lZcE1pMDZVRU94UQ?oc=5",
+"src": "아주경제",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2027-01-01T11:26+09:00"
+},
+{
+"t": "AI는 대체 누구를 위해 만들어지고 있는가",
+"u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MbDdVWGtrdWxnei10SGJTWUtPTWlwNnNXTktqb0hKem54M3FhdnFqd1ZIVVdBRHdaWlVRa1Zrd20tWlJWT2x4cjQxaGJEbFU?oc=5",
+"src": "브런치",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2027-01-01T11:19+09:00"
+},
+{
 "t": "반도체 5342억 달러·흑자 4048억 달러…AI 붐 타고 한국 수출 신기원",
 "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16anVrcjVhUWtZTjdLRVJ1Y3cxYk5YUVQ3aUdzbk9ybm9SUURCNUhIZ3k0RHlNOU5nbHFsSGw0U05LbDZqVEtQSlpYekRlRmtEdW1PdVJpYWtYeEthd2xXZHdjWXc1RUlPYk5ZUWExZzFIaWZO?oc=5",
 "src": "파이낸셜포스트",
@@ -973,6 +1965,22 @@
 "src": "인공지능신문",
 "g": "국내",
 "q": "AI 에이전트",
+"at": "2027-01-01T10:50+09:00"
+},
+{
+"t": "가상자산 스타트업 투자 40% 급감…예측시장에 돈 몰렸다",
+"u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmNVVLQUdwUXhNbjFqX0VtblVRRzFyazhFemloQWphSm1rUEtsWXBmaHJnaThZSG1wVlBJWUwxVDZTSlhLQVZ6OVpaVEZrRjZu?oc=5",
+"src": "블루밍비트",
+"g": "국내",
+"q": "AI 스타트업 투자",
+"at": "2027-01-01T10:50+09:00"
+},
+{
+"t": "인텔리빅스, 국산 AI 반도체 기반 산불 조기경보 실증 공개:FPN Daily",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdlZsZC1qb0tYN0FlbkV0VmJuNlh3OW9fdERDSXcyWWx6UjAzdE5MaHFKbW0ydHp2LXpQMllpY1BKcWhJdVQ3MWRzSmt0M25XWG9CUk0zTnhJaUlDOFZkc1Y0QTFvdDE3Vmt4bVFRaktFamVwRWVHU0lHbG9wTUJhMUdaQjdGNWI0cHMwaVA0TF9yRnZMZ0VCZnFWSGRkMXhIdkNEcTUyVEJ3Qjg5bFBMWnRyYXJZMkRCSlhRbVRrckE2YnhpeGZiWmliVXRHdlFhUFE?oc=5",
+"src": "소방방재신문",
+"g": "국내",
+"q": "AI 반도체",
 "at": "2027-01-01T10:50+09:00"
 },
 {
@@ -1061,6 +2069,14 @@
 "src": "한국경제",
 "g": "국내",
 "q": "AI 반도체",
+"at": "2027-01-01T10:27+09:00"
+},
+{
+"t": "AI끼리 토론하고 보고서까지 쓴다… ‘보라’, AI서비스어워드 업무효율화 혁신대상 수상",
+"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54NFZCbHZHVjRlVzJmd2dnTFV2eDg2NmJQWkd1VUxWdDhvQ0dwaS1aWVpBUHhoSmRQV0RIT2JFZFRHUzNZQVJ0STdlR1o5cVlZdHN0a2JoWlpFckhxdWg4ZU1NdUQxS2N2NGFZ?oc=5",
+"src": "미디어픽",
+"g": "국내",
+"q": "AI 서비스 출시",
 "at": "2027-01-01T10:27+09:00"
 },
 {
@@ -1192,6 +2208,14 @@
 "at": "2027-01-01T10:00+09:00"
 },
 {
+"t": "[AI와 휴먼 공존시대-식품] 제조·인사·R&D 전방위 확산 속 인간 '리스크 통제' 박차",
+"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UTHRjQWZxNkJoZHcwaWpBNzQxWVhTYlJJQ1hCOFlxcDVvZURmMi1VT3k5YUZwNEtmeVNXQWRvN2I1U2pNbjE2RnA3Ym5iSGtKRzRMUTktX0xOeDBuanp3bGlDbFN2eHN6RU5kX19RVEPSAXRBVV95cUxQMzZPY3RlQUFRVTg2VDE4ZmRvcHM3aHhVbzM0OEtTSi1abU1vZnZtSXVsYVU5amJTa1hvdElMUlg4YUV1Y0RlN3B6c0Y5WmJVN0Q3OHI2bGVjc09Ia20wbUJXLV9fNzEtcFM4UTUxVlFDMEx2TA?oc=5",
+"src": "포인트데일리",
+"g": "국내",
+"q": "인공지능 활용 사례",
+"at": "2027-01-01T10:00+09:00"
+},
+{
 "t": "[AI 선정 2027 핫이슈] 'AI 반도체 2차 패권전쟁'·'피지컬 AI 현장 진입' 등",
 "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13WkF1X3RlV3ctb1llMWo4VFZMVGlabVJUX2FSVnV4d2czYXl0VzJUbV9CeVVyMHRHX2lWcUJYb3FRcXlXQnNrUVFuOXRWUQ?oc=5",
 "src": "전자신문",
@@ -1280,6 +2304,14 @@
 "at": "2027-01-01T09:20+09:00"
 },
 {
+"t": "과거(왼쪽)와 현재의 교실을 생성형 AI(챗 GPT)로 표현한 모습.",
+"u": "https://news.google.com/rss/articles/CBMihwZBVV95cUxObHBYT2ZqZ1VFWnp4Q1pFWEVjdnBoR3pmZ1k2eXh6WG50ejhnZkNfaklQMU9WNGlTSlp3R3pMZ0hvYk81Snd1RXZFMlgwejdGR1JiX2NTVk0zenktWEdoSXlMWG4tQWVWMER0UmtvdUVWTDNWc1BYVDhSdGdmQzNKblBNMnhIancyc0NhY2dIV2hUbjNFS2R2ajh2cVRHQ1JJZjVfYUx2Z292QUx1RzVmVEVQNDlzSXFnZ1hQSC1kRERwX2szNzhTQjZTX01NTUVRWW81LVFadEFSOVR0OUN5Zi16b0ZmV3d3VS1wSXlFd1FTVkE4eDRTQ2VvZ2VDWmZjSlVXck5wMjVjQ283WngyV09xeUthY1VyY1pMYTdOTjZZamlaa2E0OV9WY2I3T1I5TXd2VXVhdU0zZ21QTXJvUDAtdnUxQnVGYlBObjNhQ1lrSURUVkM1NXUzeUF6RnZZRnpqWVp5WWlMcWFCRUpsbGhCbnUxOFhoQ0VDNDJEZTl3Vk1lOXRQQzBGdUlhUVRzbnhfX1AtLUZXY0c0ZThQQktFRUwwbWcxUmxLRVlpUlhJeWF5RDdRRlNkdmpJMmI3cThsc1NsZGhuVHZmR3FiWFBXVzRZelh2YlBnVmU1TXRSNmQ0R1BqU3dGa3VCbjNEcUNRQ0Q5NHFKUmZmc3pjT1U2anktOEpKdTFHY3p0R2lVSzM2dndZdk9lRlJaRXF2UmhJYXF2UF9vOVIwWFhHcVJneDBTVnh2eDd1eXJYNWxBUk5CVmVDVEVvZ01xRVRkRmwyb3lXekdkYzhTX2pJZ3l0T3RsSzIyd0dZU2Q1WExmSFlSQ1hoQmZxSGJpV1FzbXpGWGFFM1E0cmdtbzZIZTczLWpjcTA0ZEpkM2hyQnNWd3Z2TG1LbmQ1XzU2cUxHSGwxbk10dmVmRzJRVTJZalVSMnE4SGpfQmpmUXVEeVM0V2xXbVoyTURYUjZuTWlDYmpNdTlKZWdMUHc3SHlmLWMyOGZkOUNfcVZicE9vbU9MN05nWlFF?oc=5",
+"src": "전자신문",
+"g": "국내",
+"q": "생성형 AI",
+"at": "2027-01-01T09:17+09:00"
+},
+{
 "t": "미국 벤처투자 거래액 5158억달러…AI 기업 거래액 비중 82.7%",
 "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BbHRGXzdQTXVaU1FTaVZyd2daM2dtUXUtOVk0WTlKNXdDVks0TWptdUNpLTVRNzYyUVdHMFJwRkprUk85ZWdmY0RfMjI4UXUxX09wQXFn0gFbQVVfeXFMUHluZnZlM0ZxYXd0cTFaVHVsajVqUFo0alRLOWVsVkRHamxSSnVraERZT2YwZW1nTmladmtmUWFUckpiRlRkVHd4Q1AtNThYWG83eEJBZ29iRkJjcw?oc=5",
 "src": "토큰포스트",
@@ -1366,1037 +2398,5 @@
 "g": "국내",
 "q": "AI 반도체",
 "at": "2027-01-01T08:54+09:00"
-},
-{
-"t": "Diario LA LEY",
-"u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0ydmhnM1BEU2hsR2VhMnFUQ0RfZHBPWHRQT01nVElHRnozOW1DMGYzd1Bfdkxhbkl5NS10WERSY3BmNk1hZXc?oc=5",
-"src": "yespress.io",
-"g": "해외",
-"q": "generative AI launch",
-"at": "2027-01-01T08:53+09:00"
-},
-{
-"t": "中 반도체 업계, 중고 장비 뜯어 부품 조달…외국 장비 의존 여전",
-"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CU0Y3U0hmRmpkeUdYZl8wenh6aGU2QUpza1Z4djZNUWsxSk15ekFNdXR2QV9kVXhNZGN0dm9fVVczdU5VeWFUdHZMY19aYWpScEpjUQ?oc=5",
-"src": "AI 매터스",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T08:44+09:00"
-},
-{
-"t": "브로드컴, 386.85달러로 연말 장세 마무리…AI 반도체 호실적에도 사흘째 하락",
-"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91N3FnY09BY29fTlh3TDZCN2dhemEya0QxNUNYWUUwalp1dHZFaVIxRENaREtXWVVxQUg4UVk4NVd4d1lteTB3S0FQTjFJNkhfRlZzOUVmT093M0tjN01ncGhuUlhuQQ?oc=5",
-"src": "제민일보",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T08:42+09:00"
-},
-{
-"t": "AMD, 466.37달러로 연말 거래 마감…AI 반도체 성장 기대 속 3거래일 연속 하락",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZc3ZzVm93LVNQRklkcmlDc2kwWlpQWmNWSU4zQnNFVDZsSTdWTWZjS0R5MUd3Y0FMNjhOQ0JTV0F1dWJIVm9LOFByZVhWUlZZc19QVlRjdUIyVTVQaGpNR1UybDE2dms?oc=5",
-"src": "제민일보",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T08:39+09:00"
-},
-{
-"t": "브레인크루, 25억원 시리즈A 투자 유치…인사이트에퀴티서",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EMVpqOXFLU2t1R29LOFhjS0NHR1ZSMTZ5TEZRM3BmTmN0ZE9xSzV6X1MzUXlUbnVyVmtUNUFORnFfQTZ4RjR4cDBoY3ZqSFNOX3ZWRVdDTkFCYzJ1VTIyZWZqempVaE9a?oc=5",
-"src": "동행일보",
-"g": "국내",
-"q": "AI 스타트업 투자",
-"at": "2027-01-01T08:36+09:00"
-},
-{
-"t": "식약처 디지털 안전망 구축...AI 에이전트 모니터링 도입",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GSGFWemk5Nzc4WGJWY002Q0pqY3VMTnF2UVJaUUZEVnMxTnVOaGRmMjBJWUFVMFZtZDZLWml0UE1naEpRZEJ1M1J3S3g2SlE4YkVQakRiWUJBdUp4QUFfR1VBek5hTDVWWG5tbE9DcEc?oc=5",
-"src": "메디칼타임즈",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T08:35+09:00"
-},
-{
-"t": "검색 대신 ‘위임’…12대 트렌드 절반이 AI 에이전트",
-"u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9uTXM0MTN6d0d6QUlGSVpUZFZEdVBSU3dERURhVDJsS3hKZVF5TGtrMDFLZzNhX21JN004enp5UnNTNkZFVU1pZUNB?oc=5",
-"src": "코인리더스",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T08:31+09:00"
-},
-{
-"t": "Bryant Francis' top 10 games of 2026",
-"u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fc1RUMkRIMG5sTFAwOVhhTXl1OFNyc3RLbGs5MFZ0bnhTY0x0VUVQQVAxWmFJNElKb25wWF90LVJNaVprdjhFVF9MalFhVFNuM1o0OGhrbFdVZlhuTzd6RmtxajE5ajZoTk5HZE1LWFVhUk14?oc=5",
-"src": "GameDev.net",
-"g": "해외",
-"q": "generative AI launch",
-"at": "2027-01-01T08:30+09:00"
-},
-{
-"t": "[윤성임 AI에이전트] 클로드 코드 창시자의 사용법… '덜 지켜보고 더 맡긴다'가 바꾸는 일의 순서",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9paEJEc2lsZE4zek53eXFLQ3dqWUtFU1VFeHRPSHVTcUw0cFdLZmg2MkJEam5wdHBrZHU3YlFjeTlkMHlidzdjWS1Ha2NlSVNQOThmaGd4MWx0M2N6MUxONXdXRVZTQ0pDbG8xZA?oc=5",
-"src": "파이낸스투데이",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T08:21+09:00"
-},
-{
-"t": "문체부, 생성형 AI 저작권 상담사례집 발간",
-"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zSzhtN2l6X3BzdkV6MUR6c0dzZjdILWxlOXJoN0o0aU1qUE5vaF9OUmZGLUNndEQ3c2szMTFZR01icG5tWFlxVWMtXzc4QQ?oc=5",
-"src": "디지털포용뉴스",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2027-01-01T08:19+09:00"
-},
-{
-"t": "BNK금융, 국산 AI 반도체 서버 도입…‘외부망 분리’ 업무환경 구축",
-"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wWUo5ekZ6ekFzLUloZWVnV3V6QXVia21KZWdLSVpmTmQ0VTZualI4ZHZTN256U21taU5JM0ExOUxXQkpSdEZRVDBBdHBSaldCQlNhX2pValVEdEdvQlZHQXFR?oc=5",
-"src": "CWN",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T08:19+09:00"
-},
-{
-"t": "새해 경제 성장 청신호…AI 인프라 활성화 기대",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15d3F0ZEZhTUZHdldFTHRaV2tydndEZnZUeXg2bzhtZ05hVURwQmMyWFlOb1NGUHNCYXJZN01RTTZBUDRkM0trYTE4SVZvT3B6UXJDR2hZYjVNdEotMlZHRnQ5UWhBZ2FV0gFsQVVfeXFMTXQ3Ul9fVXI3anhuczFzdGxkWHZBbVE2NEU2WGJ3b05SSk9XUklmam5Ub011Qkt1UUNhNmNrNTF6amtfQUpnbVJhMzFESXJxYzlQMTdBYzQ4NThCdlEwTmVBT0VQY2cwVVlTdGNw?oc=5",
-"src": "정보통신신문",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T08:17+09:00"
-},
-{
-"t": "AI 비서가 내 지갑을 쥔다…사고 나면 누가 책임지나",
-"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Oa3lWbWsyNFZXdGREaTVRZkdCbWpfS3l4MVJqcUtaR2NrOXNYcjc5MmNqd196ck41c09RZEE4WmhFbjBxT0dERzg1MEtPUQ?oc=5",
-"src": "디지털포용뉴스",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T08:16+09:00"
-},
-{
-"t": "안랩, AI 에이전트부터 로봇까지…차세대 보안 시장 정조준",
-"u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa0F5c3ZlQkFjaWRUUTFRVVlac1pybW1xUkl6M2pOX0xsNGowbElPaHcwVHp1RXFNa1lQZjFqSU82bkR4OHpQb0JZd3JkNWszbnM3UkQ2UDI2QXJyOTVQX1dET1o0MkZlOG1yNlJCLWliNlZoSGgydnJMeEFTanhnbVhXWmZhZmNq?oc=5",
-"src": "글로벌이코노믹",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T08:00+09:00"
-},
-{
-"t": "AI 에이전트 데이터 오류·비용 폭증 막는 7대 검증 전략",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hcHBMNG9hRzlPOWdRVlJBVHhXQWN0RXVyTWo2Qmc1SkZtUERlZjFMYzlEdVBodWZ4SzNsNF96d3hVUldCUV9SV1J6ZGRPLU1JdlBrRXptV2Fwb0lTLTNUYmxoOGlPY2pVQXc?oc=5",
-"src": "지티티코리아",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T08:00+09:00"
-},
-{
-"t": "플랫폼 빗장에 우군 넓히는 피클…AI 에이전트 생태계 확장",
-"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41WGxDenc0VWtFZzNaaEFBeko4VE1oS09RRzhDdnhvMWN4MERZWEVpVVVCeG1jUDNoTmVWVUZfV2g3dVotR2RHRnprbnBweWZaYnfSAVNBVV95cUxQY2FiNm84UUNBZmtGVWlXVXFZbEtrOVNiN2pWOEZjUXhvTEJlUkZZdUhKRENMWDhoWnVSQUlqYTFhTWlvSkl2MktxOE9QVDJjZDNCZw?oc=5",
-"src": "서울경제",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T08:00+09:00"
-},
-{
-"t": "데이터 지능시대 넘어 에이전트 ‘생태계’ 시대로",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ERS11ei1vM3RxcmZPSHFnR2NPS0tCRThlVDByR3V5SHJGOEt1S29oQl8ybGVkdXdmUWVTX21HazdPaU9UVUtIeE80cm80OHo3V2d6azA2LTloZDRuQjlULUw4TVV5WmZEV3Jxa0JR?oc=5",
-"src": "서울이코노미뉴스",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T08:00+09:00"
-},
-{
-"t": "BNK금융, 국산 AI 반도체 탑재 서버 도입…AI 활용 확대",
-"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0ZW51aDZ5ck1VdFZfem1YSm81WkU3VFFacG1qcncwenFnQTdiQWpoRF9FT1ZxOFE5OXFod2RyQUQ3YTgwb002clNOZ2pfSWR2blE?oc=5",
-"src": "매일경제 마켓",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T08:00+09:00"
-},
-{
-"t": "신수정 북구청장 \"반도체·AI 산업 키워 첨단산업 중심도시 도약\"",
-"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BVW5LNXdOcEJmUUVkeXJfSVFYdVRVNVlpdVpKY1dPUTEzS2gzTk9KamRkdllxMkk0SUVwbVJFazZ3SU1STFBBenpTc1JkeVVOYlFkQU40MEdIOW9YZDhrdXpOTXhFU29LeGs0?oc=5",
-"src": "BBS불교방송",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T08:00+09:00"
-},
-{
-"t": "챗GPT에 카드번호 못 넘긴다…일반·금융에이전트 분리한 결제 표준 가동",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80d1pVeVo2Zno2Q3ozMld4Ymc0Vi1KeHF0aHQ2VnFOeFJ2azN3aHIzRlh4aUs3YUlrWXhMMEswTG1vY0lzSzdaTDhuemR3Yk5ldjh0a193?oc=5",
-"src": "지디넷코리아",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T07:54+09:00"
-},
-{
-"t": "엔비디아·마이크론에 369억달러 몰렸다…월가 돈의 방향은 AI 반도체",
-"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pdXpvQ2RQbTVRWVdmaVZkQldUcXJfV0VRdUdVeFpJT2ZFYWZwWUx0ZGNSYzExTXVtdU5HTzItY244dFV3NS1NTEptUmRIdjFmYV91NEMzeXlYU1U0SlktdjJxeDJBZHIwYmFEWTdPQklQSHc?oc=5",
-"src": "핀포인트뉴스",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T07:54+09:00"
-},
-{
-"t": "빅테크 계약서에 등장한 ‘No AI’ 조항",
-"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85bHh1NUh5U0ozNGZiWllCRjZmQnc1SmNhRl84RHNQbnZwMjYwTWFfd0hCXzJkQ1pFWWZkN3F4RzFkaWt5WXpoVHhCN0JMcjBaZ2kw?oc=5",
-"src": "브런치",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2027-01-01T07:49+09:00"
-},
-{
-"t": "Prime Launches AI-Powered SEO and GEO Services and Behavioral Health Celebrity Speaker Roster",
-"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbzNqZ3JqalY3ZXk5STItNHZBWDlIN2hfTHFaaTVycnBnM3lzd0VLN0V4c0xwd2lzTEdBUEhyUW9YZVBzWU1IVmlDeWRlTzU4X1lPcUw2SlBHX0xRb18yTG9HSWdkZTVRLVl5cEZTSGZMODZBcGtWRVNfZDhKZ3Y3bVlyT1FfVFQxTElVQ2ktWXVuUklTRjBMYnhkS2V3UkRjWkFGWGhrWTIxZ2RocUxlOWRJeVFoNHZQREdKbUxDNUVObEpxemxaS21CV18zRHZUbWgzOGVSbUFqdm9qa1hr?oc=5",
-"src": "Knoxville News Sentinel",
-"g": "해외",
-"q": "generative AI launch",
-"at": "2027-01-01T07:46+09:00"
-},
-{
-"t": "[2027 전망] AI 슈퍼사이클의 변곡점⋯삼성전자·SK하이닉스의 질주는 계속될까",
-"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mUnd0ZGc3V2ZEQU1vTEtyd3QtcHBuRDV6THJOdGtzcGVBU2pFeGlpVll1OGpRbFZod0R0X0p5R1FadXNoSm5OS3B2azlqZ1M2N2JqUm5UWTNFbjY0MThZ?oc=5",
-"src": "포커스온경제",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T07:35+09:00"
-},
-{
-"t": "포커스온경제",
-"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JU292NkNISzNNWXRzcGJkVlg2NjJPQm5pZ0haTTV1cTRHVmYxMmRIbl82UzEzNHJpUGpSNU42SVpoMVQzSGJsazROcEtsYkZRRWZHZmlQbEZpNTZHNGE3RA?oc=5",
-"src": "포커스온경제",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T07:35+09:00"
-},
-{
-"t": "[AI픽] SKT, AI가 결제하기 전 '문자 승인'…글로벌 표준화 제안",
-"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WQ3Vha3YxLTVQeVBQVTFGdzlTTE9uV1ZpQ19NaWxZeWdRR2pqei1LUmRqNTNvclhyYm9SWE1Lcl9fbklNTW5mNGFseUVXYnRXRWc?oc=5",
-"src": "매일경제 마켓",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T07:29+09:00"
-},
-{
-"t": "엔비디아 27% 하락·마이크론 138% 급등… AI 반도체 승자 갈렸다",
-"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oYTNIcExDWTI3OUdOQjRka0xsdFlsMnNEOFJrbklrTEVkOGtBUU92bVRLYUhsQ0hlY0J3YWE3dlJodWx6c3Y0dHZaOEQxSFpnRDhaN1ZlQ1o5R1AtakJaNzlSVDRWUE5WOGVhNlNDVnpRSnM?oc=5",
-"src": "핀포인트뉴스",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T07:15+09:00"
-},
-{
-"t": "[뚫는AI 막는AI] ③ AI가 24시간 직접 공격…에이전트도 해킹 표적",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FaEJDVHBDOUpQSlhaREE0SlhhLUxkTFNPSlV2Qm82QW50ZzZZQW5MaWtEYWJfOWlrazRsckV1SHh3aUI0NmVQSTRLUGRGTldFS0RaYUpLWkd3VkXSAWBBVV95cUxOTGx6TDhVT3pxNjFMVHVEV3UzRFB4TVU5Rmp3b3Y5Sm9XY3JjVkNNTXUxQ2xLbU1UUmhiczM3dWtDZmQtR1FhVEZSN2laN1hFS25DQ1lQLTJJU1VodV9vVDQ?oc=5",
-"src": "연합뉴스",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T07:13+09:00"
-},
-{
-"t": "[뚫는AI 막는AI] ⑥ 공격에도 멈추지 않는 사회를 만들려면",
-"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRZ2hPblBtaWlCdFlJQkVNLThicFFxMzZwc1VQYkY4WkdHZ3VXcXlJNGhTQTc3ajVVV0sxaGEzZ3RnbG9SVmFsQ2hJOXJQc1RaWHc?oc=5",
-"src": "매일경제 마켓",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T07:13+09:00"
-},
-{
-"t": "[뚫는AI 막는AI] ⑤ AI 해커는 AI로 잡는다…사이버 방어 대전환",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EYl9obHl3V0IyVDVycmRZMlpNY1ZvZjU1TkhJRDZlcUstRG5pUFFNbnVQMzZIZU4yS19EemNoWTFSN1lralFRSTFFaXRZbEdyNzVHc2w2elN1ZlnSAWBBVV95cUxOS0FoMGdrekFONU1DLXpEdEZFT1Q0Y0hKRkRnemtabVpQQUFScXUycjJiOWlacjZ2dnVXVUNuZnliS0R0MU5wNVBEV0stUTJYdEJiQjRGQ2xxaTZ4bHN1SXE?oc=5",
-"src": "연합뉴스",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T07:13+09:00"
-},
-{
-"t": "AI 발전 왜 이렇게 빠르지? …작년 업계 바꾼 기술 3개 [테크토크]",
-"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zUHhZdGlpV1VBdDVha1BVNW5kazVob1pIM3JlZnpZdnhOXzhKbGlhZTkxTTlOaklQakFYNTNLckxleU95M0VJc3VQOHVEaGtydjJrMFlMb0RubHFndHBKWg?oc=5",
-"src": "아시아경제",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T07:05+09:00"
-},
-{
-"t": "AI 에이전트 팀 운영...지속형 메모리로 업무 연속성, KPI로 성과 관리",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjQ1ZGTHBxUGxLZVA4ZFBpYUNOcDVVVjFDY0EyeE1VWmNJT2xsS3hFQzUzTU9POTZTWjcwVzhNd1ZOeVFxdm9jdWktYUxOWmpQa3Qyb0VUMldRTjAzNW1hUy15VzFrZGIxcUE?oc=5",
-"src": "지티티코리아",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T07:00+09:00"
-},
-{
-"t": "I wanted an assistant I didn't have to explain things to twice; Gemini Live came close",
-"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kdzMzWW9JWFQySnBKaHpDZGJHMENvbFY3aEtZenJGNGhmbERJclduSzE5bHpHUHROUUxxbm44YTNxOGh2X0w2UFA2U3R0OGFNTkwwcE9nWHFuX0pwRzh6TVM4ZDdZYkFIX0JV?oc=5",
-"src": "Android Police",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T07:00+09:00"
-},
-{
-"t": "AI 반도체 질주와 급락 교차…SOX, 지난해 31.9% 상승",
-"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HOW54eUpNT0NhNkRIM0VQcUxaSkhxVmZBMFFxM1pIMkZpaGlVa3B0TXpZWGhRem9iLW1IZThGa2RSU2libnZPUjZMRQ?oc=5",
-"src": "재경일보",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T06:45+09:00"
-},
-{
-"t": "구글, 자체 AI 칩 공급 확대 추진…엔비디아와 반도체 경쟁 격화",
-"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1haWI0UGVkWkF4T2FfUlN1WTJEREtCZWtrRENKeUZwNGYzekk5TnNlRFhXc0ZtaTEyT1NTcXRPSHNjN3lIaUtHQ0VVOFRqZ2dVS3czMl9vVDZHelJqTGp2dE5hRTRWUQ?oc=5",
-"src": "제민일보",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T06:43+09:00"
-},
-{
-"t": "AI 회의론·유가 급등에 뉴욕증시 4거래일 연속 하락…뉴욕증시 2026년 약세 마감",
-"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KR3BoXzBZRnIxSW11TVZOTDNXRmNwVW0teC1IamdkOWRNNlc3OGliZ3lkaV9sTHNjM21JMEo2Rmp5NlZXQlNpNGJuNjFoWS1mT0V5RmFjSDE4UmJtdVlsalRB?oc=5",
-"src": "디지털데일리",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T06:33+09:00"
-},
-{
-"t": "개인용 AI 에이전트 확산...은행들은 계좌 접근 제한",
-"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UZmlwZ0FUampsY05xdmYxVzVWdkN4Q3NJdVg0UnNtQWNrdTV6UTMwcHRzLXJFTlFHc0NYLWE1ZWZaTnZXbWJqMHZwaVU4MHM3VXdSUlBoNzZRTWk1bWxwSHZhN19XdGJrNGdlRUxYNzdxdUE?oc=5",
-"src": "디지털투데이",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T06:31+09:00"
-},
-{
-"t": "AI·반도체·방산 지원…5대 금융지주 90조6천억 공급 목표",
-"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DQ1lmY1ZSa0MtSkhjUERYaFZXQ2tZRDBDelc4V2JZM0o4TUFhTlF4c2E0LThFajRUMWp6dlJCeG5RR28tRVk4NXJsOA?oc=5",
-"src": "재경일보",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T06:28+09:00"
-},
-{
-"t": "AMD, AI 반도체 경쟁 속 기업가치 재평가…엔비디아와 엇갈린 주가 흐름",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ydUJDOWlXVjBBeDJTenFwNGZRYTlwSkoxTkg4c0tCeUk1N2J4Z2RCWkJqUlhzMWdMTjVpU2pPYlJEeFllV0pFV0V0VFlMLVExUjQzWEVXcU9EaEJwSEVQT1FlalZUcm8?oc=5",
-"src": "제민일보",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T06:20+09:00"
-},
-{
-"t": "[AI와 휴먼 공존시대-일] 직원 1명이 에이전트 수십 명 거느린다…'초소형 기업'이 바꾸는 산업 지도",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wOFotMy1yUERWdC03d3A1RHhETGt4M0ZJVnhSLTVRRjlZZ1JsOW5xb2hXX3FyTktzWjdVVlR5TWRjdzlFR2JDY2NfTzBKRnRLOHJkMDlVUk5uU201NVZWdUFWVTJmTjFnNEoxdlkyakrSAXRBVV95cUxPRkRHSnBjbnJWZ0hFd3F5ai1oc2Y2MnRBOVNSODFULU11eldrWkZlMnd2c2ZtcTFIV19MeTZYREFaZVZZUmFRam40Y3hCZlJGc3FqanJuNjFnM3VNNzlHazdycWtmWFdnRURiaG9ycVBtcW5SMQ?oc=5",
-"src": "포인트데일리",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T06:10+09:00"
-},
-{
-"t": "[AI 프리즘] \"2027년 AI 시장은 끝이 아닌 전환기”...4가지 관전 포인트",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtbU9lWHlpUHB4eHJqVzRjUnhPbGxBMUlFcGt0UDhKSDBSaUJsYy1SWDlnR2xSWnYwZGp0SFNhZFVIVS1SMGlOZ2h3VzEtLVFHdUUydG9KUFJzV0xXcnRxSk1xTmxZbFJlZFZMMkdiT1o?oc=5",
-"src": "위키리크스한국",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2027-01-01T06:02+09:00"
-},
-{
-"t": "[AI 프리즘] 글로벌 자본 싹쓸이하는 ‘AI 인프라’...실적으로 재편되는 투자 시장",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XeGpJdEtVZG1WMjVlMk5Mb1VKU0FuWUdsdElNcEtSMmVFNnM3OVdEOWtyaDZuWXR3Z0VoSFUzSlZ3dEpJWnY5cjgtU2NMaVQ3TnEwREQzRm90cWM4TXdKSHRhelZHLWdkTGxFVDVhb2E?oc=5",
-"src": "위키리크스한국",
-"g": "국내",
-"q": "AI 스타트업 투자",
-"at": "2027-01-01T06:02+09:00"
-},
-{
-"t": "[5대 금융회장 전망] ⑤ 생산적 금융 90조 공급…증안펀드 확대엔 신중",
-"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54VmU5UFByV2JJajI3Um5tdU9UcjRYMm14U1ljTmljaDhMUWNlMEkxUzdwSFFCS1BaOWJ0cjVyM3RudkQ5X29GVE5temdmQnkwS3c?oc=5",
-"src": "매일경제 마켓",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T06:01+09:00"
-},
-{
-"t": "삼성바이오로직스, AI·반도체 악재에도 승승장구[종목e슈]",
-"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNlZ3X2hvaUd4RTFRbGpfS3E1VE44Mm5JSlFZWnNzV1ZjdTIyc0g0VmhUdGd0Umh5VzhxcmFjdmJEejM2eVhhSG9XU3l3bjBuT1NNNk5UQ3Q5X0lYUHU5cXhFVEFRM2NuNi1lSDZkWHA3eWNlUGd1V2tjTnRkNk9DMA?oc=5",
-"src": "이데일리",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T06:00+09:00"
-},
-{
-"t": "AI에 500조 찍고 출렁인 ETF 시장… 본부장 6인이 바라본 새해는",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBycXZtSVpzaFZSYlBvYWprVTd6dno1TzM3b3FSa0p1bXlDd0o4ZEpPcUFwZlNnWUdDZUtlWWY1UVNBQkkxU3BQcG9peTlFejdIRjY0REhRVGEyNDlnMndqbDdQOGN1TUhn0gFuQVVfeXFMTTRROXl3M2s0bjBhWS1VVmlUZHZiekZ4VXd6QWZNaEtRMUNQMHFmWXBmSlVXRWQ2VnFHSTZERWtIYzN6bVVmbW5mY1dvM1d6aHFmNGRaVnBkX1lmUDEtLUI5ZEFHY1VDOHpBb1kwVmc?oc=5",
-"src": "머니투데이",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T06:00+09:00"
-},
-{
-"t": "[2027 미래산업 생존 경쟁上] 절대 강자는 없다…삼성·SK, HBM 왕좌 놓고 진검승부",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oWG5pbGFmZTJBLUloQVZ4bVp0UHhEMU9Qdy1EY0FvMDEwVm5jZ2pud25lT3h3dDVJZnJJN3hJUFBydC0xbEo3UHIzOU1SUnFaZGZrMFZMT2tlaXdaTVJoTWxIVWRubHRn?oc=5",
-"src": "www.ebn.co.kr",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T06:00+09:00"
-},
-{
-"t": "[신년사] 배경훈 부총리 \"프론티어 AI 본격 착수...피지컬 AI 세계 1강 도전\"",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84NDAwYjB4c1g5Z01vR2RDZWEzZFRCS282X2Z1S19Zak95RjBUcXJZSFA3di1ab3NpWkxLOVFjQ25KY3MzTlRjNFY4Yy1lc25kREZfbGdoazdGcXBDNnZyZ2dJZE55ZlZPQkE?oc=5",
-"src": "AI타임스",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2027-01-01T06:00+09:00"
-},
-{
-"t": "12월에만 23% 급등…AI·반도체 흔들릴 때 홀로 웃은 이 종목[종목e슈]",
-"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNlZ3X2hvaUd4RTFRbGpfS3E1VE44Mm5JSlFZWnNzV1ZjdTIyc0g0VmhUdGd0Umh5VzhxcmFjdmJEejM2eVhhSG9XU3l3bjBuT1NNNk5UQ3Q5X0lYUHU5cXhFVEFRM2NuNi1lSDZkWHA3eWNlUGd1V2tjTnRkNk9DMA?oc=5",
-"src": "이데일리",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T06:00+09:00"
-},
-{
-"t": "[직썰 2027 전망] AI·반도체 독주 끝날까…K증시, ‘실적 확산’이 가른다",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uZmVMbm5iVUZFQjNtWDZuMzJQUHZXczFoM1B3TW1GN1BsejA1WXRpX19zVkUxWVhmMFRYTm1xOHpWYjNnbXJUNlZUVDdOc3ZvRHV2ekJTRHVxeHJnMlo0RXl6Ti1jM0E30gFsQVVfeXFMTTdJbmFfYlhrZWROVVA4dkFMU3VNVU56RDhUbHhJVVFTNzllRVV5MHIyWVBPUEVPMS03YjdpZXRyUXNNODZncTVEakhBX1duZ3pndUVOZTl6ekpWaVd6Rm41T1ZoU25KdlZISzNY?oc=5",
-"src": "직썰",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T06:00+09:00"
-},
-{
-"t": "Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month",
-"u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DclNxSE9IbGI1QS0wSzNrNWdLTEFuS3BPTkhmNHVrWmp3Z0lnV01QOGdUelE0UXhUTWxfSUhpWE95ZDJoX3lXS1ZlZUIyLVZtNFlZT0NaMW5XNE9XeHlj?oc=5",
-"src": "The New Stack",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T05:57+09:00"
-},
-{
-"t": "엔비디아, AI 투자 열풍 속 주가 조정…2027년 실적 성장 시험대",
-"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXOUtCMWFoV00wV25xcUF4dHMxS3czX3hmQlN2cHdfWDExTWJqT0l6QlRDaVZVM0s2R2pWeHFVUVVWVkJLYi1Xck9oWVRmNTZVVHBjdUFKTEl3dFViaGU5VWJhcEE3QQ?oc=5",
-"src": "제민일보",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T05:56+09:00"
-},
-{
-"t": "정보문화사, '챗GPT 120% 활용 기술(초기 비용 없이 시작하는 AI 부업!)' 출간",
-"u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CWExCc0tjbGdBaVZ5RzRBSXl1eEMwNWNqaFZuSWk1UmJsLWhScE1TNTh3bVlVQVlsYVFzb3g3MXhRQjF1NlRUQjViUUx1UFZhTFhua2N5V09GTk1NR01rTXlLYTdMVjg?oc=5",
-"src": "씨원뉴스",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2027-01-01T05:40+09:00"
-},
-{
-"t": "Xcel and NRG plan 5.6 GW of new power for unnamed AI hyperscalers",
-"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUXRvY05kcFFyR0tqNGZLZ3FMaTNCT2VVTEV0THNGZzJsVnlEdG5BX0tITmo0R2Z1RDJ3d3ktb1JGUEpRb1JPWmxLbVFPam1yN0x0eFlUS3dld2FMc0tfYVVkQlpBb1kwaUhRSTluTmxfeHpIM0VKUThJeFRJNFlmcExZYmV1VzlXX2xvZnY2SktxeTNOZWdv?oc=5",
-"src": "Beinsure",
-"g": "해외",
-"q": "AI startup funding",
-"at": "2027-01-01T05:37+09:00"
-},
-{
-"t": "새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다",
-"u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TTG1laV8yd3VYNWhEamV4dE03QjNlREhBRjhkMzgwMExwX2dvRWFJbFJFQUVSV2tUWklRbmhCc2F0Z0Z0bHdvMnk1cFFYUEQ4VU5WRmV1N3VFLVXSAWBBVV95cUxPMWkwUzVRTjF1NXBjd3FRcXVZWkZEUUxEVTFHRlR1U3ZqRU1VRUNtTFNFS1JXWUxmNjJUOVRXV0RrWnJUME1fazRpakJ6VDk2SXRJeVJXOWsxRzN2ZlRRS2s?oc=5",
-"src": "연합뉴스",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T05:35+09:00"
-},
-{
-"t": "LG CNS 신입채용에 '생성형 AI 평가'…세자릿수 인재 뽑는다",
-"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Zb1N2RlIzYVBaTzhUNEgwOVVzbTBzR0ZZMVkwcVJ2dlZLSnpydnJoSzNORHRpaVlXa3ZHOThsUGtfSzkwbmVYeVpaRzh0TVpGd3c?oc=5",
-"src": "매일경제 마켓",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2027-01-01T05:33+09:00"
-},
-{
-"t": "FAA, AI 스타트업 에어 스페이스 인텔리전스 지분 투자 가능 계약 최종 확정",
-"u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rOG01NjVIcUtfaS1ORHdzZVJsSm10d2VFMU9CSjFtMURjU0xMNUxjbE1wQkJ4VEZONi1nOE5rdGd4cFI2ekhiX0NuazA4Q1RaNWJXNjhENWVKcllaZ00xTl9QNS0xMWVaR29pOTJXQU1mSGhqMENvag?oc=5",
-"src": "TradingView",
-"g": "국내",
-"q": "AI 스타트업 투자",
-"at": "2027-01-01T05:25+09:00"
-},
-{
-"t": "Powerlaw adds Prometheus and Shield AI to portfolio",
-"u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcVA0YklvckhGS2NHQTR5WUpMbHZrU3VUbFRhVGw4YWtWNkxyRnpqN2VlMm8weXo1RDZHbXJVb2xqQ3M3aXJLQmdMV1N6a2ZqbEljVU5leXRhUzJzb19kUWZzWEwyc3hNcXViOVZ6bzFwMHowYWxsX0phNldhTXN3YkZMYTRZdHZ1NHpuWlgyMkI1aVRZZjk3Q0JRSmlqOWN0YTU5alBOdFNNVzQ4aklYVA?oc=5",
-"src": "scanx.trade",
-"g": "해외",
-"q": "AI startup funding",
-"at": "2027-01-01T05:15+09:00"
-},
-{
-"t": "Venice AI says it crossed $300 million in annualized revenue",
-"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9keDZNX0NKOHdKOHFXd3RSMUVCMXpGMWFDRks3SzA2MWxvSmwyc3locW4yRlVNSDFJSnkyQkxmT0xrb2xTWVpsa00zanFJNWpKV2loeVI5dUtqbVBHMHZsLVB2NGM0SzhMQXBfdEw2MmRLNVZOV2pFQjJSaTY?oc=5",
-"src": "RuntimeWire",
-"g": "해외",
-"q": "generative AI launch",
-"at": "2027-01-01T05:10+09:00"
-},
-{
-"t": "Gemini Live may soon control your Android apps mid-conversation",
-"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16TjJtanNxZmt5MXJ1LUVwYTZfWC0yN05kTF9OOXlMeXQ3ZmVXTm9vSGpDZmRQcUtVMnVTa0dmUEZ1eVFCekNmYkNmcGhYMzN2aDlyM01hcmVLNVZsSWtST3VUWTREWWZjc3AwREMyTQ?oc=5",
-"src": "Android Police",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T05:09+09:00"
-},
-{
-"t": "[美특징주]AMD, 中 반도체 수출규제 부담 지속…주가 2%↓",
-"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcEk4U2NwYk9XQVZVMjh5NmZRV2RHZ2FpZEttN0x3OGR0d0QwakJVRkkwLW8wc0wwbmRrS0ZwWFVWZUI0U2t0cTcxN2c4THpwbV9NcW16M1N6UWp2VkJybnpqX2dDRktFYk15VDVrd2xDM2g0bHQtb2MtWU9IQTE0bQ?oc=5",
-"src": "이데일리",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T05:08+09:00"
-},
-{
-"t": "Google hacked: Code stolen from two Gemini models",
-"u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5",
-"src": "Mashable",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T05:08+09:00"
-},
-{
-"t": "FAA reportedly finalizes warrant for up to 10% stake in AI startup ASI",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOblZlQ3R6S0VRQlV2SjdBcTZrbmRmMURKRV84b3Y1MUJoT3o3WHFZejB2Nk9QdGRRUFdJLWNpNmF5SEVmWHhjMUxTRkFFVjNzeGZPdjN5SFVSRWx1b0REQUoxZVU5UG9teW1IcTFQek5BaERxLWYtM0RnYXJENzVJdWZ4aWdlVW4taTQyc3doOVo1ZnZ5?oc=5",
-"src": "MLQ.ai",
-"g": "해외",
-"q": "AI startup funding",
-"at": "2027-01-01T05:05+09:00"
-},
-{
-"t": "중국 기업 '로봇 뇌'에 1.2조 뭉칫돈 몰렸다…투자자들 왜 줄섰나",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhUXI5WnNsejdrOUR3VExSaHhnaEc4R29fZkthdjcya3ctc01xWEFWSnhZSVZRcmxybVJacUF2ZW5xVkRIenZ5UUtvcHh1VjdrU1UzY3lRS25oaWtMNkltbmdJNDlUY2RGMFHSAW9BVV95cUxQdGl5NHBVNU1RN3M3Um44Z3VQNmxiTEFkZmVQTlRpOG5jS0VzTkNuZklhRmx2STk0WFlSaElmSGlQUEZtckEycjlPS2JuUHVNSEN0YmhyYm81XzNMdkxHT1pHVUJTVWFjcGdzU2tXZWc?oc=5",
-"src": "머니투데이",
-"g": "국내",
-"q": "AI 스타트업 투자",
-"at": "2027-01-01T05:00+09:00"
-},
-{
-"t": "반도체發 투자 여력, 피지컬 AI·로봇에 집중 투입해야",
-"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2lJbjNnalVUT3I5NlZfTW54LVh3clc0dmtkTEhzX2phUDVNazQ4UV9GZ2ZpVUhqdXBGTFBfTzg0d0otWV9UN1oyZ2VMZHI4NDVGbzM5ZW93Y21CT3lVMmo1ZHVHX2JOeEN1MmtuLU41TnZDOERyVUFNOVg5TEVlZQ?oc=5",
-"src": "이데일리",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T05:00+09:00"
-},
-{
-"t": "4대 그룹 총수 새해 화두는 'AI 전환·신사업 가속'…미래 주도권 총력전",
-"u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrSTRSVm81c1lvT3FTRjl2RWprdUhyWV9ENnhVZ1dLTDRGTFRmRXZDNTFXeHk5N182dHEwbHhQYUxCZmRGenNXT0tZWl95cUI4MEdGaEVVa0ktdnJSbGRhMtIBeEFVX3lxTFBqd2gyM1lNMzVZOVljZF9qNWR5aFI3S3pmYTZjbDRDaDZJQ2dfTWtQMjJ2d29TWW5jSmVwTzNxSW9kWlJHOVJKM2ZyZHozUkVKNkFFdWdUVUxLSU1jc3NSdlQ5bnZTMXhhUi02MG42X3pHWHhmbWZ0Yw?oc=5",
-"src": "뉴시스",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T05:00+09:00"
-},
-{
-"t": "Where African tech investors will put their money in 2027",
-"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeTloWS0tbVE0TzhCa184Y1FBQ0EtUU9QUzlMS29UNE9kVXZtSkNXR1l1MmRUXzUtTUdubkJrdUxBc3JYWERqQVFOdXNqTUtPS004TlZzLW9uUW4zWXF6N1BsdmRHRHpMN0NjbWNLeGlGV29wVDVzRjRVMUU3WVlTYkVqbXotZUowNnlNZA?oc=5",
-"src": "CediRates",
-"g": "해외",
-"q": "AI startup funding",
-"at": "2027-01-01T04:54+09:00"
-},
-{
-"t": "Gemini Predicts How Much of XRP’s Lost Value It Could Recover by 2028",
-"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcHM4OVZTd0JJOV9FbzA2RjFoZ1BrSE5yTC1XVS1SQkk0V0huVkxXQlVsak1xQXVUa1YyVGVIMmMxb29kOU1raEFCaVdTV1F6MFFlUkhTUVNGc2pEdHRTZXBndVBFenhRbWltcDJjSlVnY21xWDdnMDhKek9SRGtEeF9zUVB6U2lTZG83ZkZXZi1yZlVrSFF1M051U3lLNGhLM1RFNi1lUzcwR2hZSmU2WWNnNHBTSHB0ZzRNVkRvREFPLWt2eHc?oc=5",
-"src": "24/7 Wall St.",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T04:51+09:00"
-},
-{
-"t": "Bandicam Launches AI Flow to Let Creators Save and Reuse Workflows",
-"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaEVSeG9CUXVZQldGSWlfclZ2UnlNaWxvY2RrOVBoWHdlTzRYZFRkXzVSSmpmZ3lOc1N0dWlSYm9WQ2Q4VnR3dldaTzVOYVNzVWJFY28wc0Z0aU1QT3g4bzFhUXZ2QWtuQmRack5OQW1xdlhGLUh5R2hUdHAtY3NlaGJQQmpqelFyNTFTNlhTdURuT1hobGZxUWlVOFBDQUxKT21BQUxB?oc=5",
-"src": "The National Law Review",
-"g": "해외",
-"q": "generative AI launch",
-"at": "2027-01-01T04:50+09:00"
-},
-{
-"t": "Fable Launches Without French, Italian or Castilian Spanish Audio; AI Clause Dispute Reported",
-"u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeXVvSDdEMUZaeHpNY1o1bUxfN1NoQzhQdWZmN2s1bkZxUTZzMUlyRW0zZVhrSUVzbFdXT1JKdHA0aFdlYmhFamZUazRHZjZRQW9IRUpPNUlYZ1VkVzFRNWFfTnZkUGtHM085bnpVX09uRUVUdDFkZDVvYVJNZzhKYmRMREhiSVFoVkVoMDZ0b1h5NllDMzlVcmltRTRfS2JUc0d6RVlEckV1aVRqUEZFeWFObUw2WUphaGpBdlRVLXZXZFc0NWcxUWtsWEVnVXY1b2VMVFBlVUg?oc=5",
-"src": "Windows Forum",
-"g": "해외",
-"q": "generative AI launch",
-"at": "2027-01-01T04:37+09:00"
-},
-{
-"t": "새해가 설레는 K반도체 젊은 주역들… \"AI 똑똑해질수록 우리 칩 가치 올라가\"",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aYnFlTTBuN3R2UXR4Q1h1UU9sTlFuUEhGazFsM25scW5tb2NIbXEwMllXemZEUmZyTnJJY3o5bTJMamxuaFd1SGxhUm1teTVxdmNxTnNsWHJpblVDTzZpNnRjSXh0Ympxb0JSVEx30gFzQVVfeXFMTklpY1FGSTFmWjBRZXR3THBKMFRnQU1PRUxMQm5fSjBzV3hmX2JKTzZtbll6OHY2aHVCSDZkY3lJM1N3a2hyUEtFVkR4RHFQbU50NWFuX3g0TVF2ZDVoYXVrOHJlV1lyU3NiVFlBTFhHRHlZaw?oc=5",
-"src": "한국일보",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T04:30+09:00"
-},
-{
-"t": "'어게인 9000피'? 코스피 새해 전망 보니… \"반도체 품고 코스닥 보세요\"",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBldkJtbVk0ZnZaTXJmX0ZsMUdtZmlyUW8yc2tEdDdqQll2SVhzS1hKQXZqYlZleUxndjBtYWl3dzlMQzFSVGxxeWxNU0hYWG1McnRFRE1aWG83d01DcE12TlNSYzFfemhPTHdUX3VB0gFzQVVfeXFMUHRaZ1dPby0zM2V4M25zYW9CcXBsUGtXQ1dYN2hYeExQRzdWOFdWZWU2UGRWOTJra2xLeG9FbWdkMERKLWtQUWdCZnh1NU5SbTZ2VGZ5dURlV3ctdkY2NGV3YzVYaWl6YkZnQnVyRWs3UWhsSQ?oc=5",
-"src": "한국일보",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T04:30+09:00"
-},
-{
-"t": "Xbox reportedly canceled Fable voice acting because of generative AI training clause",
-"u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMzZlakxENVd0OEpSNlRGcWZOci16M0t2b2Z1ZU16X1FtQ2RudUxWS2czMXBoX1RCTGw1TEZ1R01wS1F0b193YzBjeHMzUWJNVW9QNGdjdGluZW1YSTJBbFVKdHhveHEtYjIyTWJpSEtJN0FZMVpzU1lyRVZNRl95Q2twWHB6dDU3Rks4UUdLMGwwdkttNGtqS05EOHNvVGVsMVNDOFQyRkVMMWFocDltX1Ffd3FRRHNkQURGd3g0TThHQ0doMUx0TQ?oc=5",
-"src": "Notebookcheck",
-"g": "해외",
-"q": "generative AI launch",
-"at": "2027-01-01T04:29+09:00"
-},
-{
-"t": "[신년특집] \"AI가 직접 일한다” 금융권 AI 에이전트 도입 속도전…보안·신뢰 과제",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xRHNvSGhfM2pJb1VoU0Z4RDlRRnVudVA4LV9rSTVRQUNzN3NkOUtpTjRQZTNwWE14UnlqNnRnSEJkVWZVUmV0Ui1aeFl3LTY3R3VmbGlaTEM1RGQ3MzgzZjJaOFBXbjJzekgxUtIBcEFVX3lxTE85cUVGNVFOY2o3WkM5U3FfN2F3YnNTcUNQMWJKM2ZBbkFWYXdTZ3V3eWU4S3c2dzFtRnVFdUs2b1R6MHFHd3hiX2ptNndRQ3VJTGpXQUVXYzJ2d1BnYWk5bnpQeHN5TXIzRUNjWGhmRXo?oc=5",
-"src": "글로벌경제신문",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T04:00+09:00"
-},
-{
-"t": "NSA Encryption Warning And Google Gemini Hack Push IonQ (NYSE: IONQ) Stock Price To A Second Consecutive Gain",
-"u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZGNtYngydkdLakVBNHhvdmMwTTZodzQ1c1A3NlB2SE9BV2JZaFk5OEMxTVJTdXJxVnhjVWlnMm9pa1I4S3FINVNodVJ4b1NEdUpQUVR2dEhzWUJTU3czUHRHd09rQkd6XzB0VWdRNF9uNVJydmVqeEgwRW9IVnlRNnFNV0QyLWpoaVZLLVhZMG1Ub2lWdDVuN3BLOElIV2hydTlQNHREa3BIQURUY3F5NGFjUkVRN2RoLU05SllwN1FIRWZhWTFpNDE2TWZWT0Noc0JEX21kYUM0ckQwR1hoWnBMMUV3d3Nhb2lJ?oc=5",
-"src": "Foreign Policy Journal",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T03:50+09:00"
-},
-{
-"t": "Reddit CEO thinks AI will bring more jobs, not fewer",
-"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jTXNmMWlLRGdMaDQwY2gyVXI2TzRoS1BpbVlsM2JPQnV4WENKZjJUd3FiNmp1SjlqOFFYcUVxeUszZ3hLeUNFd25vMGZibzczT3dQMUxDQ2V2T3V2WmVQbzdLTVQ2TmVWc2lvZWVwM2RmRV9GUHI4Yi1n?oc=5",
-"src": "AOL.com",
-"g": "해외",
-"q": "AI startup funding",
-"at": "2027-01-01T03:32+09:00"
-},
-{
-"t": "The AI graveyard: a running list of projects and startups that didn’t make it",
-"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnpxRFVvTlI4VGRhRUtkLVZQMkluMWZHTmZXOV9Ob3hXYXM4X2dobjR1WmZKR21neFlvQ09VSnY2Sm16TWJTLWEzMG5ZV2c4alpXVnB1OVNkOTZ6WGRGZG8wSWtlRzgxdlRhT19NY1ZRZW1ob2VOOTREMmxPSmpuTy1fQmljMWZkcDBDZlJhWWNGQmIweVI2eV9BcXFZUi00ZUZzdjctOWl0MUM4V3Fz?oc=5",
-"src": "TechCrunch",
-"g": "해외",
-"q": "AI startup funding",
-"at": "2027-01-01T03:30+09:00"
-},
-{
-"t": "Cyberattack leaks code from two Gemini models",
-"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMk5mdzNlaTdXMno2QkZ1Uk12R0lRa2hfOVh6aUxIRWFhdDMtQzg3SUlQTW50Vmh1c25RYy1iZ05Wdm5iU3loZ1I1b2VoeXFzREZvTEpFdTZpRGdOMUpac3NKUS1YWmVXRzc3dE9lcXpuUU9tczkxOGJWNFlnOVdCS1cxRTk1N2hXNVV5VnNvVy1uZGgzak5mY052MDkySUZUMHNvQUJGeGdvWGcwcnJF0gG0AUFVX3lxTE9zUU9QSml5Znk2QlpwSWlIbE1UQkctaS1mc3RidDZYTV80RTd6dDVXRFRwUTU1eXY1dzllRnZUUTFXYVZtSGl2R2lxUW5mOUY3cjl3VFlnQmNId3EyMFpsdWdSLXpqYWFFN0pidHdreko3TW1TdVduQVFNRHp2QXJuQTVKSWhvV2U4WjRQRXNmX2FjMm1ORU1aSVg2Y3MtM1pHNTZiOVB4Mm1uenoyVUo4Tkw5Tw?oc=5",
-"src": "ET Entrepreneur",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T03:21+09:00"
-},
-{
-"t": "Google Claims It Suffered a Theft of Gemini Model Code",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNjczOVVWbkR4RVpnZVN1NUE1eUdUQ3NPY0lScjF1X1JEa0NRNDM5ckNtZy1lYWwta0dlVkV5aFFJMUNSYloxYUZQeTJjZXE5WENOMHdIVWZaQjhGQzVscE1MLUpHdlp4T2F2dF9YUjJ3SlY3YjdBMjVJcjZ5Mmo1RmduM3V0X2pRRE90allBWWN2dw?oc=5",
-"src": "Brief IA",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T03:05+09:00"
-},
-{
-"t": "AI 에이전트의 계약 공격 1회 비용 1.22달러…해킹 건수가 2.7배로 뛰었다",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QMzdBZW55VlpuZHVoUkVZUWdSLTRFelJtTXdlNWNGMWpSbUhadExYQXpqanU1VGpGNFdGTUh2dHpQR0NWMGotU3I0c3d6R3VJQThIdFlB?oc=5",
-"src": "위키트리",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T03:02+09:00"
-},
-{
-"t": "\"옆 백화점이 더 쌉니다\"… 이런 AI 비서를 네이버가 만들 수 있을까",
-"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY1c2NUsxM1hFc2JMU0NwY2tNUFpIWnZsbjBsM1AtdGthRWJJOUYxUWpPUFBFalA3akE5TDlqTmRaQkV2WXkxUVM4SnNQVlY4TnFTWGFMOTFkUjBTaWI0OEhxM0xZeURJVzV6MkRqenEwdmxvMWkyRVJvbWRFRHhVMEZkSQ?oc=5",
-"src": "조선일보",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T03:00+09:00"
-},
-{
-"t": "AI 에이전트에게도 '인간 중심 디자인'이 필요할까?",
-"u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05SGNrQlo0U3Q2X2RKVXRwOFNHakhOeHg4LWFieGFXMUIwVm1XOW80MHhvcHkybnVNQnJRWndERGNKaGVrMVNkVkRZUTdxUQ?oc=5",
-"src": "브런치",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T03:00+09:00"
-},
-{
-"t": "Were Gemini’s Weights Stolen? What We Know About the Google Hack",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZTFKdm9URGY2WVotSXFrbTJ6NlpMSW1BNGxINUJMUUlIUUFGYnowTEZYcmxUOEZLUTJvLVdROHlSa090Z1JwUVNva0I1Wk9IQnBfWU1WN3M1QzVGMllHUVBqZmowbFIyQ2VkcW1uTlBXNWtDakZRLTY0ZHBDNzVtdU9JRTFBWnE3M1k1LXdCMXpUTUp2TUYwQkliOEl3VXVoSWw5T0VCeWxuM3F1M1FJVE16RzVTaDJ1NEE?oc=5",
-"src": "Medium",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T02:55+09:00"
-},
-{
-"t": "How to switch off the ‘write with Gemini’ pop-up in Google Docs",
-"u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU3hSY0JKT3daa19HRHFZaXFCMXJrZVg4R05KYTVBOE9vZ282UzZ3U2g4aDNQMjNEam02Ny1XOXkzXzZLaWlvSVRITldPb1FUb1o3VnpzclNjVlBDaFg3Q1pkSmxTeDgxSWpiU0FLaXZXNTFJWWVXNjA2YjcxaUpYSmJLUnVrN1BrSnJnQzBKTVZ1UQ?oc=5",
-"src": "Arageek",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T02:40+09:00"
-},
-{
-"t": "DB증권, AI 투자자문 서비스 '스윙스타' 출시",
-"u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51cGkwb3B3X25FQ3pHUFdrM3JyTkpMSVdVUHUwNFZIVnF6dDBvb2pYRmt5OG9oZVJfdk5rVmM2dTNLWUYwUjQ1SHFrXzJ1U0VxbXBJbjMtbEJTUG5mblk2RlZDMHp0U3JI?oc=5",
-"src": "TradingView",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2027-01-01T02:37+09:00"
-},
-{
-"t": "DLI-backed C2i Semiconductors raises $15 million from Peak XV, marking largest funding round for Indian chip startup",
-"u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFVfSTY2U3hXSXZQLWhPejhWakJWSmw4elV1T01yRWdWR3lGZ0hTVGVxRjVBb09JVFlMQm5taHROaFhWRFViR0dWak1CM2JnQ2tEenl6dzlWSThJSVNoOXZVcWNMMkJCX0xmLXNjZHFJTE5sTGJoU1lBSXdBeTg1UjJLRGdienpvVDhzMDZZZUhSS0xaSENiNm40V1FXdUR6UHc5d2VJYlFGMDVCZEg1Ty1NZm1BMEhZSVQydTQ2eVJfUFRJNTJBVC1XanNZb1owdlFYNEpkVQ?oc=5",
-"src": "DD News",
-"g": "해외",
-"q": "AI startup funding",
-"at": "2027-01-01T02:35+09:00"
-},
-{
-"t": "Nuclear energy boom: AI power demands fuel a new generation of billion-dollar startups",
-"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdUNvVTNQYmQtcXEzcG1WQXBQTGZyNkJ4cUJxbzRSRkVqRFppRkJ4aUZ6d0JmRlYwQ3Q2VFdyeEJTS0E3U3hTUzBIcjU2bnZWMTlOd1FuaWE1S2h0NnFHcDZqWGtDTk5rZ0hYdmtIT3FuQkJQUWtfcDdnVllEYzg2cXBTWk01NHJqaFJENG1OekFERTJFci13VEdlYk84RjcxMlJEZGdrY08ybzFveElEc2s0clF5V1h0My13dk9FVHFiMUU?oc=5",
-"src": "Digital Journal",
-"g": "해외",
-"q": "AI startup funding",
-"at": "2027-01-01T02:29+09:00"
-},
-{
-"t": "2027년을 달굴 'AI 에이전트' 트렌드 | 미라클레터",
-"u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBZzNIRDJfSXFsWGMyNXVubmlhNzluMEVhekxaSDJua0g1WGxHdVN0RHpzTE8zSXM1enl1LTlIenRXSTU5Y1dVY3NFVFlzSmZ1YUlN?oc=5",
-"src": "매일경제",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T02:19+09:00"
-},
-{
-"t": "Privacy Tip #522 – Google Gemini + Carbon Code Stolen by Hackers",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS1F6QTVSNlBCaW5lUGp5am5mSzE0R3JTR2RlZlNLblJNamRxZUk2el9lMmpISktPRGtDSW5tVTJxamNUdjNFY204WVNpQkZEUFpob2pPelYyaVRjRlUwWHg4elJJczFLUFZlblhOY2xGMWFqaDdXc2NqcEtCbTZNLWN5MHRCWFJ4RWNNS0ZHbm9fbnPSAZgBQVVfeXFMUGtkNmIxOXhaUDJST0UwMVZHWjIzTndHLWtVTW9tUlJhcVFPSmVhNGlSZlVvVDRDOXpNWmpWRmFZN1ZRMmY3ckpKWEx5NkdPSWxBbjQyUXVxSXUzRS0zNVE1bjU3ajJYZ1ZJWEJIZkQ5NTF4NWU4TjZSRnIwQTQtUnpuRmdQV29sUGFhQm1CazBjM01LU2tXNHc?oc=5",
-"src": "The National Law Review",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T02:17+09:00"
-},
-{
-"t": "Anthropic Cyberattack Foiled, Google Gemini 4 Code Stolen",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQellIN0ZQMHFRQUJ5Wi1Jd2Rka3ZXbWV5alNsbHEtTjNsSkhXSTM1SXZTVmRkdTduTnNMYnU2ZU5qZ3dlcnNsMk56ZUZ4ckdoSXZNMmZDZ0pYSVhEWk8wdFVLbkJSaTZ6WmtkVkd4WWtBcmxUdjBEZ1lQanRwSGJHYzMtVmE1UkctZzAxVENkbnZoVlhx?oc=5",
-"src": "Meteora Web",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T02:16+09:00"
-},
-{
-"t": "22화 네이버 버드, 다른 AI 에이전트와 뭐가 다를까?",
-"u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SLTRMdnUyYlBqcHFWV1ZLUkVCOG1lbDdGSGhCamIzOFhnWWRxM0JOSEg4ekE5TmkzZXo5YWcxalNlQ2hoc09fRHRWOGZRNUpt?oc=5",
-"src": "브런치",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T02:08+09:00"
-},
-{
-"t": "What Gamers Really Think About Video Games Created Using Generative AI",
-"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeWlGSG9CNlBFR3hfTmZCRUVxdDU3S1dOLVlpQ1RxOWc3Uk1BR3BDZDI5UGtKZ1Z4UkJ6S0JUTHFsbUdPUzdKbzdSTUhDNTZ4SnNhaDlIX2VJNkVlRlJrN0swY1JqbjVWNUVwYVFSX05sRFoyMHNjZ05sWDE5aWdzTC1yeW9rS2VNSnFfSHQ4V28telJ1alpsX2c4RXNIZFc1R0J6LVlB?oc=5",
-"src": "SoaplandTV",
-"g": "해외",
-"q": "generative AI launch",
-"at": "2027-01-01T02:06+09:00"
-},
-{
-"t": "Google Reports Gemini 4 Code Theft; Anthropic Says Attacks Were Blocked",
-"u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkp0S05Qa1p3b3lhZWt5X1diWGotR216ajEyZ3NIeEZZelpMS1ZxUm9pRk1fZWZ4LTdrNFJORkkyMmNyWEhYbXZ3TXZuTzEwSVE0SzRyT0RpUGRmd2h2TVc0ampNV0lsbTlTNXVkdmlHSFRLRXgxR2ZpaDRrMFZYSGF3WG9TTnRmbmZWZ3hma1c5WXcyVkpDT0pFWC1nLU5UYzltZWtFZ2k3Y0FrSWg5Nkp2ZmE?oc=5",
-"src": "Windows Forum",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T01:39+09:00"
-},
-{
-"t": "Hackers targeted Anthropic in Christmas AI breach that exposed Google code",
-"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HU1dkb0FtSUdOZ2c0WEZpQWxOT21lSmJrR1llUzhROTVRdGllVWVQbExkMjAzZW9MTE1rNF9tYVVHeUcwUGx4Z29aQU8xQmEwMWo0Qmt4bFRpZG9QTWpVRkJ4alhUazQwXzZuWHZUcXhDcUo5MXR2RHpQM0o?oc=5",
-"src": "Mashable",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T01:35+09:00"
-},
-{
-"t": "Gemini Live Could Soon Tap and Swipe Through Android Apps for You as You Talk",
-"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10dTVYM3lOWFBpMXhTcm1jRnliS1MyNnNUZ1NFeEFzNF8zdGNkc1piTUVSVDVsTXZUczJkclFIY3NSV3BRWGVXYkVxSFBNQkNIbWJCVWN2LU5fbU1wQXlsS183aHA4Q2tZQ1lIdzFTcmdyYVlOV2RVbWZ0eEdyZw?oc=5",
-"src": "SammyGuru",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T01:22+09:00"
-},
-{
-"t": "Stock Market Retreats To End 2026; Cybersecurity Surges On Google Gemini Hack, Oil Prices Leap: Weekly Review",
-"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVkJ5Mmg1ODg5QVphTzF4aEoxczZBWTVzYkgwOWhMeXp4TnZIakkxREJjRVdsZGNEUkxiUUNybHRmWkpDa2RxbEVzLXZvajBBQm9BWnhQSjFfS19YVlEyLTNRNEdjbUw3anh1UVNvYUFFWS01eWZJeVJDM2xsakVya09PRkVqM05wbTlCTnl6T3hpLTdCTk05d3owd2ctX0RlOE9QbA?oc=5",
-"src": "Investor's Business Daily",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T01:21+09:00"
-},
-{
-"t": "후지필름 립코드 종이 문서 검색 요약 기업 서비스 출시",
-"u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOelI4Z09WNnU3YXZMcVVZb1R0VUpjOVpPb3ZuSEprWjV3S2ttMW15QS1sSWJmUjg3S2FVREZ2UXdPdERnaEllV3hxWDRJcjA2RWkweWQ4VHRpdnkwRThZdkpwQzdHYTFINjl3SkltckVHUEpBekQxMnNOTEhfelRId0Z1SmRrQQ?oc=5",
-"src": "데일리바이트",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2027-01-01T01:21+09:00"
-},
-{
-"t": "텃밭엔 AI 허수아비, 손안엔 디지털 쉼표…아산초 전국대회 잇단 수상 > 뉴스",
-"u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03a3dneGVmRzNoQk11WXlrQWRZbnUzVllucGRkQXA2UDkxUWw4MmlxbEZiZlZTbWZSQnc5WXRuYTR5emptWjRJbUV3RQ?oc=5",
-"src": "더코리아",
-"g": "국내",
-"q": "인공지능 활용 사례",
-"at": "2027-01-01T01:14+09:00"
-},
-{
-"t": "Anthropic confirms failed cyberattacks amid Google AI breach",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcjRsY2NGRW1zaTN2MHhsd1A3bnYta2VzMk9oMzFzYzRzbWc4SmowYV9OVDYzcU9tVnB1dHFPZmwyQzB4NUJkVW43b294R1dTV0ZNZUNYa1RqeWJOaXV3TW52V1pzR29SaXFzck1NdDNUSkpCX3owbkdvaWVYUVk0OHl1ajNNaXJ4QVZ3NURzSXZKNy13cHlTcDNYVUtReWpoNHJGRVB6enlGajFM?oc=5",
-"src": "BleepingComputer",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T01:14+09:00"
-},
-{
-"t": "Google Gemini Hack: What Was Stolen and What It Means for Users",
-"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdlM0dDVja1RTTXRSVG96UkFSaGtfcFpiTDZicFdOa21UOVVpQlJsQmpaQzVUd1lxVW9yUUU4NEZxZXNuQlJXTnFXc0czSEh1Ynk1VlpFY3hNV2xOMk44dXU0eWRua1h2ODItQ1Q5clB6cmhlOHlJazA2X2M3eW9pQnVQaE95MHN5VHZTb3diSDhWSzdudXlmOEktVzdBbHQ3TFJNcUhPSVA?oc=5",
-"src": "Around Prague",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T01:06+09:00"
-},
-{
-"t": "챗봇 넘어 이젠 ‘AI 에이전트’ 시대… ‘피지컬 AI’도 성큼",
-"u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hc3VDZkx2WGpSRWxIQXA4ZHFsc1g5dFZWeGx2blk3RHZZR2tPQkdHS1Q0VkZmeXlSQ250R2M5eDVQWDdqYmlqWWUzd3YyQXoxYmF1dHdn?oc=5",
-"src": "미주한국일보",
-"g": "국내",
-"q": "생성형 AI",
-"at": "2027-01-01T01:02+09:00"
-},
-{
-"t": "Best Agentic AI Startups: 9 Companies Compared by Pricing and Valuation",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWW9wQjR6ZThpbzJIb0VpdWhXM2J3ZEtJQWd6d1lNRmFVeDBBeDhBXzdnSXZ5cmdTRTVvNHUtVEJfRFIzclQ5LTRHZkYtZW1HUUFlbVdnR2RxeXlLWTJyT3RvRzVmOFJZcG1WcXNZYmRxQnlvQ3JPUFkwcnE2XzNzUmlYZ05sS0FULXVfSmdFcUc0WTdiOXdOWkJhaHNicVU4QVVUYjk3MkFNX0I3QnVaeU03NExvbWZPU2c?oc=5",
-"src": "AI Funding Tracker",
-"g": "해외",
-"q": "AI startup funding",
-"at": "2027-01-01T01:00+09:00"
-},
-{
-"t": "Nearly 190 new unicorns were minted in 2026 — here they are",
-"u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWF8tVnBzVHI0WlJfQXZ3b1J6cUhBYmIyMEVWTjZJeW9lbk1wNkdteDBhX052c3NVdUpNRzREMC0zSEpKVi1WaXlKRllQZlU1b21sRzlId1RES3UzLUdNM0lWcnlCeXJlMU1mdWd0TUZHbHdZemlTeVhkMXp1N1M4NmdiVmdlM0NyeFJISW1jMWFfV3hBcUE4?oc=5",
-"src": "TechCrunch",
-"g": "해외",
-"q": "AI startup funding",
-"at": "2027-01-01T01:00+09:00"
-},
-{
-"t": "Microsoft AI Chief Warns of Self-Funding AI Agents in 2027",
-"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKd25FREtsWGM0elIzX0ZkM1IyS3lZMGk5X09YbHB1cUNWZnNtMHpsT1BFZFEzUWpzaFF6MHJtS0pSNHJpdlhLb00yNzdxVS1aV1M4c1FEa3duMEpIT2c2RUhwVGVldw?oc=5",
-"src": "cwibc.co.id",
-"g": "해외",
-"q": "AI startup funding",
-"at": "2027-01-01T00:58+09:00"
-},
-{
-"t": "인공지능은 독립 연구자들에게 새로운 기회를 열어줍니다.",
-"u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QdEd4REYtNDlHUFVZVmJfa08tamxJaU5NTkFGZlVUQkFGWjJ2alkyeGh2aVlfQmhLY1FHSHh2VUNTOVpKSHFEa0pmQ01xbHFwbmItajFNTDc0VTY0cmlLZDkwamJaWDNKWVBlM1lldktFY0t5dTVsa2tqalpLaW8?oc=5",
-"src": "Vietnam.vn",
-"g": "국내",
-"q": "인공지능 활용 사례",
-"at": "2027-01-01T00:41+09:00"
-},
-{
-"t": "Why Google's Gemini 4 security breach matters",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTUE1S25zY05HeXFIWVRXT0Y3RlJfempxVlJBU1dKU1duTmhVODl5QnM4SlVIMnhqSlA1bHF1WnZIOFpBc3FjanE1cjFsaWdOcjh5WlNLdXR3OFowRjRpU1NlMUlxdGtyOWRlLXhFdmZuQ0xiX092QVFpMHNiV1BsMTFFWDhJRjZSenJGb1IzN3RkVXJHT2c?oc=5",
-"src": "Yahoo Finance",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T00:39+09:00"
-},
-{
-"t": "AI 에이전트 2,047세션과 보낸 한 의대 연구자의 2026년",
-"u": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBPU1c3NndRbkZlNzdSMk43dUZJdnYteGJxMTdTeWFxWU55LVlGTDJPalh3SHZQQkJ6eHNj?oc=5",
-"src": "Howl.Link",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T00:36+09:00"
-},
-{
-"t": "‘팔방미인’ AI 비서 찾는다면 빅테크로… KTX 예매는 ‘모두의 AI’만",
-"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVBodFpKejZpZXM2bTBpZDJyRjdGU2k5dUlrOVFIcFVZbjZyYkVXWTFBcUwxcDVJLTNpSVltNV9rSWlUVDhtd1pzcl9vZ2tiSUJxQW4wOXNYa0tPTXRHM1dBMTN1bzJxc2xoOUVJa2F5ei1mSXZHckZ4MWtSOG0wSFZQUQ?oc=5",
-"src": "조선일보",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T00:35+09:00"
-},
-{
-"t": "초지능 AI, ‘공장 일꾼’ 휴머노이드… 새해 AI는 세상을 어떻게 바꿀까",
-"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT3B5XzlwU1UzaFJ3cWFjdFRaMFlueVlnam95anhFT0JMR0x5NDdYZm5KRnlYWm9rOTdlcWlQaXcyUWYxTldBZktGdUg4bzVHeWpBeEhOYzdLdWlDdGlsQ3lnS3VKOG1hU0REVEhYUTdiR2tYSnE2YkIwTTV2VWhOTC1NVQ?oc=5",
-"src": "조선일보",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T00:34+09:00"
-},
-{
-"t": "FCRF Launches India’s Premier AI-Integrated Certified Ethical Hacker (F-CEH) Program",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUllxVEtRX1VuU1FaV1ItTnNjTnlzUDBZWDVjd0I5MkJsSnlvdVZoTzVVM2MxMWNiSDliUjd4UW9VSWRSLU1KVW9Jek84Y0RWTUl1Z0xnNlhJMlg0ajJkQk9jaERCalR6UVJjcTkxYldUbU1sYWNwdF9OSVRLbjZha1lIeTEtNkcyVGhIbVJ0VWZyV21kTEs2bEhXRTRNRnZuckhwaGtBaw?oc=5",
-"src": "The 420.in",
-"g": "해외",
-"q": "generative AI launch",
-"at": "2027-01-01T00:32+09:00"
-},
-{
-"t": "Gemini API Pricing: Flash Models Double on Jan. 1",
-"u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaTVmeXdocVpWVURtOW9wVW8yWEdtQ0ZqTGw5SGxzZjJDRWo2RFgzbkVKbFBITWJvaVNCaFQ4bUl2d0JuUEkwVUt0TWp3c1owM0czaWx1RU1hNnYxNmxtaEVsaGxGQkNHdl84dmVoaERVaWlRNGVldGEtVS1mS29UemJjdGsyc2ZseHNiNGk5cVgwQkxm?oc=5",
-"src": "shattered.io",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T00:30+09:00"
-},
-{
-"t": "Group Bayport Launches INNOVENTOR to Support India’s Start-up Ecosystem",
-"u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdkJKeHljSkMwVFlzQUc3Mi1lVzNzU1RJeXFIbG1rNFE5bFBZMmVZcXBhVW8yYTdlM2FLaUNHZGppMGtuaUE4NFVLc3dMX09xYTBuVU5rNUV6WU5DSW9PTFRtRXZNYnFaZ2pjQW9qU0Z1WHdtNS10TkhJWENFMUJabHlCaDVXTVdGOTRZRXpqQXhOZkNia0s2VWZPdE1uTDFCRzBqc2J4czkzQTByd3lTLVFUS0ZFcUlI?oc=5",
-"src": "Ahmedabad Mirror",
-"g": "해외",
-"q": "generative AI launch",
-"at": "2027-01-01T00:28+09:00"
-},
-{
-"t": "AI와의 생존⋯ 반도체 넘어 새로운 성장엔진 찾는다",
-"u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xTUx3MUlzSWVVbVNPOGFPbEhneHZMb2QtWWljRDdKa29XSWFtempOLVFtMXdHbi11UTk4eElUWThpV2tfQVBlNkdzN0I2QlBlMkNBN3lvVFY?oc=5",
-"src": "국민일보",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T00:26+09:00"
-},
-{
-"t": "Gen AI Skills in Non-Tech Jobs Rise 800%: Is AI a Basic Skill Now?",
-"u": "https://news.google.com/rss/articles/CBMickFVX3lxTE05Y0VxMlFPeWZ1V09JczQ0VUZCRHBQc01TX0NCTWVILW5IZGdmekRsMGxuZ005NndrUW92bzhRTk94SEFEOERrSmc2UTFvZFFGRTkxR0FuOGtpVTY5OTdfbkVUZlFTMUdpdXFUTWx6VURUZw?oc=5",
-"src": "PW",
-"g": "해외",
-"q": "generative AI launch",
-"at": "2027-01-01T00:22+09:00"
-},
-{
-"t": "2027년 스타트업 생존법: AI를 쓰는 기업과 AI에 대체되는 기업",
-"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44MFhTMW5VRFFDR1BXd0cxZFFNY0FOYkdnS3BZU25Oa2otbkhObHpkOENIajd3eHBodFpHUEdFbnJfUk53MG9kU2VhV00xUlVKTWkxd0NZQnZaN19CMlVMeERUeFI?oc=5",
-"src": "위런치",
-"g": "국내",
-"q": "AI 스타트업 투자",
-"at": "2027-01-01T00:21+09:00"
-},
-{
-"t": "네이버, AI 물류 스타트업 ‘딜리버스’ 인수…N배송 새벽배송 고도화",
-"u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYUm80Wm1ySG9Mazh5ZC1WUW9LNThqdWVYVnU4OThuMjlVX2UyZVAxRjA5ODZnWVpaWXpSQll4WlN4eVM4Ri1zT2FIUGpWejlwNUJwVmhxX2dHOUZmdHhsQWdWT24?oc=5",
-"src": "위런치",
-"g": "국내",
-"q": "AI 스타트업 투자",
-"at": "2027-01-01T00:21+09:00"
-},
-{
-"t": "Okta Stock Rises 4.8% to $254.05 as Google's Gemini Breach Puts Identity Security in Focus",
-"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNzluR3puMVZJUU4wWUd4T25tenZhaURfME1DLXFWRzZMZXJfOVBrMjF3REhDRmFQZHVsWnNienVpbEJCak4yTVQ1dDVUSktvXzEtZXBrNnVnYkFFb3UzRHlmUVY1R09BbEcyNmdLMnp2bEY3dWZJNVFjeWpwZkpvSVhZOG9qUWxpOEdBbHJWcW1MeWY4LW93RnpmRjRjVmJNSlZsZXROOHJISXpSZ0hYRXFuQQ?oc=5",
-"src": "FinanceFeeds",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T00:12+09:00"
-},
-{
-"t": "Okta Stock Gains 10% in 2 Days on Google Credential Breach",
-"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNzluR3puMVZJUU4wWUd4T25tenZhaURfME1DLXFWRzZMZXJfOVBrMjF3REhDRmFQZHVsWnNienVpbEJCak4yTVQ1dDVUSktvXzEtZXBrNnVnYkFFb3UzRHlmUVY1R09BbEcyNmdLMnp2bEY3dWZJNVFjeWpwZkpvSVhZOG9qUWxpOEdBbHJWcW1MeWY4LW93RnpmRjRjVmJNSlZsZXROOHJISXpSZ0hYRXFuQQ?oc=5",
-"src": "FinanceFeeds",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T00:12+09:00"
-},
-{
-"t": "Gemini 4 Carbon — Google AI Drives Tesla Without Training to Finish Course",
-"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Na2M1Ul8yazNqS2dWOWxxQ213UktZcFFqb0VnUWZaVXk3R004ZHAzaGl3V2NUNGJ0SVRvOXNBM3U1QngzWlpUa01BT3pXV3A5XzN2MW9PODZXWEp5eEJFSVRaQTRoNWU1aDU1U3F3?oc=5",
-"src": "The Korea Daily",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T00:11+09:00"
-},
-{
-"t": "[AI픽] AI 에이전트가 게임 대신 해준다…넥슨, 'AI 커넥터' 공개",
-"u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RLVFDOVpBNnNFUGI4ZUNEUTJRNFpXUnRWSHBITmhtUVozNThreU9CTFRuS21KVEtjM1ZZRUFra2I3WEpDeTBDS01HTU5WTjRFMHc?oc=5",
-"src": "매일경제 마켓",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T00:07+09:00"
-},
-{
-"t": "내 일상 파고드는 AI 에이전트…개인정보 어디까지 들여다보나",
-"u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SMEVSdGhnZU96b3F0ZkNiRm96eF9iSkMtcFdzQ0xkVERhU2FDYm9jNkp6blVLcFJSWkl2UUhDSklxQ3hHU3lQMURiSkdFbEh0VURjRzFPT1FTUdIBVEFVX3lxTFA1S3R4VkxURE1XamROQ2tReWRZT3h2R0R3ckxDTFlOdFRNZTY3WHFKcVRwZW9ORTdSam1aeHBrSkgxNVFPSEtsZjNUcFNkSVQtXzdKOA?oc=5",
-"src": "더팩트",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T00:00+09:00"
-},
-{
-"t": "[2027 AI 대전환] AI가 일하고 사람이 승인…SW 활용법 바뀐다",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tVk1MSTlncE9oNTJ6c2x3NVE5QWk2a3gwOWZZTWtHRVdwLUpKU2E4enI2STA0WTR2YU5YdjRTMGhrR1dOaC1CRGhwWkVZNF9sdjYyMElHRzNmYm1HODVCQVJoLWdJdTE4QVNHdGctdE3SAXRBVV95cUxPam9OeGVhYXVPeE1uRWxRRUpiMzA1MFdibjc3anhNdC1TczJWLTVUaTg3SnByRXh1RHN5Qi14bVYzaFBRRG9jYnN2Ml93MEZIT1pqTFI4dF93d25JMXlWTWVfNklWaW1BS1ZWTkU4eG1hQUxKdQ?oc=5",
-"src": "IT조선",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T00:00+09:00"
-},
-{
-"t": "AI 확산에 커지는 운영 위험...6대 안전장치·에이전트 8대 실행 통제 전략",
-"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QaTQ1WnVpdHVGZHo1Q1lyR2ZxT0Y1ZkluLU54NTRZV1hjVC1vTUc2VmN4cFUybU11T0lzT1hhVmZpeXhuZnRYSnNxUVZGSG8ySEpQdVQ3NmJjbDlTQjhCcmlsSFlnbUVrSHc?oc=5",
-"src": "지티티코리아",
-"g": "국내",
-"q": "AI 에이전트",
-"at": "2027-01-01T00:00+09:00"
-},
-{
-"t": "美 반도체 수출 통제법 발효 임박…AI 반도체·희토류 시장 긴장",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5taVhTVU01NFgwNmNVTzVGWEs2bVZHelV6WURmMWFtWVVkLVVZX0QwMS1oeFdxaVNUWVRKQ2lKUEcyYmhpMFoxQ3RlS3RCUHV5ejJhVGxSRk9EX2g1Q01sc1lhOTdTN2R5a0tFekNpTjPSAXRBVV95cUxOLVRQZm5PcGxQYUMwOW1RSTBvdW1ISHNhbm93QzRlWFNSRlhtd0JuRGxlcncydmRSU3BhZjRuMmVOTmRxd21BMFAtM21WWG1zbVB2bURpdzczeG03aUZCb1NYbjl5ejh2MjI2eDludnNjNE5EMQ?oc=5",
-"src": "더페어",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T00:00+09:00"
-},
-{
-"t": "[테크 2027] 엔비디아 ‘독주 체제’ 깨지나",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RQ01xazhtWERrMDRBQ0VjeDhwNnRZU1hQM3VINVp0V3psdmhRdVVjdXM4R0EwMGxvc3lhQjBCZllZLWRvNmswTmI5Z1VmYUNBZm5UZmI1QVcwamJSQnRscEZEVGRxazRHS3NoUVBYclLSAXRBVV95cUxNdjRJbHZOanY5U1piNkdvVzRFWVVLb2N6TEdVVldJTnpWekNFZS1ySERpSE1xLXd0ZjdGa21qaHZQZ1RMMEVTMnJ6Nm52NFdvUzYyMlVDUWR1d0ZOemVmZi1TU2d4cmNMQVZPYzJnU0owSkkweQ?oc=5",
-"src": "IT조선",
-"g": "국내",
-"q": "AI 반도체",
-"at": "2027-01-01T00:00+09:00"
-},
-{
-"t": "These Were Our Favorite Tech Stories From Around the Web in 2026",
-"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNEVWMzlxb2NmUXlvOTRNbV9Ebm5WYXRsclpYZTBwS3gyRllsX0VsdEFRaDZCS3ZjdWM1U0NWWXZLaVlCN05SMEZ3ZFJaaGl6TWxkM0RPX1k4NFNiYW9ScVJZTDExLVZWV04xUWpBaXlubi1Rcm9VVHZYeXM3WnU5TDVuV1pFMDcxZWdIb0F6NmRqZjRGc2hnanNaMFQ5Y1JtcXVvSlNn?oc=5",
-"src": "SingularityHub",
-"g": "해외",
-"q": "generative AI launch",
-"at": "2027-01-01T00:00+09:00"
-},
-{
-"t": "No Internet? The Next Version of Gemini for Android Might Not Care",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUlg1cmJGajBuZkw3Um9PQjlsQ1FBTTVGTUpjTWFST3JVOUZtcW9BOXZLVmNfZm5HQlBPV1BhTVpwZXNPcl82N3N6Um5mT1VrMVF0SnVQZm5fbE51ZW95WVFqby1MckVBLVl5dmEyTnpQN0otdUpnejBqUmFZTXVrdktOelFTcC0yaE5CMHVQbzdDUnhaWWxmb3JwYUppdjJXSXc?oc=5",
-"src": "ExtremeTech",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2027-01-01T00:00+09:00"
-},
-{
-"t": "배경훈 \"피지컬AI 세계 1강 도전…보안AI 신속 개발\"",
-"u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT3d6eUlXckZXZHAxeG00TWJkQVVSdTBwdEM4dVREdXJsUEU1Vmo3ZXAwejdvVjhwSWI3TmhHZE5CaHRwQVJjbmpQbkh1QmJ4anhTbl95Q2w2MWxYVUl0b1dNbU14LWw0d21hUFNxa3V4ZE1uOW8tTTZGVWFJTWVDQw?oc=5",
-"src": "이데일리",
-"g": "국내",
-"q": "AI 서비스 출시",
-"at": "2027-01-01T00:00+09:00"
-},
-{
-"t": "Beating AI Fatigue: Why Asia’s Solo Builders Are Trading Tool-Chasing for Repeatable Workflows",
-"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYjIxM1dGRDJBRFFzallhcFFqOHRTckN4Z0FzMTJQUmVqVEJzTXduZjlNN3J2V1VTYjZGVkRESk1WZWhIY05vMXJQbWpuSlF6V3FLZ1dkcE80Z2ZLMFVrR3RFaWhqQnFQbWIySHJwRW5BYVVXNTJQWEpVRVdVdGhNUXNNbE9iX2M5bVJIYmpFNVljVlZBMEk3cU1qX3dfUjlnWjhncnBPUHNGUQ?oc=5",
-"src": "AsiaTechDaily",
-"g": "해외",
-"q": "generative AI launch",
-"at": "2026-12-31T23:58+09:00"
-},
-{
-"t": "AI encryption fears grow as Google investigates Gemini code theft",
-"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWTlJXzd0OWRZRHEtcGE5V0w0ajdfOTVGRjVucW1iQ2hBdDFocE5CVFJuNnBuVi1tWWsyRVRSM1N6cEUwX2d4SnduNW5adFdWQlFHQ3FNYllETTJ3S0ZGeTdSakNYbkxBbkg0YW9lTDNIZGZmRGQxbXVXM3RsTldXejdqdWp6NU9iNExMaXJfUDNTX1RlVlpZeEdKS0ZMbmlXVTdFVmt4QVdzWEZMUFhnZTg0Mk5xQQ?oc=5",
-"src": "Los Angeles Times",
-"g": "해외",
-"q": "OpenAI OR Anthropic OR Google Gemini",
-"at": "2026-12-31T23:53+09:00"
 }
 ]
